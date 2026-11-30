@@ -36,14 +36,6 @@
 		<display-name>LIVE 2</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='6318744'&amp;EntityType='Item'&amp;EntityId='97078'&amp;Width=515&amp;Height=250" />
 	</channel>
-	<channel id="98200">
-		<display-name>SPL CH01</display-name>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='6318285'&amp;EntityType='Item'&amp;EntityId='98200'&amp;Width=150&amp;Height=58" />
-	</channel>
-	<channel id="98201">
-		<display-name>SPL CH02</display-name>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='6318291'&amp;EntityType='Item'&amp;EntityId='98201'&amp;Width=150&amp;Height=58" />
-	</channel>
 	<channel id="558278">
 		<display-name>MasterChef</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='10089891'&amp;EntityType='Item'&amp;EntityId='558278'&amp;Width=62&amp;Height=59" />
@@ -96,6 +88,14 @@
 		<display-name>W-Sport</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358826'&amp;EntityType='Item'&amp;EntityId='558112'&amp;Width=409&amp;Height=250" />
 	</channel>
+	<channel id="556888">
+		<display-name>TRACE Sport Stars</display-name>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358846'&amp;EntityType='Item'&amp;EntityId='556888'&amp;Width=350&amp;Height=250" />
+	</channel>
+	<channel id="556893">
+		<display-name>Kartoon Channel!</display-name>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358834'&amp;EntityType='Item'&amp;EntityId='556893'&amp;Width=350&amp;Height=250" />
+	</channel>
 	<programme channel="97098" start="20261129143000 +0000" stop="20261129164500 +0000">
 		<title>Meet The Fockers</title>
 		<desc>Gaylord Focker and Pamela Byrnes decide to make their respective parents meet before their wedding. However, the Focker family's hyper-relaxed attitude doesn't go down well with the Byrnes's family.</desc>
@@ -119,17 +119,17 @@
 	<programme channel="97098" start="20261129183500 +0000" stop="20261129193500 +0000">
 		<title>Amazing Hotels: Life Beyond the Lobby: S5 - EP 5</title>
 		<desc>Follow Monica Galetti and Rob Rinder as they check-in and initially experience the hotel as guests before working alongside the dedicated hotel staff at every level. The duo explore everything including innovative architecture, incredible dining experiences, unique cultural guest experiences and inspiring personalities.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17762034'&amp;EntityType='LinearSchedule'&amp;EntityId='4930ab40-81ca-4cae-bd8d-3fd58609bfbd'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17789914'&amp;EntityType='LinearSchedule'&amp;EntityId='b9b5fa35-5a98-423e-8042-4b4f731f30a8'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97098" start="20261129193500 +0000" stop="20261129203500 +0000">
 		<title>Animal Impossible - EP 9</title>
 		<desc>Tim Warwood and Adam Gendle risk life and limb to uncover the truth about animals in this eye-opening and entertaining series. Do cats always land on their feet? Could a squid sink a ship? Is spider silk really stronger than steel? The intrepid pair quiz experts and conduct audacious stunts - including a nerve-wracking swim with a great white shark - to get answers. But they find more than they expected, discovering a whole host of strange and remarkable truths about the animal kingdom.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17762026'&amp;EntityType='LinearSchedule'&amp;EntityId='eb464880-ddd9-44f2-bd7d-7c4d32498558'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17790135'&amp;EntityType='LinearSchedule'&amp;EntityId='ad459f73-8dd6-4245-8a77-bdbc95b9430d'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97098" start="20261129203500 +0000" stop="20261129215000 +0000">
 		<title>Survivor 48 - EP 4</title>
 		<desc>20 new castaways battle it out on the islands of Fiji for a million dollars and the title of Sole Survivor.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17762013'&amp;EntityType='LinearSchedule'&amp;EntityId='9e2e7e2e-1f23-436d-87cf-5513578e57a8'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17790261'&amp;EntityType='LinearSchedule'&amp;EntityId='fb9def08-61e7-4b82-aaa6-f28de832017a'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97098" start="20261129215000 +0000" stop="20261129220000 +0000">
 		<title>Just For Laughs S25 - EP 4</title>
@@ -1380,26 +1380,6 @@
 		<title>No Programme available now. Next Broadcast on 1st December, Tuesday 5pm. Singlife Nations Cup 2026: Malaysia vs Singapore A</title>
 		<desc>LIVE 2 will commence broadcast of the Singlife Nations Cup 2026: Malaysia vs Singapore A on 1st December, Tuesday 5pm. Please stay tuned!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17669456'&amp;EntityType='LinearSchedule'&amp;EntityId='0e5faea8-964b-4a0b-b06e-7472ab04bf7a'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="98200" start="20261129160000 +0000" stop="20261130160000 +0000">
-		<title>No Programme available now. Next Broadcast on 12th February, Friday 8.20pm. Singapore Premier League 2026/2027</title>
-		<desc>SPL 01 will commence broadcast of the Singapore Premier League 2026/2027: Tanjong Pagar United FC vs Balestier Khalsa FC on 12th February, Friday 8.20pm. Please stay tuned!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17643559'&amp;EntityType='LinearSchedule'&amp;EntityId='02a785fc-b0e2-4e5f-a716-2746b3c12039'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="98200" start="20261130160000 +0000" stop="20261201160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17744859'&amp;EntityType='LinearSchedule'&amp;EntityId='a5178830-af71-47f7-93f2-36b53547c318'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="98201" start="20261129160000 +0000" stop="20261130160000 +0000">
-		<title>No Programme available now. Next Broadcast on 14th February, Sunday 8.20pm. Singapore Premier League 2026/2027</title>
-		<desc>SPL 02 will commence broadcast of the Singapore Premier League 2026/2027: Tampines Rovers FC vs Young Lions on 14th February, Sunday 8.20pm. Please stay tuned!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17643563'&amp;EntityType='LinearSchedule'&amp;EntityId='41710296-1839-4a30-81d5-ddc1662bd51c'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="98201" start="20261130160000 +0000" stop="20261201160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17744884'&amp;EntityType='LinearSchedule'&amp;EntityId='192a144c-ca88-4814-8e6f-45aee44fff5f'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="558278" start="20261129150924 +0000" stop="20261129163813 +0000">
 		<title>MasterChef Australia Season 09 - Grand Finale</title>
@@ -2731,6 +2711,566 @@
 		<desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch Inter v Lazio.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659689'&amp;EntityType='LinearSchedule'&amp;EntityId='343b43ac-fcbc-4a9b-bb35-2310e52d9703'&amp;Width=1280&amp;Height=720" />
 	</programme>
+	<programme channel="556888" start="20261129160000 +0000" stop="20261129163000 +0000">
+		<title>Flashpoint - The Brownlees/ Laudia/ Miracle On Ice - EP39</title>
+		<desc>Great Britain's Brownlee brothers finish their triathlon in emblematic manner, Niki Lauda bears the scars of an infamous FI fireball, and US ice hockey produces a miracle at Lake Placid.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644481'&amp;EntityType='LinearSchedule'&amp;EntityId='c7afbecf-f3d3-4465-a696-fec4557714be'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129163000 +0000" stop="20261129170000 +0000">
+		<title>Heroines - Mental Health Part 1 - EP2</title>
+		<desc>Fortunately, conversation between athletes about mental wellbeing - and support - are more present in people's minds than ever.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645407'&amp;EntityType='LinearSchedule'&amp;EntityId='d1e5a314-5469-4498-8f77-6ce5716e3461'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129170000 +0000" stop="20261129173000 +0000">
+		<title>Heroines - The ACL Knee Crisis Impacting the AFLW - EP12</title>
+		<desc>While the Australian women's football league was only just beginning, a wave of anterior cruciate ligament ruptures proved heart wrenching for many.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644887'&amp;EntityType='LinearSchedule'&amp;EntityId='0bc5d527-d2a0-4d3b-91c2-be410e48e8ff'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129173000 +0000" stop="20261129180000 +0000">
+		<title>Heroines - The Heat Adaptation Challenges and Fuelling the Female Athlete - EP13</title>
+		<desc>If you have not taken account of climatic conditions on the day of the race, nor of fuel requirements, in hydration or in dormancy, you are already lagging behind the leaders.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645063'&amp;EntityType='LinearSchedule'&amp;EntityId='ef785933-7806-457c-a8c9-d6b8019137a5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129180000 +0000" stop="20261129183000 +0000">
+		<title>Heroines - Activism … Sportswomen Getting Heard - EP5</title>
+		<desc>The highlighting of inequalities between the sexes, differences in remuneration and discrimination is increasingly impactful due to athletes who use their fame and their platform to make themselves heard.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644908'&amp;EntityType='LinearSchedule'&amp;EntityId='35c35ef0-e25c-4ed7-ad85-ae70edca711a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129183000 +0000" stop="20261129190000 +0000">
+		<title>Heroines - Landmark Moments - EP11</title>
+		<desc>Today, the status of women's sport is the fruit of a poignant history. The female US basketball player Caitlin Clark is in the process of constructing her own historic trajectory.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644529'&amp;EntityType='LinearSchedule'&amp;EntityId='a6584180-e6f2-4291-b076-222b7d2b765a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129190000 +0000" stop="20261129193000 +0000">
+		<title>Heroines - Women's Sports Movement - EP1</title>
+		<desc>Women's sport is not simply experiencing a passing fad. It is a genuine movement.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644590'&amp;EntityType='LinearSchedule'&amp;EntityId='a2b16cf9-db33-417a-9eac-c7b9f1b9357b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129193000 +0000" stop="20261129200000 +0000">
+		<title>Heroines - Leadership and Coaching - EP4</title>
+		<desc>Despite their excellent qualifications, women still struggle to accede to key posts in sport, like head coach or CEO. Questions remain as to the reasons for this choice.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645420'&amp;EntityType='LinearSchedule'&amp;EntityId='ff87f9c9-8132-4a11-aa9c-12323ff81bf6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129200000 +0000" stop="20261129203000 +0000">
+		<title>Football's Greatest Stage - Cruyff - EP8</title>
+		<desc>Johan Cruyff is the godfather of modern football.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644628'&amp;EntityType='LinearSchedule'&amp;EntityId='158dd93f-54ba-4dad-83d3-d63ed91d5a48'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129203000 +0000" stop="20261129210000 +0000">
+		<title>Flashpoint - Moore / Woods / Gehrig - EP40</title>
+		<desc>Female surfer Carissa Moore finds the end of the Olympic rainbow, golf master Tiger Woods makes the GOAT of all comebacks and Yankee Lou Gehrig's moving farewells to baseball.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645430'&amp;EntityType='LinearSchedule'&amp;EntityId='f1121a49-1355-4f60-8af6-cde04f1cca67'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129210000 +0000" stop="20261129223000 +0000">
+		<title>Only Live Once - FISE Malaysia - EP21</title>
+		<desc>Only Live Once presents action from the FISE World Series from two different sites: Malaysia will cover the skate park while in CHENG DU, in China, we will concentrate on the best of the BMX fleet.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644800'&amp;EntityType='LinearSchedule'&amp;EntityId='3feb3937-7090-4816-a730-bd257710c3be'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129223000 +0000" stop="20261129230000 +0000">
+		<title>The Evolution of Sport - Concussion, Sport's Silent Storm - EP1</title>
+		<desc>Throughout the brutal evolution of sport, the danger of concussion has persisted, but countermeasures have arrived at the right time.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645439'&amp;EntityType='LinearSchedule'&amp;EntityId='1795cbdd-7dfc-4b57-923d-50f0f99d6a77'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129230000 +0000" stop="20261129233000 +0000">
+		<title>Heroines - Mental Health Part 2 - EP3</title>
+		<desc>There remains a lot to be done to fully understand mental health. But this destructive climate and this stigmatisation is quickly fading thanks to the work of specialists in mental wellbeing and sporting psychologists.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645075'&amp;EntityType='LinearSchedule'&amp;EntityId='68011086-3a8b-41af-8c3c-7661b42c7d21'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261129233000 +0000" stop="20261130000000 +0000">
+		<title>Only Live Once - FISE BMX - EP22</title>
+		<desc>Only Live Once spends some time with two superstars of BMX. Daniel Dhers and Alex Colbourn talk about what it's like being a professional rider in the FISE World Series.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645100'&amp;EntityType='LinearSchedule'&amp;EntityId='d799b152-232d-4063-9e30-09245ecdf605'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130000000 +0000" stop="20261130003000 +0000">
+		<title>Football's Greatest Stage - Pelé's Co-Stars - EP9</title>
+		<desc>Pelé did not win three World Cups on his own,</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644844'&amp;EntityType='LinearSchedule'&amp;EntityId='fdbcd7d7-0e65-44f6-a2c1-637df9f58af5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130003000 +0000" stop="20261130010000 +0000">
+		<title>Heroines - The ACL Knee Crisis Impacting the AFLW - EP12</title>
+		<desc>While the Australian women's football league was only just beginning, a wave of anterior cruciate ligament ruptures proved heart wrenching for many.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645267'&amp;EntityType='LinearSchedule'&amp;EntityId='22e8c12b-f9ed-4ff8-b312-4d9483d96f83'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130010000 +0000" stop="20261130013000 +0000">
+		<title>Heroines - The Heat Adaptation Challenges and Fuelling the Female Athlete - EP13</title>
+		<desc>If you have not taken account of climatic conditions on the day of the race, nor of fuel requirements, in hydration or in dormancy, you are already lagging behind the leaders.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645448'&amp;EntityType='LinearSchedule'&amp;EntityId='7cbe4fb7-c91a-4f42-a340-6f54ce40028c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130013000 +0000" stop="20261130020000 +0000">
+		<title>Heroines - Activism … Sportswomen Getting Heard - EP5</title>
+		<desc>The highlighting of inequalities between the sexes, differences in remuneration and discrimination is increasingly impactful due to athletes who use their fame and their platform to make themselves heard.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644709'&amp;EntityType='LinearSchedule'&amp;EntityId='3e367423-ae14-46b5-8fbd-74c02fea4679'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130020000 +0000" stop="20261130023000 +0000">
+		<title>Heroines - Landmark Moments - EP11</title>
+		<desc>Today, the status of women's sport is the fruit of a poignant history. The female US basketball player Caitlin Clark is in the process of constructing her own historic trajectory.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645132'&amp;EntityType='LinearSchedule'&amp;EntityId='3f8e71bc-e686-4b51-8a43-85042e48fa65'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130023000 +0000" stop="20261130030000 +0000">
+		<title>Heroines - Women's Sports Movement - EP1</title>
+		<desc>Women's sport is not simply experiencing a passing fad. It is a genuine movement.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645283'&amp;EntityType='LinearSchedule'&amp;EntityId='877bc494-0a5f-45e5-b0d2-1c2d83a35e33'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130030000 +0000" stop="20261130033000 +0000">
+		<title>Heroines - Leadership and Coaching - EP4</title>
+		<desc>Despite their excellent qualifications, women still struggle to accede to key posts in sport, like head coach or CEO. Questions remain as to the reasons for this choice.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645456'&amp;EntityType='LinearSchedule'&amp;EntityId='6ce4bd85-f9c1-4cd9-a4b6-7f92d57818fd'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130033000 +0000" stop="20261130040000 +0000">
+		<title>Flashpoint - Black Power Salute - EP1</title>
+		<desc>Tommie Smith and John Carlos make their famous protest at the 1968 Olympic Games, Gareth Bale scores the greatest Champions League final goal and Kawhi Leonard's buzzer-beater is suspended on the edge of the screen.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644943'&amp;EntityType='LinearSchedule'&amp;EntityId='457ca143-f3b8-472d-93cf-c278f15e9c4a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130040000 +0000" stop="20261130043000 +0000">
+		<title>Heroines - Inclusivity / Para Sports - EP4</title>
+		<desc>The inspiring stories and exploits which punctuate the Paralympic Games have changed the perception of handicapped people.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645297'&amp;EntityType='LinearSchedule'&amp;EntityId='bb62823d-ba01-4a7f-bccc-e84e35b6fa54'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130043000 +0000" stop="20261130050000 +0000">
+		<title>Only Live Once - FISE Roller - EP23</title>
+		<desc>Only Live Once is going to the FISE World Series for its combination of skills and strong sensations. First, it's the final of the Roller Park Pro of Cheng Du in China, where the world's best face off up until the last minute.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644960'&amp;EntityType='LinearSchedule'&amp;EntityId='9914c9e6-37e7-4917-9889-f0636cfb0c3e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130050000 +0000" stop="20261130053000 +0000">
+		<title>Football's Greatest Stage - Beckenbauer - EP10</title>
+		<desc>Franz Beckenbauer, "The Kaiser".</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645461'&amp;EntityType='LinearSchedule'&amp;EntityId='827d964a-97ea-41f6-8b90-150852eeb12f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130053000 +0000" stop="20261130060000 +0000">
+		<title>50+ Years of Sport - 1970 - EP1</title>
+		<desc>We take you back to 1970, the year when Pelé carried off a new World Cup and Arthur Ashe won Wimbledon.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645044'&amp;EntityType='LinearSchedule'&amp;EntityId='e3f9eef1-c114-459c-b400-82ef4f9c842b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130060000 +0000" stop="20261130063000 +0000">
+		<title>50+ Years of Sport - 1971 - EP2</title>
+		<desc>We take you back to 1971, for the fight of the century between Muhammad Ali and Joe Frazier and the Grand Slam debuts of Chris Evert.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645311'&amp;EntityType='LinearSchedule'&amp;EntityId='34dea5e6-9a21-4cdd-8b06-e65c45525191'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130063000 +0000" stop="20261130070000 +0000">
+		<title>50+ Years of Sport - 1972 - EP3</title>
+		<desc>We go back to 1972… when terrorism shook the Munich Olympic Games and Billie Jean King dominated women's tennis.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645323'&amp;EntityType='LinearSchedule'&amp;EntityId='79f40762-f1a9-4b7a-b566-4a52de49b54d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130070000 +0000" stop="20261130073000 +0000">
+		<title>50+ Years of Sport - 1973 - EP4</title>
+		<desc>In 1973, the "Battle of the Sexes" tennis match took place, Secretariat won the Triple Crown and Willie Mays retired.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645155'&amp;EntityType='LinearSchedule'&amp;EntityId='745161d2-7527-497e-b2a0-2d55aad17994'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130073000 +0000" stop="20261130080000 +0000">
+		<title>50+ Years of Sport - 1974 - EP5</title>
+		<desc>The sporting year of 1974 gave us the "Rumble in the Jungle", a FIFA World Cup and a historic baseball record.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644732'&amp;EntityType='LinearSchedule'&amp;EntityId='ae35ea73-75cb-43d0-8109-262da36ce9fd'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130080000 +0000" stop="20261130083000 +0000">
+		<title>50+ Years of Sport - 1970 - EP1</title>
+		<desc>We take you back to 1970, the year when Pelé carried off a new World Cup and Arthur Ashe won Wimbledon.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645184'&amp;EntityType='LinearSchedule'&amp;EntityId='47a2620b-b639-45e1-b9d0-1b38d2ec7054'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130083000 +0000" stop="20261130090000 +0000">
+		<title>Flashpoint - Greatest Performance in Olympic History - EP2</title>
+		<desc>They are among the most emblematic images of sport. When Usain Bolt erupted onto the Olympic scene, when a Super Bowl was stolen and the Butler did it, when Wayne Rooney stupefied Sir Alex Ferguson.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644981'&amp;EntityType='LinearSchedule'&amp;EntityId='eb6b4c2f-a9a2-4623-9884-4c1cddaab3de'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130090000 +0000" stop="20261130093000 +0000">
+		<title>The Evolution Of Sport - Title IX, Forging Fairness - EP3</title>
+		<desc>By imposing the equality of the sexes, the USA's Title IX has transformed the development of women's sport.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645485'&amp;EntityType='LinearSchedule'&amp;EntityId='88302255-dec0-43d3-9089-81642424f0ca'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130093000 +0000" stop="20261130100000 +0000">
+		<title>Heroines - Activism … Sportswomen Getting Heard - EP5</title>
+		<desc>The highlighting of inequalities between the sexes, differences in remuneration and discrimination is increasingly impactful due to athletes who use their fame and their platform to make themselves heard.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644768'&amp;EntityType='LinearSchedule'&amp;EntityId='59f4ceef-1ff1-4ff0-9990-b4123db20436'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130100000 +0000" stop="20261130103000 +0000">
+		<title>Only Live Once - BMX Supercross - EP24</title>
+		<desc>This episode starts with the BMX supercross. The series heads to Holland where the immense track of Papendal hosts some furious action.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645518'&amp;EntityType='LinearSchedule'&amp;EntityId='787978f8-cfb7-4b44-bf60-d18120f97e65'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130103000 +0000" stop="20261130110000 +0000">
+		<title>Football's Greatest Stage - France 98 - EP11</title>
+		<desc>The chaos of the 1998 World Cup in France.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645205'&amp;EntityType='LinearSchedule'&amp;EntityId='0090ea9a-f9b2-4482-8802-1b823cac2e21'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130110000 +0000" stop="20261130113000 +0000">
+		<title>Football's Greatest Stage - Mbappe - EP3</title>
+		<desc>Kylian Mbappé is the modern face of football's biggest stage.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645254'&amp;EntityType='LinearSchedule'&amp;EntityId='ed329a9e-0a0d-4205-b101-7a2369713f99'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130113000 +0000" stop="20261130120000 +0000">
+		<title>The Iconic - Great Again - EP34</title>
+		<desc>After a brief absence of trophies, Spain returned to the summit of European football in 2024.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645173'&amp;EntityType='LinearSchedule'&amp;EntityId='70f4edad-a82e-466d-af0a-27ec4b1539a4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130120000 +0000" stop="20261130123000 +0000">
+		<title>Football’s Greatest Stage - The One Man-Team - EP7</title>
+		<desc>At the summit of his craft, Maradona dominated the biggest footballing scenes like no other player before or since.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645358'&amp;EntityType='LinearSchedule'&amp;EntityId='ca4631c4-0b5f-4fba-85d0-a90e6bfb372c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130123000 +0000" stop="20261130130000 +0000">
+		<title>Football's Greatest Stage - Diego Maradona - EP2</title>
+		<desc>Diego Maradona is the most influential star to have ever bestrode the greatest scene of football.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645368'&amp;EntityType='LinearSchedule'&amp;EntityId='5780cc19-d60e-4dab-b4b0-7d3056de7bf4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130130000 +0000" stop="20261130133000 +0000">
+		<title>Top - African Rhythm Fans - EP144</title>
+		<desc>The TOP 10 is an exclusive collation of the news and the champions causing a buzz on planet sport!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645010'&amp;EntityType='LinearSchedule'&amp;EntityId='3339a74a-37bd-46f3-b062-36bd623bc160'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130133000 +0000" stop="20261130140000 +0000">
+		<title>Football Nation - Argentina - EP2</title>
+		<desc>Argentina: cradle of Maradona, Messi and an uncompromising footballing culture.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645334'&amp;EntityType='LinearSchedule'&amp;EntityId='51eb3e02-c2c0-4a0c-81e5-aa7d855dc69f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130140000 +0000" stop="20261130143000 +0000">
+		<title>Flashpoint - Aguero And Aaron - EP3</title>
+		<desc>The greatest moments in the history of sport… When Sergio Aguero ended his first season in the Premier League with a final goal. When Hammerin' Hank overtook Babe and became an icon of civil rights. Here are the stories hidden behind the most famous photos of sporting celebrities.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645345'&amp;EntityType='LinearSchedule'&amp;EntityId='0d41b9c2-ae96-4b3f-bcb4-ffbee97ef934'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130143000 +0000" stop="20261130150000 +0000">
+		<title>The Evolution of Sport - Leading from the Front - EP1</title>
+		<desc>From cricket grounds to rugby scrums via football fields, captains juggle with pressure, inspire their teammates and fashion the game in a way that few people notice.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645384'&amp;EntityType='LinearSchedule'&amp;EntityId='20f85d1a-1a82-4b8e-977e-df198f2c869f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130150000 +0000" stop="20261130153000 +0000">
+		<title>Only Live Once - Air and Style - EP25</title>
+		<desc>Welcome once again to Only Live Once, in which we visit Beijing, the capital of China, and its historic Birds Nest stadium, where the biggest ramp in Asia has been built for the big air pilots of Air &amp; Style.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645396'&amp;EntityType='LinearSchedule'&amp;EntityId='e62956d8-a77e-4be4-b95e-e17d46703194'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130153000 +0000" stop="20261130160000 +0000">
+		<title>Football's Greatest Stage - Zidane - EP12</title>
+		<desc>The incredible head of Zinedine Zidane.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645024'&amp;EntityType='LinearSchedule'&amp;EntityId='0b5ad32b-8a22-4921-8129-0d10fac01cad'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130160000 +0000" stop="20261130163000 +0000">
+		<title>Flashpoint - Maradona, Marquez &amp; Pacquiao - EP4</title>
+		<desc>The greatest controversy of football, Maradona's Hand of God goal during the 1986 World Cup quarter final against England. And the rivalry in four combats between Manny Pacquiao and Juan Manuel Marquez. A look at the preparations, consequences and hot spots of sporting history.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658727'&amp;EntityType='LinearSchedule'&amp;EntityId='7fc1999c-71e8-4964-ac2c-b07438fab16d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129160000 +0000" stop="20261129163000 +0000">
+		<title>Rainbow Rangers S1 - Rabbit Roundup / Uninvited Guest - EP105</title>
+		<desc>The Rangers have to help remove invasive rabbits from a farm in Australia. / The Rangers have to help an Alligator who has lost its home environment.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644721'&amp;EntityType='LinearSchedule'&amp;EntityId='3d87c97f-8900-4b12-8976-a044b3cdff12'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129163000 +0000" stop="20261129170000 +0000">
+		<title>Thomas Edison's Secret Lab - No Volts for Von Bolt / Dunkin’ Zombies - EP104</title>
+		<desc>During a sailing trip, Von Bolt begins to malfunction, endangering ALVA and Edison, so the Secret Lab Kids investigate elements, compounds and alloys to diagnose the problem. / When a virus turns JD into a donut-craving zombie, Angie has to come up with not only a cure, but an inoculation against the virus. Fortunately, Jonas Salk can help.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644826'&amp;EntityType='LinearSchedule'&amp;EntityId='e0757796-37f4-49a1-817a-b3e918f09946'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129170000 +0000" stop="20261129173000 +0000">
+		<title>Shaq's Garage - The Dawkins Problem - EP105</title>
+		<desc>Someone has hacked Dawkins, It's up to the Shaq Paq to figure out who the culprit is and set things right before it's too late.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644725'&amp;EntityType='LinearSchedule'&amp;EntityId='878c4688-3812-4ebe-8266-d7edf78518a9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129173000 +0000" stop="20261129174500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep10 - EP10</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645106'&amp;EntityType='LinearSchedule'&amp;EntityId='1380d9c3-32ca-4eb7-a0b8-f1df43d2ef9c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129174500 +0000" stop="20261129180000 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep8 - EP108</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644832'&amp;EntityType='LinearSchedule'&amp;EntityId='0bbd014a-c644-4ec3-8ab0-1398918bb185'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129180000 +0000" stop="20261129183500 +0000">
+		<title>Kids' Planet - Behaving on the Street and Minding Traffic Signs - EP104</title>
+		<desc>Nova will invite children to a new expedition to become super pedestrians. Together, they will discover how they should behave in public spaces or streets. Curious will teach us the correct way to cross the street, know the traffic lights and traffic signals. They will also learn that the car is a very fun place that has rules to follow to enjoy and stay safe.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644995'&amp;EntityType='LinearSchedule'&amp;EntityId='6f7be882-6535-4a78-a467-4baec2dfc96c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129183500 +0000" stop="20261129185500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644837'&amp;EntityType='LinearSchedule'&amp;EntityId='0ce34602-6f75-42d3-88fe-6618e95f5555'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129185500 +0000" stop="20261129190500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep15 - EP115</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644841'&amp;EntityType='LinearSchedule'&amp;EntityId='b6957fda-f3f2-464a-9a51-3af59182185d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129190500 +0000" stop="20261129193500 +0000">
+		<title>Rainbow Rangers S1 - Sludge Stream / The Tsunami - EP106</title>
+		<desc>The Rangers have to stop a factory owner from polluting a local stream. / The Rangers have to save Preston and Patty from a tsunami.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644999'&amp;EntityType='LinearSchedule'&amp;EntityId='37995351-c634-4840-9984-e557872e2c85'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129193500 +0000" stop="20261129200000 +0000">
+		<title>Shaq's Garage - Operation: Himari - EP106</title>
+		<desc>Himari has an accident on the road and has to get repairs.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645110'&amp;EntityType='LinearSchedule'&amp;EntityId='a99a26d7-73eb-472d-bb0a-71233dc34129'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129200000 +0000" stop="20261129203000 +0000">
+		<title>Rainbow Rangers S2 - Whale of a Tale / Construction Destruction - EP216</title>
+		<desc>Heavy boat traffic disrupts a migrating whale and her calf; the rangers must find a way to keep the whales safe.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645121'&amp;EntityType='LinearSchedule'&amp;EntityId='2664a1dd-f781-4924-be90-c0cdb525786c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129203000 +0000" stop="20261129204500 +0000">
+		<title>Giselle and the Green Team - The Case of the Plundered Paradise - EP102</title>
+		<desc>Gisele and the Green Team help to save a shipment of endangered plants and animals.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644905'&amp;EntityType='LinearSchedule'&amp;EntityId='3c59e082-62fd-406c-86c0-ffdd42b066a2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129204500 +0000" stop="20261129205500 +0000">
+		<title>Mellodees - The 12 Days of Christmas - EP25</title>
+		<desc>Places! It’s time for the annual HoliDees Pageant! Come sing along to all 12 Days of Christmas!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645007'&amp;EntityType='LinearSchedule'&amp;EntityId='36b342d5-23ad-43a1-a44f-247e9404c631'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129205500 +0000" stop="20261129211000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep16 - EP116</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644912'&amp;EntityType='LinearSchedule'&amp;EntityId='99a26eb5-d831-4377-b8d5-e7db61e39f72'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129211000 +0000" stop="20261129214000 +0000">
+		<title>Thomas Edison's Secret Lab - Murphy’s Law of Gravity / The Mystery of Pirate Woods - EP105</title>
+		<desc>The SECRET LAB KIDS are ready to demo their new science song for web entrepreneur Mook Zookerboom when he learns that a satellite is coming down out of orbit, panics and heads for the airport. So the team must gather some data on gravity to convince him to return. / Angie’s great-uncle Thaddeus and JD are sure a local nautical antique shop has the missing treasure chest of Greybeard the Pirate – but Angie, Nicky and Kent suspect the shop owner is the true pirate here.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644811'&amp;EntityType='LinearSchedule'&amp;EntityId='012234f7-20e0-45e2-858c-3a1d2f90b520'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129214000 +0000" stop="20261129220000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644815'&amp;EntityType='LinearSchedule'&amp;EntityId='841818fb-2701-43ac-8ace-6cf2cb4f2c22'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129220000 +0000" stop="20261129223000 +0000">
+		<title>Rainbow Rangers S1 - Rabbit Roundup / Uninvited Guest - EP105</title>
+		<desc>The Rangers have to help remove invasive rabbits from a farm in Australia. / The Rangers have to help an Alligator who has lost its home environment.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645125'&amp;EntityType='LinearSchedule'&amp;EntityId='69aef8e7-4ce7-4c52-a906-916914dce66b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129223000 +0000" stop="20261129230000 +0000">
+		<title>Thomas Edison's Secret Lab - No Volts for Von Bolt / Dunkin’ Zombies - EP104</title>
+		<desc>During a sailing trip, Von Bolt begins to malfunction, endangering ALVA and Edison, so the Secret Lab Kids investigate elements, compounds and alloys to diagnose the problem. / When a virus turns JD into a donut-craving zombie, Angie has to come up with not only a cure, but an inoculation against the virus. Fortunately, Jonas Salk can help.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644819'&amp;EntityType='LinearSchedule'&amp;EntityId='f85f74e9-6fc7-4a5c-8264-c139158e319f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129230000 +0000" stop="20261129233000 +0000">
+		<title>Shaq's Garage - The Dawkins Problem - EP105</title>
+		<desc>Someone has hacked Dawkins, It's up to the Shaq Paq to figure out who the culprit is and set things right before it's too late.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644918'&amp;EntityType='LinearSchedule'&amp;EntityId='0affb0e8-d80a-4006-a3f7-d907727e7bc9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129233000 +0000" stop="20261129234500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep10 - EP10</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645018'&amp;EntityType='LinearSchedule'&amp;EntityId='b4ac6662-7208-4236-9ccf-b8d60fde610e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261129234500 +0000" stop="20261130000000 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep8 - EP108</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644729'&amp;EntityType='LinearSchedule'&amp;EntityId='8b534e90-c950-4874-a597-1a208650678a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130000000 +0000" stop="20261130003500 +0000">
+		<title>Kids' Planet - Behaving on the Street and Minding Traffic Signs - EP104</title>
+		<desc>Nova will invite children to a new expedition to become super pedestrians. Together, they will discover how they should behave in public spaces or streets. Curious will teach us the correct way to cross the street, know the traffic lights and traffic signals. They will also learn that the car is a very fun place that has rules to follow to enjoy and stay safe.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645129'&amp;EntityType='LinearSchedule'&amp;EntityId='5960b632-40b4-4318-bcf8-eb6aa5ede2e3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130003500 +0000" stop="20261130005500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645026'&amp;EntityType='LinearSchedule'&amp;EntityId='ab6863bc-ce8e-4800-92ed-739e663c98bb'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130005500 +0000" stop="20261130010500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep15 - EP115</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645037'&amp;EntityType='LinearSchedule'&amp;EntityId='1b4444ba-60d3-47fd-a660-12d47a4079f8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130010500 +0000" stop="20261130013500 +0000">
+		<title>Rainbow Rangers S1 - Sludge Stream / The Tsunami - EP106</title>
+		<desc>The Rangers have to stop a factory owner from polluting a local stream. / The Rangers have to save Preston and Patty from a tsunami.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644736'&amp;EntityType='LinearSchedule'&amp;EntityId='b56ede8b-e2ae-4a24-98d1-a90f03a2f6f2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130013500 +0000" stop="20261130020000 +0000">
+		<title>Shaq's Garage - Operation: Himari - EP106</title>
+		<desc>Himari has an accident on the road and has to get repairs.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645048'&amp;EntityType='LinearSchedule'&amp;EntityId='55527ffb-68e7-4b75-9d53-ef7e80e0179d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130020000 +0000" stop="20261130023000 +0000">
+		<title>Rainbow Rangers S2 - Whale of a Tale / Construction Destruction - EP216</title>
+		<desc>Heavy boat traffic disrupts a migrating whale and her calf; the rangers must find a way to keep the whales safe.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644740'&amp;EntityType='LinearSchedule'&amp;EntityId='fc4215e7-c556-4fb4-95a9-ababc37db8a3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130023000 +0000" stop="20261130024500 +0000">
+		<title>Giselle and the Green Team - The Case of the Plundered Paradise - EP102</title>
+		<desc>Gisele and the Green Team help to save a shipment of endangered plants and animals.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644744'&amp;EntityType='LinearSchedule'&amp;EntityId='f0502db2-5a69-48d5-b75d-32e37b575929'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130024500 +0000" stop="20261130025500 +0000">
+		<title>Mellodees - The 12 Days of Christmas - EP25</title>
+		<desc>Places! It’s time for the annual HoliDees Pageant! Come sing along to all 12 Days of Christmas!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645061'&amp;EntityType='LinearSchedule'&amp;EntityId='9b216f6d-0766-4416-bd4a-dc40b0ce6911'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130025500 +0000" stop="20261130031000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep16 - EP116</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644751'&amp;EntityType='LinearSchedule'&amp;EntityId='724043bf-9ed1-4e9a-b6c2-08635f5eb5d3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130031000 +0000" stop="20261130034000 +0000">
+		<title>Thomas Edison's Secret Lab - Murphy’s Law of Gravity / The Mystery of Pirate Woods - EP105</title>
+		<desc>The SECRET LAB KIDS are ready to demo their new science song for web entrepreneur Mook Zookerboom when he learns that a satellite is coming down out of orbit, panics and heads for the airport. So the team must gather some data on gravity to convince him to return. / Angie’s great-uncle Thaddeus and JD are sure a local nautical antique shop has the missing treasure chest of Greybeard the Pirate – but Angie, Nicky and Kent suspect the shop owner is the true pirate here.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644848'&amp;EntityType='LinearSchedule'&amp;EntityId='32b64607-a05a-49cb-844d-4587b244e049'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130034000 +0000" stop="20261130040000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644881'&amp;EntityType='LinearSchedule'&amp;EntityId='2405fa47-d0cb-455c-8d19-85b8aec29fd9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130040000 +0000" stop="20261130043000 +0000">
+		<title>Rainbow Rangers S1 - Rabbit Roundup / Uninvited Guest - EP105</title>
+		<desc>The Rangers have to help remove invasive rabbits from a farm in Australia. / The Rangers have to help an Alligator who has lost its home environment.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645077'&amp;EntityType='LinearSchedule'&amp;EntityId='04c25947-4501-4073-9c25-a475ba251203'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130043000 +0000" stop="20261130050000 +0000">
+		<title>Thomas Edison's Secret Lab - No Volts for Von Bolt / Dunkin’ Zombies - EP104</title>
+		<desc>During a sailing trip, Von Bolt begins to malfunction, endangering ALVA and Edison, so the Secret Lab Kids investigate elements, compounds and alloys to diagnose the problem. / When a virus turns JD into a donut-craving zombie, Angie has to come up with not only a cure, but an inoculation against the virus. Fortunately, Jonas Salk can help.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644888'&amp;EntityType='LinearSchedule'&amp;EntityId='ab5aa9e8-d5aa-401f-99e7-558cdc3151bd'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130050000 +0000" stop="20261130053000 +0000">
+		<title>Shaq's Garage - The Dawkins Problem - EP105</title>
+		<desc>Someone has hacked Dawkins, It's up to the Shaq Paq to figure out who the culprit is and set things right before it's too late.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645139'&amp;EntityType='LinearSchedule'&amp;EntityId='5be10d46-367b-48a4-aba2-992ec2e8afc2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130053000 +0000" stop="20261130054500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep10 - EP10</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645147'&amp;EntityType='LinearSchedule'&amp;EntityId='b16131e8-70dc-4b05-8ae1-1740a643f398'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130054500 +0000" stop="20261130060000 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep8 - EP108</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645088'&amp;EntityType='LinearSchedule'&amp;EntityId='5ca4f1b7-e100-4d88-b505-c965849e7f6b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130060000 +0000" stop="20261130063500 +0000">
+		<title>Kids' Planet - Behaving on the Street and Minding Traffic Signs - EP104</title>
+		<desc>Nova will invite children to a new expedition to become super pedestrians. Together, they will discover how they should behave in public spaces or streets. Curious will teach us the correct way to cross the street, know the traffic lights and traffic signals. They will also learn that the car is a very fun place that has rules to follow to enjoy and stay safe.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645156'&amp;EntityType='LinearSchedule'&amp;EntityId='0abcf491-4a9e-45f8-ac30-490b3fadda5b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130063500 +0000" stop="20261130065500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644895'&amp;EntityType='LinearSchedule'&amp;EntityId='7c4b5222-4f8e-4a25-bbec-136b507adee2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130065500 +0000" stop="20261130070500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep15 - EP115</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17645165'&amp;EntityType='LinearSchedule'&amp;EntityId='30b89de6-3b5c-43f2-8651-c0550c50c3cc'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130070500 +0000" stop="20261130073500 +0000">
+		<title>Rainbow Rangers S1 - Sludge Stream / The Tsunami - EP106</title>
+		<desc>The Rangers have to stop a factory owner from polluting a local stream. / The Rangers have to save Preston and Patty from a tsunami.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644926'&amp;EntityType='LinearSchedule'&amp;EntityId='9c26508e-6036-41e6-b608-e14486ec3047'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130073500 +0000" stop="20261130080000 +0000">
+		<title>Shaq's Garage - Operation: Himari - EP106</title>
+		<desc>Himari has an accident on the road and has to get repairs.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644852'&amp;EntityType='LinearSchedule'&amp;EntityId='2efb25ae-6625-4145-9f07-ffcba1106923'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130080000 +0000" stop="20261130083000 +0000">
+		<title>Rainbow Rangers S2 - Whale of a Tale / Construction Destruction - EP216</title>
+		<desc>Heavy boat traffic disrupts a migrating whale and her calf; the rangers must find a way to keep the whales safe.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644974'&amp;EntityType='LinearSchedule'&amp;EntityId='83091ac4-109c-48cf-b316-6cf2c6df7d83'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130083000 +0000" stop="20261130084500 +0000">
+		<title>Giselle and the Green Team - The Case of the Plundered Paradise - EP102</title>
+		<desc>Gisele and the Green Team help to save a shipment of endangered plants and animals.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644758'&amp;EntityType='LinearSchedule'&amp;EntityId='88ad6d2d-55dc-451e-822b-fb4e1245d034'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130084500 +0000" stop="20261130085500 +0000">
+		<title>Mellodees - The 12 Days of Christmas - EP25</title>
+		<desc>Places! It’s time for the annual HoliDees Pageant! Come sing along to all 12 Days of Christmas!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644762'&amp;EntityType='LinearSchedule'&amp;EntityId='cb301bd4-b994-4791-aee7-a9987729aa60'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130085500 +0000" stop="20261130091000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep16 - EP116</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644856'&amp;EntityType='LinearSchedule'&amp;EntityId='d4cfc6ea-d1f0-48cf-b0c4-373aac6e137e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130091000 +0000" stop="20261130094000 +0000">
+		<title>Thomas Edison's Secret Lab - Murphy’s Law of Gravity / The Mystery of Pirate Woods - EP105</title>
+		<desc>The SECRET LAB KIDS are ready to demo their new science song for web entrepreneur Mook Zookerboom when he learns that a satellite is coming down out of orbit, panics and heads for the airport. So the team must gather some data on gravity to convince him to return. / Angie’s great-uncle Thaddeus and JD are sure a local nautical antique shop has the missing treasure chest of Greybeard the Pirate – but Angie, Nicky and Kent suspect the shop owner is the true pirate here.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644987'&amp;EntityType='LinearSchedule'&amp;EntityId='b96795bc-1308-450c-8e31-ace7a2eb3784'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130094000 +0000" stop="20261130100000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644772'&amp;EntityType='LinearSchedule'&amp;EntityId='1b99172d-19d8-449b-8801-050148dcbe94'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130100000 +0000" stop="20261130103000 +0000">
+		<title>Rainbow Rangers S1 - Go with the Rainbow Floe / Northern Lights - EP101</title>
+		<desc>The Rangers save a baby polar bear stranded on an ice floe. / The Rangers lose their Spectra Scooters while helping a seal family and discover the Northern Lights.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644991'&amp;EntityType='LinearSchedule'&amp;EntityId='39d83180-0703-4ec5-bafd-4b2d888e528a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130103000 +0000" stop="20261130110000 +0000">
+		<title>Thomas Edison's Secret Lab - Nicky’s Compass Goes South / A Gem of a Deal - EP101</title>
+		<desc>When the SECRET LAB KIDS head off to rescue some stranded hikers with the aid of Nicky’s cell phone compass her battery fizzles out and the team must return to the lab and build a conventional compass</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644776'&amp;EntityType='LinearSchedule'&amp;EntityId='36eb5101-0bed-4842-870d-6576d399a679'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130110000 +0000" stop="20261130113000 +0000">
+		<title>Shaq's Garage - Pilot - EP101</title>
+		<desc>When a mother loses control of her baby stroller, the Shaq Paq works together to return her baby safe and sound.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644930'&amp;EntityType='LinearSchedule'&amp;EntityId='0888ee12-7535-4d60-b390-b0ceff842711'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130113000 +0000" stop="20261130114500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep1 - EP1</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644937'&amp;EntityType='LinearSchedule'&amp;EntityId='6711bbfb-8716-4792-b921-a15a00837ade'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130114500 +0000" stop="20261130120000 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep1 - EP101</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644783'&amp;EntityType='LinearSchedule'&amp;EntityId='0ff05506-68ab-48cb-bb96-1a3a82178a23'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130120000 +0000" stop="20261130123500 +0000">
+		<title>Kids' Planet - How to behave at the table? - EP101</title>
+		<desc>In this first episode of Kids' Planet, Nova will invite the children to accompany her on their first adventure together. The tour will take them to know and discover how they should behave at the table, learning that cutlery is a very important tool and that they have their own language.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644942'&amp;EntityType='LinearSchedule'&amp;EntityId='1796b0fa-447d-45bb-a1cd-5c66f8cb6acb'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130123500 +0000" stop="20261130125000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645092'&amp;EntityType='LinearSchedule'&amp;EntityId='d95b52e0-24ad-4136-a418-cffde8b5d0d3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130125000 +0000" stop="20261130130000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep1 - EP101</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644953'&amp;EntityType='LinearSchedule'&amp;EntityId='63cc5e32-f63e-486c-826b-c83c4356728c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130130000 +0000" stop="20261130133000 +0000">
+		<title>Rainbow Rangers S1 - Tree Hugger / Turtle in a Net - EP102</title>
+		<desc>The Rangers have to save a forest from destruction. / The Rangers have to save a turtle caught in a fishing net.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644793'&amp;EntityType='LinearSchedule'&amp;EntityId='3dc1b883-6dc3-4e1a-9554-f95da0e4ac17'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130133000 +0000" stop="20261130140000 +0000">
+		<title>Shaq's Garage - The Contest - EP102</title>
+		<desc>Biggie D enters a truck pull contest but soon realizes he'll need more training to win the gold.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644967'&amp;EntityType='LinearSchedule'&amp;EntityId='6c5dfaf4-4451-4fbf-a4b9-1fa9b9eeb2d5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130140000 +0000" stop="20261130142500 +0000">
+		<title>Rainbow Rangers S2 - The Earth Needs Their Kelp / Iceberg Ahead - EP201</title>
+		<desc>The Rangers must return balance to an ocean environment; a large iceberg calves, leaving a floe on a collision course for a clan of polar bears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644797'&amp;EntityType='LinearSchedule'&amp;EntityId='da8ccb39-96d1-4c65-ae1e-70ff52cc6d20'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130142500 +0000" stop="20261130144500 +0000">
+		<title>Giselle and the Green Team - The Case of the Creeping Development - EP101</title>
+		<desc>Gisele and the Green Team fight Nick Slick and his building of a New Hotel to save a beach and a bunch of sea turtle eggs.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644804'&amp;EntityType='LinearSchedule'&amp;EntityId='2551438f-01bf-404d-a8f3-bce767c5126e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130144500 +0000" stop="20261130145500 +0000">
+		<title>Mellodees - ABC's Song - EP1</title>
+		<desc>Learn the alphabet while you dance and sing-a-long with Dee!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17645099'&amp;EntityType='LinearSchedule'&amp;EntityId='1fb35e4b-b729-4854-9e52-f2eb6bb7e130'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130145500 +0000" stop="20261130151000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep2 - EP102</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17644866'&amp;EntityType='LinearSchedule'&amp;EntityId='cbcb2e03-1922-4eb0-a04a-f4f5cd05c335'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130151000 +0000" stop="20261130154000 +0000">
+		<title>Thomas Edison's Secret Lab - The Eagle Has Landed / Bee-Gone - EP102</title>
+		<desc>When a power company worker finds an abandoned eagle’s nest precariously perched atop a wind turbine the SECRET LAB KIDS build a homemade rocket to fire a rope up to him so he can lower the nest to safety. / When JD and Kent discover there’s a shortage of beeswax for their surfboards, it leads to the discovery that all the local honeybees have vanished from the beehives.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644870'&amp;EntityType='LinearSchedule'&amp;EntityId='bfa488fd-293c-4d6f-b9f3-c6a05ff8c689'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130154000 +0000" stop="20261130160000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep3 - EP3</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17644874'&amp;EntityType='LinearSchedule'&amp;EntityId='47ab5462-2bef-456e-9c7d-91debbf3c86b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130160000 +0000" stop="20261130163000 +0000">
+		<title>Rainbow Rangers S1 - Go with the Rainbow Floe / Northern Lights - EP101</title>
+		<desc>The Rangers save a baby polar bear stranded on an ice floe. / The Rangers lose their Spectra Scooters while helping a seal family and discover the Northern Lights.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659074'&amp;EntityType='LinearSchedule'&amp;EntityId='d63ad083-53fd-4a0a-9bf8-02be983f4c24'&amp;Width=1280&amp;Height=720" />
+	</programme>
 	<programme channel="97098" start="20261130163000 +0000" stop="20261130173000 +0000">
 		<title>NCIS: Hawaii S3 - EP 8</title>
 		<desc>Special Agent Jane Tennant and her fellow investigators work together to resolve cases and deliver justice to the perpetrators in Hawaii.</desc>
@@ -3935,16 +4475,6 @@
 		<title>No Programme available now. Next Broadcast on 2nd December, Wednesday 5pm. Singlife Nations Cup 2026: Malaysia vs UAE</title>
 		<desc>LIVE 2 will commence broadcast of the Singlife Nations Cup 2026: Malaysia vs UAE on 2nd December, Wednesday 5pm. Please stay tuned!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17674423'&amp;EntityType='LinearSchedule'&amp;EntityId='92796fef-01eb-419d-b1c5-2fac0cf69dc1'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="98200" start="20261201160000 +0000" stop="20261202160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17744863'&amp;EntityType='LinearSchedule'&amp;EntityId='b1a9ef9a-2273-4618-a558-2034c5b18649'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="98201" start="20261201160000 +0000" stop="20261202160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17744896'&amp;EntityType='LinearSchedule'&amp;EntityId='3b01092c-2c86-4ab3-8f8e-402e00a46f77'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="558278" start="20261130170753 +0000" stop="20261130180809 +0000">
 		<title>MasterChef Australia Junior Season 01 - EP3</title>
@@ -5250,5 +5780,555 @@
 		<title>Heroines (S1): Heroines (S1E04)</title>
 		<desc>The series amplifies the voices of female athletes, coaches, and leaders, elevating their stories to inspire change, raise the profile of women's sport.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17676685'&amp;EntityType='LinearSchedule'&amp;EntityId='56d43ac0-a8e7-40ad-acc6-c3893ac6d10d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130163000 +0000" stop="20261130170000 +0000">
+		<title>Heroines - Seri Pak Sparks a Golfing Revolution - EP7</title>
+		<desc>The South Korean Seri Pak opened the way to thousands of budding young female golfers after her incredible coup which contributed to victory in the 1998 US Open, unleashing a golfing revolution in her country.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658892'&amp;EntityType='LinearSchedule'&amp;EntityId='bfa25a86-7639-4ed2-bb4e-f1c62f6a3179'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130170000 +0000" stop="20261130173000 +0000">
+		<title>Football's Greatest Stage - Mbappe - EP3</title>
+		<desc>Kylian Mbappé is the modern face of football's biggest stage.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658957'&amp;EntityType='LinearSchedule'&amp;EntityId='bb1bd426-04ef-45bc-8076-d61a8f9ec65a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130173000 +0000" stop="20261130180000 +0000">
+		<title>The Iconic - Great Again - EP34</title>
+		<desc>After a brief absence of trophies, Spain returned to the summit of European football in 2024.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658731'&amp;EntityType='LinearSchedule'&amp;EntityId='5ffceb6f-1dcd-4692-a766-6c8383e2704d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130180000 +0000" stop="20261130183000 +0000">
+		<title>Football’s Greatest Stage - The One Man-Team - EP7</title>
+		<desc>At the summit of his craft, Maradona dominated the biggest footballing scenes like no other player before or since.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658896'&amp;EntityType='LinearSchedule'&amp;EntityId='4b35dfad-bf44-4a6d-b68e-f68d3c686ae4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130183000 +0000" stop="20261130190000 +0000">
+		<title>Football's Greatest Stage - Diego Maradona - EP2</title>
+		<desc>Diego Maradona is the most influential star to have ever bestrode the greatest scene of football.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658902'&amp;EntityType='LinearSchedule'&amp;EntityId='3123e42e-f09b-45ea-aec1-1335fef59238'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130190000 +0000" stop="20261130193000 +0000">
+		<title>Top - African Rhythm Fans - EP144</title>
+		<desc>The TOP 10 is an exclusive collation of the news and the champions causing a buzz on planet sport!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658966'&amp;EntityType='LinearSchedule'&amp;EntityId='44dfe361-2d38-4cc9-be6b-e76e0bdb03f9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130193000 +0000" stop="20261130200000 +0000">
+		<title>Football Nation - Argentina - EP2</title>
+		<desc>Argentina: cradle of Maradona, Messi and an uncompromising footballing culture.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658976'&amp;EntityType='LinearSchedule'&amp;EntityId='2b7fed71-533d-41b4-8350-2267e4f7fc58'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130200000 +0000" stop="20261130203000 +0000">
+		<title>Football's Greatest Stage - Just Fontaine - EP13</title>
+		<desc>Nobody has scored more goals during a single World Cup than Just Fontaine.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658858'&amp;EntityType='LinearSchedule'&amp;EntityId='42723c6e-fb7a-4bca-8c2b-45e528cfb6f6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130203000 +0000" stop="20261130210000 +0000">
+		<title>Flashpoint - Canelo vs Mayweather, Torres Goal, Roger Bannister - EP5</title>
+		<desc>Canelo Alvarez and Mayweather, Torres' goal and Bannister's four minute mile.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658794'&amp;EntityType='LinearSchedule'&amp;EntityId='42fff760-e050-49da-a27a-6c0e742b5045'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130210000 +0000" stop="20261130223000 +0000">
+		<title>Only Live Once - BMX In The Heat - EP26</title>
+		<desc>Welcome again to Only Live Once, where we head for Malaysia for the final stages of the FISE World Series, with the action centring around the spectacular BMX finals in the bike park.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658736'&amp;EntityType='LinearSchedule'&amp;EntityId='2cb205a4-6ba0-4ecf-aa00-e6dfa5f8fdbc'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130223000 +0000" stop="20261130230000 +0000">
+		<title>Chill - Surfing and Wakeboarding - EP1</title>
+		<desc>Chill goes to Rio to follow some of the biggest names in surfing. An inside view with kitesurf world champion Youri Zoon and an intimate training session with a group of wakeboarders.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658980'&amp;EntityType='LinearSchedule'&amp;EntityId='d2dcf78d-a7cf-4570-913c-7274520785a4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130230000 +0000" stop="20261130233000 +0000">
+		<title>Only Live Once - Adidas Rockstars - EP2</title>
+		<desc>Only Live Once takes you climbing with the Rockstars, then to Colorado and to Western Australia for the best of BMX.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658782'&amp;EntityType='LinearSchedule'&amp;EntityId='4bf66e11-afc2-44f5-a3bf-207d497a41f1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261130233000 +0000" stop="20261201000000 +0000">
+		<title>The Short List - Top 10 Most Passionate Fans in Football - EP1</title>
+		<desc>The top 10 of football's most passionate fans.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658862'&amp;EntityType='LinearSchedule'&amp;EntityId='f9200344-4e56-4fbd-bf28-ca098a50cb0c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201000000 +0000" stop="20261201003000 +0000">
+		<title>Football Stars - Andriy Shevchenko - EP2</title>
+		<desc>Marcus Rashford, Andriy Shevchenko, the speediest players of the 2020 European Championship.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658746'&amp;EntityType='LinearSchedule'&amp;EntityId='c4f14ffd-4065-48f1-aa5d-f784bbbc665d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201003000 +0000" stop="20261201010000 +0000">
+		<title>Football's Greatest Stage - Mbappe - EP3</title>
+		<desc>Kylian Mbappé is the modern face of football's biggest stage.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658908'&amp;EntityType='LinearSchedule'&amp;EntityId='3b0e47da-18ce-434a-9473-8c2cd4d145dd'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201010000 +0000" stop="20261201013000 +0000">
+		<title>The Iconic - Great Again - EP34</title>
+		<desc>After a brief absence of trophies, Spain returned to the summit of European football in 2024.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658786'&amp;EntityType='LinearSchedule'&amp;EntityId='a17e39f7-aab1-406f-8579-bd7824c7d321'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201013000 +0000" stop="20261201020000 +0000">
+		<title>Football’s Greatest Stage - The One Man-Team - EP7</title>
+		<desc>At the summit of his craft, Maradona dominated the biggest footballing scenes like no other player before or since.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658790'&amp;EntityType='LinearSchedule'&amp;EntityId='421ee8d1-6ca7-4669-a3de-701de95a297a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201020000 +0000" stop="20261201023000 +0000">
+		<title>Football's Greatest Stage - Diego Maradona - EP2</title>
+		<desc>Diego Maradona is the most influential star to have ever bestrode the greatest scene of football.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658912'&amp;EntityType='LinearSchedule'&amp;EntityId='5184d395-6fdf-4a7c-b6d6-4856f6f2e77d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201023000 +0000" stop="20261201030000 +0000">
+		<title>Top 10 - African Rhythm Fans - EP144</title>
+		<desc>The TOP 10 is an exclusive collation of the news and the champions causing a buzz on planet sport! In the programme, the top 10 of champions who like to dance alongside the biggest stars of African music or even go so far as to sing a little tune alongside their idols…</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658918'&amp;EntityType='LinearSchedule'&amp;EntityId='d0dffcd9-3c95-4c15-9665-5b02bff068db'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201030000 +0000" stop="20261201033000 +0000">
+		<title>Football Nation - Argentina - EP2</title>
+		<desc>Argentina: cradle of Maradona, Messi and an uncompromising footballing culture.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658798'&amp;EntityType='LinearSchedule'&amp;EntityId='5c2a89bc-7a1b-4368-a69a-100aeeed7a17'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201033000 +0000" stop="20261201040000 +0000">
+		<title>Star Rated - Sexy Cricket WAGS - EP11</title>
+		<desc>StaRated, the broadcast where online presenters and experts debate the most important subjects of the world of sports entertainment. Which international footballer organises the most extravagant parties? Which millionaire golfer has the most beautiful residence? Only StaRated is in a position to tell us! In this episode, presenters Will and Maya evaluate the most seductive companions of cricket players.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658753'&amp;EntityType='LinearSchedule'&amp;EntityId='02d65155-f981-45c6-b2cd-83ab8315e29a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201040000 +0000" stop="20261201043000 +0000">
+		<title>Chill - Freestyle and Waterskiing - EP2</title>
+		<desc>Chill meets the girls of the Swatch Pro Tour in the south-west of France, the best riders and local talents in the freestyle section of the PKRA event in Mexico and the guys at the water skiing world cup in Australia.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658807'&amp;EntityType='LinearSchedule'&amp;EntityId='c08f9b44-549b-41d0-8ffd-270a2fcbadde'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201043000 +0000" stop="20261201050000 +0000">
+		<title>Only Live Once - BMX Supercross - EP3</title>
+		<desc>Only Live Once takes you to Holland, where the local BMX Supercross riders defend their turf against the best.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658811'&amp;EntityType='LinearSchedule'&amp;EntityId='48fd66b3-d918-4ff1-8afa-a4d6490fd4aa'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201050000 +0000" stop="20261201053000 +0000">
+		<title>The Short List - Top 10 Most Inspirational Sports Women - EP2</title>
+		<desc>The top 10 of the most inspiring female athletes.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658925'&amp;EntityType='LinearSchedule'&amp;EntityId='b0f6724c-e23e-437a-997b-22a8ee8f00a7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201053000 +0000" stop="20261201060000 +0000">
+		<title>Football Stars - Sancho &amp; Gianluigi Donnarumma - EP3</title>
+		<desc>The end of Euro 2020 brought contrasting emotions for Jordan Sancho and Gianluigi Donnaruma, but it marked the beginning of their international careers.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658850'&amp;EntityType='LinearSchedule'&amp;EntityId='b953b840-2c66-460d-b48f-6bc931ab774f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201060000 +0000" stop="20261201063000 +0000">
+		<title>Heroines - The ACL Knee Crisis Impacting the AFLW - EP12</title>
+		<desc>While the Australian women's football league was only just beginning, a wave of anterior cruciate ligament ruptures proved heart wrenching for many.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658760'&amp;EntityType='LinearSchedule'&amp;EntityId='409c4d22-3dee-452c-ab70-2912a045d9b1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201063000 +0000" stop="20261201070000 +0000">
+		<title>Heroines - The Heat Adaptation Challenges and Fuelling the Female Athlete - EP13</title>
+		<desc>If you have not taken account of climatic conditions on the day of the race, nor of fuel requirements, in hydration or in dormancy, you are already lagging behind the leaders.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658854'&amp;EntityType='LinearSchedule'&amp;EntityId='ef03d3eb-2213-49bb-9d92-0dbc2fdfe8ea'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201070000 +0000" stop="20261201073000 +0000">
+		<title>Heroines - Activism … Sportswomen Getting Heard - EP5</title>
+		<desc>The highlighting of inequalities between the sexes, differences in remuneration and discrimination is increasingly impactful due to athletes who use their fame and their platform to make themselves heard.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658868'&amp;EntityType='LinearSchedule'&amp;EntityId='204f0b1a-4d31-44c7-8f1f-11f46813ea15'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201073000 +0000" stop="20261201080000 +0000">
+		<title>Heroines - Landmark Moments - EP11</title>
+		<desc>Today, the status of women's sport is the fruit of a poignant history. The female US basketball player Caitlin Clark is in the process of constructing her own historic trajectory.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658769'&amp;EntityType='LinearSchedule'&amp;EntityId='3c4d7a0b-f5a6-408d-add1-d101f4944ee4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201080000 +0000" stop="20261201083000 +0000">
+		<title>Heroines - Women's Sports Movement - EP1</title>
+		<desc>Women's sport is not simply experiencing a passing fad. It is a genuine movement.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658872'&amp;EntityType='LinearSchedule'&amp;EntityId='4e50552b-9348-4f68-a25f-251259369629'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201083000 +0000" stop="20261201090000 +0000">
+		<title>Heroines - Leadership and Coaching - EP4</title>
+		<desc>Despite their excellent qualifications, women still struggle to accede to key posts in sport, like head coach or CEO. Questions remain as to the reasons for this choice.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658815'&amp;EntityType='LinearSchedule'&amp;EntityId='5f85f186-b174-4518-b6e2-a4146c9ca81c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201090000 +0000" stop="20261201093000 +0000">
+		<title>Star Rated - Male Role Models - EP12</title>
+		<desc>Your favourite sports stars observed away from the ground in 'Star Rated'!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658819'&amp;EntityType='LinearSchedule'&amp;EntityId='7605071f-84ba-4073-b010-0b4a1c129083'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201093000 +0000" stop="20261201100000 +0000">
+		<title>Chill - Surfing, Wakeboarding and Kitesurfing - EP3</title>
+		<desc>Chill travels to France to join some of the biggest names of female surfing for a day's relaxation. An inside look at the technique needed to perform at the highest level in kitesurfing. A meeting with Izuki Tanaka.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658823'&amp;EntityType='LinearSchedule'&amp;EntityId='0dfc8328-37bf-4cd4-a603-de0571a03261'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201100000 +0000" stop="20261201103000 +0000">
+		<title>Only Live Once - FMX Freestyle - EP4</title>
+		<desc>Only Live Once heads for Switzerland for the FMX freestyle, and to the mountains of Colorado for the Teva Mountain Games, followed by Hill Chasers.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658832'&amp;EntityType='LinearSchedule'&amp;EntityId='12f026f4-af10-4c66-80f9-a61bef8fbe7f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201103000 +0000" stop="20261201110000 +0000">
+		<title>The Short List - Top 10 Athletes Who Competed for Multiple Nations - EP3</title>
+		<desc>Countdown of the 10 best athletes who have competed for several nations.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658836'&amp;EntityType='LinearSchedule'&amp;EntityId='eda07d81-d8a8-4112-bf6f-9561d5531a4c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201110000 +0000" stop="20261201113000 +0000">
+		<title>Football Stars - Captain Chiellini - EP4</title>
+		<desc>Captain Chiellini, as tough as they come.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658888'&amp;EntityType='LinearSchedule'&amp;EntityId='fddc24ac-7faf-4577-9cf1-a82519f2eaee'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201113000 +0000" stop="20261201120000 +0000">
+		<title>Star Attraction - The Dream Team - EP53</title>
+		<desc>The secret and mysterious lives of the greatest figures of sport, with the triplet marathon runners of the Trio in Rio, British diver Tom Daley and many others.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658778'&amp;EntityType='LinearSchedule'&amp;EntityId='3fa25785-4b78-4682-9a81-f87a28f7bcc6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201120000 +0000" stop="20261201123000 +0000">
+		<title>Heroines - IOC New Female President - EP13</title>
+		<desc>A new era has opened in the International Olympic Committee with the arrival of Kirsty Coventry as its president, a first for a woman… and it's excellent news for women in sport.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658933'&amp;EntityType='LinearSchedule'&amp;EntityId='c501c400-17de-4923-b09f-95210bbaa5ed'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201123000 +0000" stop="20261201130000 +0000">
+		<title>Foul Play - Sun Yang - EP17</title>
+		<desc>The eight year suspension for doping of swimmer Sun Yang, the USA's Ryan Lochte is unmasked in Rio and the Australian Dawn Fraser hunts for memories at Tokyo 1964.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658942'&amp;EntityType='LinearSchedule'&amp;EntityId='0eedc5d8-7368-4465-8113-d5148ad5d7be'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201130000 +0000" stop="20261201133000 +0000">
+		<title>Heroines - History and Evolution - EP6</title>
+		<desc>Celebrate the key milestones of the history and evolution of women's sport.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658840'&amp;EntityType='LinearSchedule'&amp;EntityId='da933570-77bb-4a9e-aa51-c27f4fc863ab'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201133000 +0000" stop="20261201140000 +0000">
+		<title>Star Attraction - Allyson Felix - EP61</title>
+		<desc>In this episode of Star Attraction you will meet the great mountain bike champion Rachel Atherton as well as Andy Murray, who gives a tennis lesson to David Beckham's son Romeo. Finally we look back at the Olympic Games of Allyson Felix.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658876'&amp;EntityType='LinearSchedule'&amp;EntityId='236592d8-4318-4981-88e7-2ffa426a4e1b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201140000 +0000" stop="20261201143000 +0000">
+		<title>Sports Woman - Willpower - EP18</title>
+		<desc>In this edition of Sportswoman, we look at the athletes with the most desire.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658844'&amp;EntityType='LinearSchedule'&amp;EntityId='1e827b47-8a33-43c5-9dd4-0f2a35363092'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201143000 +0000" stop="20261201150000 +0000">
+		<title>Star Rated - Worst Role Models - EP13</title>
+		<desc>Your favourite sports stars observed away from the ground in 'Star Rated'!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658950'&amp;EntityType='LinearSchedule'&amp;EntityId='09dcd64f-b8ec-4979-803d-b5b8c83ec614'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201150000 +0000" stop="20261201153000 +0000">
+		<title>Chill - Freddy Krueger and Ski Jumping - EP4</title>
+		<desc>Freddy the Nightmare Krueger is the uncontested legend of ski flying. Chill meets him to find out about his motivation and passion which impel him to seek perfection.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658880'&amp;EntityType='LinearSchedule'&amp;EntityId='47ab21ed-d737-4a07-806d-67843aa5e3f9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201153000 +0000" stop="20261201160000 +0000">
+		<title>Only Live Once - FISE - EP5</title>
+		<desc>Only Live Once goes to the Bowl-a-rama in Bondi, Australia, to meet some of the greatest sporting veterans. The FISE is becoming one of the best extreme events on the calendar and we head to Montpellier for BMX.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17658884'&amp;EntityType='LinearSchedule'&amp;EntityId='b6b85308-526a-4cdd-9460-5c1d80ab64e3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556888" start="20261201160000 +0000" stop="20261201163000 +0000">
+		<title>The Short List - Top 10 Sporting Moments That Inspired Movies - EP4</title>
+		<desc>Here are the top 10 sporting moments which have inspired films.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17676253'&amp;EntityType='LinearSchedule'&amp;EntityId='f3782864-173a-412f-9d14-cf0f0a98bc8e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130163000 +0000" stop="20261130170000 +0000">
+		<title>Thomas Edison's Secret Lab - Nicky’s Compass Goes South / A Gem of a Deal - EP101</title>
+		<desc>When the SECRET LAB KIDS head off to rescue some stranded hikers with the aid of Nicky’s cell phone compass her battery fizzles out and the team must return to the lab and build a conventional compass</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659078'&amp;EntityType='LinearSchedule'&amp;EntityId='e253c41f-d6f9-4d02-ae14-b249b8806790'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130170000 +0000" stop="20261130173000 +0000">
+		<title>Shaq's Garage - Pilot - EP101</title>
+		<desc>When a mother loses control of her baby stroller, the Shaq Paq works together to return her baby safe and sound.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659000'&amp;EntityType='LinearSchedule'&amp;EntityId='51683014-a213-4b43-bb2a-28bed44ef263'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130173000 +0000" stop="20261130174500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep1 - EP1</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659230'&amp;EntityType='LinearSchedule'&amp;EntityId='584f4c69-0960-421d-abbd-57dcd72fb98f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130174500 +0000" stop="20261130180000 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep1 - EP101</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659334'&amp;EntityType='LinearSchedule'&amp;EntityId='47fac631-4b7c-45fd-8b23-aa104533e414'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130180000 +0000" stop="20261130183500 +0000">
+		<title>Kids' Planet - How to behave at the table? - EP101</title>
+		<desc>In this first episode of Kids' Planet, Nova will invite the children to accompany her on their first adventure together. The tour will take them to know and discover how they should behave at the table, learning that cutlery is a very important tool and that they have their own language.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659082'&amp;EntityType='LinearSchedule'&amp;EntityId='6be5d299-3027-434d-ab31-de8bf3499bfd'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130183500 +0000" stop="20261130185000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659342'&amp;EntityType='LinearSchedule'&amp;EntityId='2f31e6a2-391f-4035-bb54-0e7e5418a044'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130185000 +0000" stop="20261130190500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep1 - EP101</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659243'&amp;EntityType='LinearSchedule'&amp;EntityId='e24aac00-0a77-488b-a5f8-0c5cb59b28f3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130190500 +0000" stop="20261130193000 +0000">
+		<title>Rainbow Rangers S1 - Tree Hugger / Turtle in a Net - EP102</title>
+		<desc>The Rangers have to save a forest from destruction. / The Rangers have to save a turtle caught in a fishing net.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659089'&amp;EntityType='LinearSchedule'&amp;EntityId='74a38316-1972-4cc7-9ad2-9f25917cb071'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130193000 +0000" stop="20261130200000 +0000">
+		<title>Shaq's Garage - The Contest - EP102</title>
+		<desc>Biggie D enters a truck pull contest but soon realizes he'll need more training to win the gold.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659346'&amp;EntityType='LinearSchedule'&amp;EntityId='96a351d9-8b41-4f21-a57d-0dda38d90d07'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130200000 +0000" stop="20261130202500 +0000">
+		<title>Rainbow Rangers S2 - The Earth Needs Their Kelp / Iceberg Ahead - EP201</title>
+		<desc>The Rangers must return balance to an ocean environment; a large iceberg calves, leaving a floe on a collision course for a clan of polar bears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659350'&amp;EntityType='LinearSchedule'&amp;EntityId='c153ba51-9e0f-4496-a405-90e7b8438ea8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130202500 +0000" stop="20261130204500 +0000">
+		<title>Giselle and the Green Team - The Case of the Creeping Development - EP101</title>
+		<desc>Gisele and the Green Team fight Nick Slick and his building of a New Hotel to save a beach and a bunch of sea turtle eggs.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659254'&amp;EntityType='LinearSchedule'&amp;EntityId='fb8187f5-91a9-45d8-be9f-2300dff53b0c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130204500 +0000" stop="20261130205500 +0000">
+		<title>Mellodees - ABC's Song - EP1</title>
+		<desc>Learn the alphabet while you dance and sing-a-long with Dee!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659004'&amp;EntityType='LinearSchedule'&amp;EntityId='032aef83-ac66-4b90-b6bc-890b17f2528c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130205500 +0000" stop="20261130211000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep2 - EP102</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659266'&amp;EntityType='LinearSchedule'&amp;EntityId='4252c52a-37e8-4dae-bb58-0658515a2c62'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130211000 +0000" stop="20261130214000 +0000">
+		<title>Thomas Edison's Secret Lab - The Eagle Has Landed / Bee-Gone - EP102</title>
+		<desc>When a power company worker finds an abandoned eagle’s nest precariously perched atop a wind turbine the SECRET LAB KIDS build a homemade rocket to fire a rope up to him so he can lower the nest to safety. / When JD and Kent discover there’s a shortage of beeswax for their surfboards, it leads to the discovery that all the local honeybees have vanished from the beehives.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659055'&amp;EntityType='LinearSchedule'&amp;EntityId='78ebb380-3523-48bd-991e-a6b6daeb1c34'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130214000 +0000" stop="20261130220000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep3 - EP3</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659150'&amp;EntityType='LinearSchedule'&amp;EntityId='9ffb599c-ed0a-490f-8296-8740e9911f92'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130220000 +0000" stop="20261130223000 +0000">
+		<title>Rainbow Rangers S1 - Go with the Rainbow Floe / Northern Lights - EP101</title>
+		<desc>The Rangers save a baby polar bear stranded on an ice floe. / The Rangers lose their Spectra Scooters while helping a seal family and discover the Northern Lights.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659362'&amp;EntityType='LinearSchedule'&amp;EntityId='29799b81-fce2-4ef6-a875-f7e4d8d69a3f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130223000 +0000" stop="20261130230000 +0000">
+		<title>Thomas Edison's Secret Lab - Nicky’s Compass Goes South / A Gem of a Deal - EP101</title>
+		<desc>When the SECRET LAB KIDS head off to rescue some stranded hikers with the aid of Nicky’s cell phone compass her battery fizzles out and the team must return to the lab and build a conventional compass</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659276'&amp;EntityType='LinearSchedule'&amp;EntityId='d8c9f86c-e194-46db-a615-9839348922b2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130230000 +0000" stop="20261130233000 +0000">
+		<title>Shaq's Garage - Pilot - EP101</title>
+		<desc>When a mother loses control of her baby stroller, the Shaq Paq works together to return her baby safe and sound.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659157'&amp;EntityType='LinearSchedule'&amp;EntityId='eee7cc81-9ae1-402c-93e8-c18b4b56f8a1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130233000 +0000" stop="20261130234500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep1 - EP1</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659009'&amp;EntityType='LinearSchedule'&amp;EntityId='f9e25da0-ecde-44d2-bcfb-93408d3609b8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261130234500 +0000" stop="20261201000000 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep1 - EP101</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659059'&amp;EntityType='LinearSchedule'&amp;EntityId='01c1dc7a-b31c-4e69-a7eb-aa06eb47413b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201000000 +0000" stop="20261201003500 +0000">
+		<title>Kids' Planet - How to behave at the table? - EP101</title>
+		<desc>In this first episode of Kids' Planet, Nova will invite the children to accompany her on their first adventure together. The tour will take them to know and discover how they should behave at the table, learning that cutlery is a very important tool and that they have their own language.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659066'&amp;EntityType='LinearSchedule'&amp;EntityId='666bf283-d67d-49a5-a91c-a42d4b2d16dc'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201003500 +0000" stop="20261201005000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659161'&amp;EntityType='LinearSchedule'&amp;EntityId='8d0c5c03-e385-474f-b492-ab8f99cdc90b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201005000 +0000" stop="20261201010500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep1 - EP101</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659020'&amp;EntityType='LinearSchedule'&amp;EntityId='91705061-114f-44fe-a483-4163d983c89a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201010500 +0000" stop="20261201013000 +0000">
+		<title>Rainbow Rangers S1 - Tree Hugger / Turtle in a Net - EP102</title>
+		<desc>The Rangers have to save a forest from destruction. / The Rangers have to save a turtle caught in a fishing net.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659367'&amp;EntityType='LinearSchedule'&amp;EntityId='a38798ca-196f-42a1-9b71-630d4a3df7f3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201013000 +0000" stop="20261201020000 +0000">
+		<title>Shaq's Garage - The Contest - EP102</title>
+		<desc>Biggie D enters a truck pull contest but soon realizes he'll need more training to win the gold.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659070'&amp;EntityType='LinearSchedule'&amp;EntityId='d435ef5c-ae79-4e19-9822-78ba5cdd1d09'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201020000 +0000" stop="20261201023000 +0000">
+		<title>Rainbow Rangers S2 - The Earth Needs Their Kelp / Iceberg Ahead - EP201</title>
+		<desc>The Rangers must return balance to an ocean environment; a large iceberg calves, leaving a floe on a collision course for a clan of polar bears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659120'&amp;EntityType='LinearSchedule'&amp;EntityId='fe45cef0-2106-4828-9188-8a730e791d57'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201023000 +0000" stop="20261201024500 +0000">
+		<title>Giselle and the Green Team - The Case of the Creeping Development - EP101</title>
+		<desc>Gisele and the Green Team fight Nick Slick and his building of a New Hotel to save a beach and a bunch of sea turtle eggs.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659287'&amp;EntityType='LinearSchedule'&amp;EntityId='be71a316-e5c7-4dab-b865-007d7c0a9378'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201024500 +0000" stop="20261201025500 +0000">
+		<title>Mellodees - ABC's Song - EP1</title>
+		<desc>Learn the alphabet while you dance and sing-a-long with Dee!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659292'&amp;EntityType='LinearSchedule'&amp;EntityId='7f3f62e2-8739-4041-9044-1131c12f2108'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201025500 +0000" stop="20261201031000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep2 - EP102</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659371'&amp;EntityType='LinearSchedule'&amp;EntityId='d0a121d2-c776-4c80-81ac-29a484d12299'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201031000 +0000" stop="20261201034000 +0000">
+		<title>Thomas Edison's Secret Lab - The Eagle Has Landed / Bee-Gone - EP102</title>
+		<desc>When a power company worker finds an abandoned eagle’s nest precariously perched atop a wind turbine the SECRET LAB KIDS build a homemade rocket to fire a rope up to him so he can lower the nest to safety. / When JD and Kent discover there’s a shortage of beeswax for their surfboards, it leads to the discovery that all the local honeybees have vanished from the beehives.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659127'&amp;EntityType='LinearSchedule'&amp;EntityId='e9d8324c-a72a-4b31-a4fb-3020985ccbdb'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201034000 +0000" stop="20261201040000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep3 - EP3</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659025'&amp;EntityType='LinearSchedule'&amp;EntityId='c4973460-3377-433b-97b0-f0a586cd159e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201040000 +0000" stop="20261201043000 +0000">
+		<title>Rainbow Rangers S1 - Go with the Rainbow Floe / Northern Lights - EP101</title>
+		<desc>The Rangers save a baby polar bear stranded on an ice floe. / The Rangers lose their Spectra Scooters while helping a seal family and discover the Northern Lights.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659131'&amp;EntityType='LinearSchedule'&amp;EntityId='3d64d277-092f-4771-bfc0-5f466a8b0f7e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201043000 +0000" stop="20261201050000 +0000">
+		<title>Thomas Edison's Secret Lab - Nicky’s Compass Goes South / A Gem of a Deal - EP101</title>
+		<desc>When the SECRET LAB KIDS head off to rescue some stranded hikers with the aid of Nicky’s cell phone compass her battery fizzles out and the team must return to the lab and build a conventional compass</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659302'&amp;EntityType='LinearSchedule'&amp;EntityId='bd7b5b64-3526-4c94-a9a7-8861f6bfb7bc'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201050000 +0000" stop="20261201053000 +0000">
+		<title>Shaq's Garage - Pilot - EP101</title>
+		<desc>When a mother loses control of her baby stroller, the Shaq Paq works together to return her baby safe and sound.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659135'&amp;EntityType='LinearSchedule'&amp;EntityId='761334a6-a35a-42d8-a902-8d60382ae39c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201053000 +0000" stop="20261201054500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep1 - EP1</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659029'&amp;EntityType='LinearSchedule'&amp;EntityId='40abe63f-d1ac-4f29-b830-6df2608a10a8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201054500 +0000" stop="20261201060000 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep1 - EP101</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659142'&amp;EntityType='LinearSchedule'&amp;EntityId='a25d1506-d3d0-4075-82d1-ab30b7c15b86'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201060000 +0000" stop="20261201063000 +0000">
+		<title>Kids' Planet - How to behave at the table? - EP101</title>
+		<desc>In this first episode of Kids' Planet, Nova will invite the children to accompany her on their first adventure together. The tour will take them to know and discover how they should behave at the table, learning that cutlery is a very important tool and that they have their own language.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659146'&amp;EntityType='LinearSchedule'&amp;EntityId='d5032138-b138-4bbb-9357-f4470115ced7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201063000 +0000" stop="20261201065000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659378'&amp;EntityType='LinearSchedule'&amp;EntityId='4631816c-a34a-4822-88cc-62d94760eeeb'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201065000 +0000" stop="20261201070000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep1 - EP101</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659096'&amp;EntityType='LinearSchedule'&amp;EntityId='8ee41299-e399-463f-b433-182a0a4a6c9c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201070000 +0000" stop="20261201073000 +0000">
+		<title>Rainbow Rangers S1 - Tree Hugger / Turtle in a Net - EP102</title>
+		<desc>The Rangers have to save a forest from destruction. / The Rangers have to save a turtle caught in a fishing net.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659222'&amp;EntityType='LinearSchedule'&amp;EntityId='25aa5488-64f9-4b63-a3b4-c0f41755a61e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201073000 +0000" stop="20261201080000 +0000">
+		<title>Shaq's Garage - The Contest - EP102</title>
+		<desc>Biggie D enters a truck pull contest but soon realizes he'll need more training to win the gold.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659171'&amp;EntityType='LinearSchedule'&amp;EntityId='580d743c-15b6-4fb6-b4b1-5bc6198dd967'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201080000 +0000" stop="20261201082500 +0000">
+		<title>Rainbow Rangers S2 - The Earth Needs Their Kelp / Iceberg Ahead - EP201</title>
+		<desc>The Rangers must return balance to an ocean environment; a large iceberg calves, leaving a floe on a collision course for a clan of polar bears.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659034'&amp;EntityType='LinearSchedule'&amp;EntityId='2f5a7333-e0d5-4cd9-abb5-2b43362e7620'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201082500 +0000" stop="20261201084500 +0000">
+		<title>Giselle and the Green Team - The Case of the Creeping Development - EP101</title>
+		<desc>Gisele and the Green Team fight Nick Slick and his building of a New Hotel to save a beach and a bunch of sea turtle eggs.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659040'&amp;EntityType='LinearSchedule'&amp;EntityId='f06754da-e15f-475b-924c-270f4cdb3ad4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201084500 +0000" stop="20261201085500 +0000">
+		<title>Mellodees - ABC's Song - EP1</title>
+		<desc>Learn the alphabet while you dance and sing-a-long with Dee!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659384'&amp;EntityType='LinearSchedule'&amp;EntityId='05ef4bc2-32f1-4bd9-9dcf-5248521c9dc9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201085500 +0000" stop="20261201091000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep2 - EP102</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659175'&amp;EntityType='LinearSchedule'&amp;EntityId='bb365b38-b42c-46fb-a744-d0320831c02b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201091000 +0000" stop="20261201094000 +0000">
+		<title>Thomas Edison's Secret Lab - The Eagle Has Landed / Bee-Gone - EP102</title>
+		<desc>When a power company worker finds an abandoned eagle’s nest precariously perched atop a wind turbine the SECRET LAB KIDS build a homemade rocket to fire a rope up to him so he can lower the nest to safety. / When JD and Kent discover there’s a shortage of beeswax for their surfboards, it leads to the discovery that all the local honeybees have vanished from the beehives.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659179'&amp;EntityType='LinearSchedule'&amp;EntityId='c3088ecf-e82d-405b-bc34-37980cc25a3e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201094000 +0000" stop="20261201100000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep3 - EP3</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659100'&amp;EntityType='LinearSchedule'&amp;EntityId='117074a7-78be-4afc-abb5-24cab8d3a871'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201100000 +0000" stop="20261201102500 +0000">
+		<title>Rainbow Rangers S1 - Monarch Migration / That Sinking Feeling - EP4</title>
+		<desc>The Rangers help a kaleidoscope of butterflies migrate to their new home in Mexico. / The Rangers try to save a mother horse from a sinkhole... but end up falling in themselves.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659392'&amp;EntityType='LinearSchedule'&amp;EntityId='e1d07fc6-d538-41eb-a0d0-3e263512a308'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201102500 +0000" stop="20261201105500 +0000">
+		<title>Shaq's Garage - Big Bad Car - EP4</title>
+		<desc>Klaus's claim of being the fastest car in the world is put to the test.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659183'&amp;EntityType='LinearSchedule'&amp;EntityId='01a71fad-d5fb-41af-b107-df11fa652ebe'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201105500 +0000" stop="20261201112500 +0000">
+		<title>Rainbow Rangers S2 - Backyard Bird Feeder / If You Can't Stand the Heat - EP2</title>
+		<desc>A backyard feeder is too close to a glass window, and the Rangers need to find another way to safely feed the birds; when the Rangers act to save animals from a forest fire, they jump the gun and accidentally put out a controlled burn.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659190'&amp;EntityType='LinearSchedule'&amp;EntityId='19ba1e92-c9f5-4fbf-843d-3b88cf1b5123'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201112500 +0000" stop="20261201114000 +0000">
+		<title>Giselle and the Green Team - The Case of the Illicit Arsenic - EP4</title>
+		<desc>Gisele and her Green Team fight Nick Slick from reopening a enviormentally dangerous Gold Mine.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659194'&amp;EntityType='LinearSchedule'&amp;EntityId='0d66c6aa-bca2-4397-9dcc-2a4ac01b67e8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201114000 +0000" stop="20261201115500 +0000">
+		<title>Mellodees - Jingle Bells - EP18</title>
+		<desc>Is that Santa Claus I see? Come join the fun and help Santa deliver presents!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659044'&amp;EntityType='LinearSchedule'&amp;EntityId='498fb0a9-afd9-44d8-bc16-5465a0c4010c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201115500 +0000" stop="20261201120500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep4 - EP4</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659198'&amp;EntityType='LinearSchedule'&amp;EntityId='2efd501d-fd34-4fe9-9ebc-d00be8264d5e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201120500 +0000" stop="20261201123500 +0000">
+		<title>Thomas Edison's Secret Lab - Stranger in a Strange Lab” (Christmas Part 1) / Sturm und Drag” (Christmas Part 2) - EP24</title>
+		<desc>It’s just a few days before Christmas when a mysterious elderly friend of Edison’s visits the Secret Lab and asks the kids to help him with an urgent, top-secret project, they have to follow him through a wormhole to the North Pole to get to his own secret lab. / The Secret Lab Kids race an impossible deadline to finish a secret new aircraft -that must fly around the world in a single night - for the mysterious, jovial character named "Bob.”</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659313'&amp;EntityType='LinearSchedule'&amp;EntityId='3702537f-7d8d-4564-aff2-a3a37b537cf0'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201123500 +0000" stop="20261201125500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep4 - EP4</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659320'&amp;EntityType='LinearSchedule'&amp;EntityId='d3689969-b907-4ec1-9a66-680a7b7543b1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201125500 +0000" stop="20261201132500 +0000">
+		<title>Rainbow Rangers S1 - When Beetles Bark / Pollution Island - EP3</title>
+		<desc>The Rangers have to stop bark beetles from destroying a forest. / The Rangers go help a hermit crab and find an island covered in plastic garbage.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659324'&amp;EntityType='LinearSchedule'&amp;EntityId='caa44289-9437-4f80-979a-44f76209713a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201132500 +0000" stop="20261201135500 +0000">
+		<title>Thomas Edison's Secret Lab - All the Heavy Lifting” (Christmas Part 3) / ’Twas the Night Before Liftoff” (Christmas Part 4) - EP25</title>
+		<desc>While our heroes try to figure out how to carry thousands of tons of “packages” aboard Bob's secret aircraft (with an odd robotic assistant named Rupert hindering their efforts), Von Bolt suspects that Bob is keeping a very big secret from them. / With time running out, the Secret Lab Kids must invent a cloaking device to make Bob’s new airship invisible to everyone on the ground – but find themselves locked out of Bob’s impenetrable mountain secret lab and must use science to get back inside!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659202'&amp;EntityType='LinearSchedule'&amp;EntityId='6bcfa57c-8eba-45c3-b74e-ed214d673edf'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201135500 +0000" stop="20261201142500 +0000">
+		<title>Shaq's Garage - The Big Trail - EP3</title>
+		<desc>Queenie is too big to go through the fancy carwash she saw on TV, the Shaq Paq has to find a way to cheer her up.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659051'&amp;EntityType='LinearSchedule'&amp;EntityId='977857d3-cd43-4a57-9928-f1768a575eb4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201142500 +0000" stop="20261201144000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659104'&amp;EntityType='LinearSchedule'&amp;EntityId='2a123383-18e6-4c93-b0cc-75e181a60a3e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201144000 +0000" stop="20261201145500 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep2 - EP2</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659108'&amp;EntityType='LinearSchedule'&amp;EntityId='d54db7e4-caf9-4973-9371-f4abb739a568'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201145500 +0000" stop="20261201153000 +0000">
+		<title>Kids' Planet - Urbanity - EP2</title>
+		<desc>In this episode of Kids' Planet, Nova will guide the children through an exciting journey through the world of "Urbanity" where the children will discover that with a good attitude and respecting all people equally, their life will be more fun, happy, and surrounded by friends!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659112'&amp;EntityType='LinearSchedule'&amp;EntityId='ae112897-725d-4f79-abe3-a772bbad19b5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201153000 +0000" stop="20261201154500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep3 - EP3</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17659209'&amp;EntityType='LinearSchedule'&amp;EntityId='b3ef470b-ec3a-4873-8517-611ad700e82c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201154500 +0000" stop="20261201160000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep3 - EP3</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17659116'&amp;EntityType='LinearSchedule'&amp;EntityId='a292989a-65d2-46fa-ab91-9676cd533a6c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261201160000 +0000" stop="20261201163000 +0000">
+		<title>Rainbow Rangers S1 - Monarch Migration / That Sinking Feeling - EP4</title>
+		<desc>The Rangers help a kaleidoscope of butterflies migrate to their new home in Mexico. / The Rangers try to save a mother horse from a sinkhole... but end up falling in themselves.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17676095'&amp;EntityType='LinearSchedule'&amp;EntityId='39cc1ee6-1fab-4166-9d86-dac1f8d580e0'&amp;Width=1280&amp;Height=720" />
 	</programme>
 </tv>
