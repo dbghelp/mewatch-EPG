@@ -44,14 +44,6 @@
 		<display-name>LIVE 6</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='6318758'&amp;EntityType='Item'&amp;EntityId='204746'&amp;Width=519&amp;Height=250" />
 	</channel>
-	<channel id="497989">
-		<display-name>LIVE 7</display-name>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='8275501'&amp;EntityType='Item'&amp;EntityId='497989'&amp;Width=583&amp;Height=250" />
-	</channel>
-	<channel id="554063">
-		<display-name>LIVE 8</display-name>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9530109'&amp;EntityType='Item'&amp;EntityId='554063'&amp;Width=587&amp;Height=250" />
-	</channel>
 	<channel id="558278">
 		<display-name>MasterChef</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='10089891'&amp;EntityType='Item'&amp;EntityId='558278'&amp;Width=62&amp;Height=59" />
@@ -95,6 +87,14 @@
 	<channel id="558279">
 		<display-name>Vijay Takkar</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='13200785'&amp;EntityType='Item'&amp;EntityId='558279'&amp;Width=157&amp;Height=250" />
+	</channel>
+	<channel id="557763">
+		<display-name>FIFA+</display-name>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358830'&amp;EntityType='Item'&amp;EntityId='557763'&amp;Width=264&amp;Height=250" />
+	</channel>
+	<channel id="558112">
+		<display-name>W-Sport</display-name>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358826'&amp;EntityType='Item'&amp;EntityId='558112'&amp;Width=409&amp;Height=250" />
 	</channel>
 	<programme channel="97098" start="20261207160000 +0000" stop="20261207163000 +0000">
 		<title>Thai Street Food: Best Kept Secrets - EP 2</title>
@@ -428,7 +428,7 @@
 	</programme>
 	<programme channel="97104" start="20261208021600 +0000" stop="20261208023000 +0000">
 		<title>The Wonder Shop - EP 335</title>
-		<desc>The Wonder Shop brings you curated deals and our hosts test out the products so you know exactly what you're buying! We want to inspire you to shop smarter through entertaining content. Watch and shop with our hosts as they introduce you to the latest shopping trends and amazing deals from Health &amp; Beauty, Home &amp; Living, Food &amp; Beverage and many more! Find out on wondershop.sg or call our sales hotline 6386 8686 from Mon-Fri, 9am-6pm, Sat-Sun 8am-4pm.</desc>
+		<desc>Bu Shen Yi Jing Wan is a 15-herb formula developed and used for over 10 years by Singapore Thong Chai Medical Institution. In TCM, it is traditionally used to support vitality and address fatigue, as well as soreness and weakness in the lower back and knees. Made by Yi Shi Yuan in a GMP-certified facility in Singapore. Suitable for adult men and women.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17902902'&amp;EntityType='LinearSchedule'&amp;EntityId='86a5f5f9-e609-4640-a100-516cc95b5d7b'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97104" start="20261208023000 +0000" stop="20261208033000 +0000">
@@ -1327,54 +1327,24 @@
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17825844'&amp;EntityType='LinearSchedule'&amp;EntityId='ae7c5339-8349-4758-83a8-9e9337e0c111'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="98202" start="20261207160000 +0000" stop="20261208160000 +0000">
-		<title>No Programme available now. Next Broadcast on 10th December, Thursday 09.30pm. FIFA U-17 World Cup Qatar 2026™ Semi-final</title>
-		<desc>LIVE 5 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final on 10th December, Thursday 09.30pm. Please stay tuned!</desc>
+		<title>No Programme available now. Next Broadcast on 10th December, Thursday 09.30pm. FIFA U-17 World Cup Qatar 2026™ Semi-final: Spain vs Senegal</title>
+		<desc>LIVE 5 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final: Spain vs Senegal on 10th December, Thursday 09.30pm. Please stay tuned!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17994972'&amp;EntityType='LinearSchedule'&amp;EntityId='4139fcff-f41c-4e8f-a3b5-455da1a2aac3'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="98202" start="20261208160000 +0000" stop="20261209160000 +0000">
-		<title>No Programme available now. Next Broadcast on 10th December, Thursday 09.30pm. FIFA U-17 World Cup Qatar 2026™ Semi-final</title>
-		<desc>LIVE 5 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final on 10th December, Thursday 09.30pm. Please stay tuned!</desc>
+		<title>No Programme available now. Next Broadcast on 10th December, Thursday 09.30pm. FIFA U-17 World Cup Qatar 2026™ Semi-final: Spain vs Senegal</title>
+		<desc>LIVE 5 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final: Spain vs Senegal on 10th December, Thursday 09.30pm. Please stay tuned!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17994989'&amp;EntityType='LinearSchedule'&amp;EntityId='5ab9a11c-ac0a-4688-96b7-9895f7332d7c'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="204746" start="20261207160000 +0000" stop="20261208160000 +0000">
-		<title>No Programme available now. Next Broadcast on 11th December, Friday 12.00am. FIFA U-17 World Cup Qatar 2026™ Semi-final</title>
-		<desc>LIVE 6 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final on 11th December, Friday 12.00am. Please stay tuned!</desc>
+		<title>No Programme available now. Next Broadcast on 11th December, Friday 12.00am. FIFA U-17 World Cup Qatar 2026™ Semi-final: Fance vs Itay</title>
+		<desc>LIVE 6 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final: Fance vs Itay on 11th December, Friday 12.00am. Please stay tuned!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17779205'&amp;EntityType='LinearSchedule'&amp;EntityId='32aa151b-c49f-49cb-bf1f-b19585e02abf'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="204746" start="20261208160000 +0000" stop="20261209160000 +0000">
-		<title>No Programme available now. Next Broadcast on 11th December, Friday 12.00am. FIFA U-17 World Cup Qatar 2026™ Semi-final</title>
-		<desc>LIVE 6 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final on 11th December, Friday 12.00am. Please stay tuned!</desc>
+		<title>No Programme available now. Next Broadcast on 11th December, Friday 12.00am. FIFA U-17 World Cup Qatar 2026™ Semi-final: Fance vs Itay</title>
+		<desc>LIVE 6 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final: Fance vs Itay on 11th December, Friday 12.00am. Please stay tuned!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17826766'&amp;EntityType='LinearSchedule'&amp;EntityId='21bba265-5055-45ba-b27e-8e73bc873498'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="497989" start="20261207150000 +0000" stop="20261207170000 +0000">
-		<title>FIFA U-17 World Cup Qatar 2026™ Quarter-final: Mali vs Senegal</title>
-		<desc>The FIFA U-17 World Cup Qatar 2026™ brings together 48 of the world’s best youth national teams to compete for football’s ultimate U-17 title. The tournament showcases the next generation of football stars as they battle through the group stages and knockout rounds for a chance to be crowned world champions.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17994731'&amp;EntityType='LinearSchedule'&amp;EntityId='44f92a79-9c07-4254-b652-b845109c56ef'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="497989" start="20261207170000 +0000" stop="20261208160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17780346'&amp;EntityType='LinearSchedule'&amp;EntityId='c4e9ab55-93f7-4cf9-9682-5f451b3ca443'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="497989" start="20261208160000 +0000" stop="20261209160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17830951'&amp;EntityType='LinearSchedule'&amp;EntityId='1e0191e5-b0d7-4d65-abe2-a2729222c56d'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="554063" start="20261207160000 +0000" stop="20261207180000 +0000">
-		<title>FIFA U-17 World Cup Qatar 2026™ Quarter-final: Spain vs Argentina</title>
-		<desc>The FIFA U-17 World Cup Qatar 2026™ brings together 48 of the world’s best youth national teams to compete for football’s ultimate U-17 title. The tournament showcases the next generation of football stars as they battle through the group stages and knockout rounds for a chance to be crowned world champions.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17994735'&amp;EntityType='LinearSchedule'&amp;EntityId='0e2cad84-cd9b-42bd-bcb7-46e1b5f52b6c'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="554063" start="20261207180000 +0000" stop="20261208160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780350'&amp;EntityType='LinearSchedule'&amp;EntityId='d56af839-0aaf-4655-a165-337e1828db11'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="554063" start="20261208160000 +0000" stop="20261209160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17830699'&amp;EntityType='LinearSchedule'&amp;EntityId='ea23c25c-c546-4e6a-bfd0-66e4d4de4a6c'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="558278" start="20261207151155 +0000" stop="20261207164029 +0000">
 		<title>MasterChef Australia Season 09 - Heston Blumenthal Road Trip</title>
@@ -2511,6 +2481,166 @@
 		<desc>A talk show where two polarised groups of society are given the platform to share their views and see a different perspective on socially-relevant topics.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17939822'&amp;EntityType='LinearSchedule'&amp;EntityId='dbae6472-09cd-4606-bba6-17455527aa4c'&amp;Width=1280&amp;Height=720" />
 	</programme>
+	<programme channel="557763" start="20261207154529 +0000" stop="20261207174529 +0000">
+		<title>Live | FIFA U-17 World Cup Qatar 2026™ | Spain v Argentina</title>
+		<desc>Live coverage of the FIFA U-17 World Cup from Qatar.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17977983'&amp;EntityType='LinearSchedule'&amp;EntityId='fa3e61eb-2ee1-4e9e-8c2f-2bb4794b7efd'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261207174529 +0000" stop="20261207194333 +0000">
+		<title>Russia v Argentina | Final | FIFA Futsal World Cup Colombia 2016™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Russia and Argentina played in FIFA Futsal World Cup Colombia 2016™.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978011'&amp;EntityType='LinearSchedule'&amp;EntityId='e61c4d91-99b3-4e83-b00a-c937ac35ec10'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261207194333 +0000" stop="20261207211710 +0000">
+		<title>Brazil v Italy | Final | FIFA Beach Soccer World Cup UAE 2024 Dubai™ | Full Match Replay</title>
+		<desc>Watch the match between Brazil and Italy played in Dubai on Sunday, 25 February 2024 at 19:30 (local time).</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17977995'&amp;EntityType='LinearSchedule'&amp;EntityId='2f3a89b9-4b9b-4cb8-bd91-b39393c37c5b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261207211710 +0000" stop="20261207221529 +0000">
+		<title>All FIFA World Cup™ Direct Red Cards (1974-2022)</title>
+		<desc>Not all of it is about goals and assists: relive each of the straight red cards in the FIFA World Cup.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978015'&amp;EntityType='LinearSchedule'&amp;EntityId='29ee9618-ee8d-4279-9a55-e29c9a0a6d01'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261207221529 +0000" stop="20261207233941 +0000">
+		<title>Italy v Portugal | Final | FIFA Beach Soccer World Cup Paraguay 2019™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Italy and Portugal played at Los Pynandi Stadium, Asunción.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978039'&amp;EntityType='LinearSchedule'&amp;EntityId='45d1580c-a8a0-4c71-b338-4b230898ec0e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261207233941 +0000" stop="20261207235753 +0000">
+		<title>FIFA Beach Soccer World Cup UAE 2024 Dubai™</title>
+		<desc>Watch the highlights from the FIFA Beach Soccer World Cup UAE 2024 Dubai™</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978043'&amp;EntityType='LinearSchedule'&amp;EntityId='e353346e-23a1-4c65-bcff-656604b19c68'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261207235753 +0000" stop="20261208000838 +0000">
+		<title>Brazil v Italy | Final | FIFA Beach Soccer World Cup UAE 2024 Dubai™ | Full Match Replay</title>
+		<desc>Watch the match between Brazil and Italy played in Dubai on Sunday, 25 February 2024 at 19:30 (local time).</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978007'&amp;EntityType='LinearSchedule'&amp;EntityId='dbdd0bac-e8e4-4456-bd6d-60b3b11c1a99'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208000838 +0000" stop="20261208014418 +0000">
+		<title>Brazil v USA | Group B | FIFA Women's World Cup China PR 1991™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Brazil and USA played on 19 November 1991 in Panyu.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978047'&amp;EntityType='LinearSchedule'&amp;EntityId='4da46128-56d5-4309-8f87-5e094a0aa4e0'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208014418 +0000" stop="20261208033547 +0000">
+		<title>Brazil v China PR | Group D | FIFA Women's World Cup China 2007™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Brazil and China PR from Wuhan, 15 September 2007.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978027'&amp;EntityType='LinearSchedule'&amp;EntityId='58476992-03f0-45c8-833b-22eb8a35a332'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208033547 +0000" stop="20261208052921 +0000">
+		<title>Germany v Sweden | Round of 16 | FIFA Women's World Cup Canada 2015™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Germany and Sweden from Ottawa, 20 June 2015.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978031'&amp;EntityType='LinearSchedule'&amp;EntityId='fa507032-b1ad-40a7-becb-5f16e47acbc8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208052921 +0000" stop="20261208073934 +0000">
+		<title>England v Denmark | Group D | FIFA Women's World Cup Australia &amp; New Zealand 2023™ | Full Match Replay</title>
+		<desc>Watch the full match replay between England and Denmark at Sydney Football Stadium, Sydney.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978019'&amp;EntityType='LinearSchedule'&amp;EntityId='a9eb6983-f6ac-4b12-b3c0-323156eaa58e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208073934 +0000" stop="20261208084216 +0000">
+		<title>Moments | The Official Film of the 2023 FIFA Women’s World Cup™</title>
+		<desc>A review of key moments in the biggest women’s sporting event in the World, both on and off the pitch.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17977999'&amp;EntityType='LinearSchedule'&amp;EntityId='d96425cb-bbaa-41eb-8256-3b437aa51277'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208084216 +0000" stop="20261208091629 +0000">
+		<title>FACTS: Spain v England | Australia/New Zealand 2023</title>
+		<desc>Spain overcomes England in an unforgettable final in Sydney.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978035'&amp;EntityType='LinearSchedule'&amp;EntityId='0fc9b56b-2a03-46be-97ae-2d1cfa4d546e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208091629 +0000" stop="20261208105209 +0000">
+		<title>Brazil v USA | Group B | FIFA Women's World Cup China PR 1991™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Brazil and USA played on 19 November 1991 in Panyu.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978057'&amp;EntityType='LinearSchedule'&amp;EntityId='761a23f6-975d-4315-b882-e84993f996ca'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208105209 +0000" stop="20261208124338 +0000">
+		<title>Brazil v China PR | Group D | FIFA Women's World Cup China 2007™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Brazil and China PR from Wuhan, 15 September 2007.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978003'&amp;EntityType='LinearSchedule'&amp;EntityId='d1e06459-2e01-40f6-8d1f-e20c97a08c62'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208124338 +0000" stop="20261208143712 +0000">
+		<title>Germany v Sweden | Round of 16 | FIFA Women's World Cup Canada 2015™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Germany and Sweden from Ottawa, 20 June 2015.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978023'&amp;EntityType='LinearSchedule'&amp;EntityId='d9f50666-2822-4e72-af8e-65180bc09c7b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208143712 +0000" stop="20261208164725 +0000">
+		<title>England v Denmark | Group D | FIFA Women's World Cup Australia &amp; New Zealand 2023™ | Full Match Replay</title>
+		<desc>Watch the full match replay between England and Denmark at Sydney Football Stadium, Sydney.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978051'&amp;EntityType='LinearSchedule'&amp;EntityId='652e9333-fb95-4186-a038-60d8a781dd4a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261207153000 +0000" stop="20261207163000 +0000">
+		<title>CSI Dinard '26 Highlights: Dinard '26 H/L - Derby</title>
+		<desc>Highlights from top-level show jumping in Dinard, featuring the prestigious Derby de Bretagne and Rolex Grand Prix, with elite riders and world-class horses.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17766986'&amp;EntityType='LinearSchedule'&amp;EntityId='863b5ffe-7423-488e-9edf-087274a6ab2a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261207163000 +0000" stop="20261207184000 +0000">
+		<title>WBWC '26 Gr. Rockford: Korea v Canada</title>
+		<desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780678'&amp;EntityType='LinearSchedule'&amp;EntityId='c2a03c93-56e6-4786-8946-c5eaf8fd38cd'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261207184000 +0000" stop="20261207204000 +0000">
+		<title>Serie A Women's Cup '26: Como 1907 v Juventus</title>
+		<desc>The Serie A Women's Cup will take place prior to the start of the SERIE A Women season. Watch Como 1907 v Juventus.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780635'&amp;EntityType='LinearSchedule'&amp;EntityId='95e5a9ad-2195-42f8-abab-7c42b416a8f4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261207204000 +0000" stop="20261207214000 +0000">
+		<title>Dutch Masters Grand Slam '26: Dutch Masters Grand Slam H/L '26</title>
+		<desc>The Dutch Masters is one of the most highly rates Show Jumping events in the world feature the cream of the best horses and riders from the Equestrian universe.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780663'&amp;EntityType='LinearSchedule'&amp;EntityId='64642a39-3f59-43db-a76a-cdb786172ae9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261207214000 +0000" stop="20261207234000 +0000">
+		<title>WSWC '27 Gr. A: Cuba v Canada</title>
+		<desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group A from Prague, Czech Republic throughout the stage.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780620'&amp;EntityType='LinearSchedule'&amp;EntityId='31bb720d-463f-4cab-af43-3a754c671e31'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261207234000 +0000" stop="20261208014000 +0000">
+		<title>Serie A Women 2026/27: Inter v Juventus</title>
+		<desc>Serie A Women is the highest league of women's football in Italy. Wattch Inter v Juventus.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780627'&amp;EntityType='LinearSchedule'&amp;EntityId='034348a3-2ffa-418f-930b-3dcfaa42fe46'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208014000 +0000" stop="20261208021000 +0000">
+		<title>MP '26: Cardiff Half Marathon, MP '26</title>
+		<desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780631'&amp;EntityType='LinearSchedule'&amp;EntityId='445b39dc-81e3-4c5e-8d3e-d1b3324a2688'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208021000 +0000" stop="20261208041000 +0000">
+		<title>USL Superleague '26: DC Power v Sporting Jax</title>
+		<desc>The 2026 season of the USL Super league will be the 3rd season of US's second tier football league. Watch DC Power v Sporting Jax.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780639'&amp;EntityType='LinearSchedule'&amp;EntityId='70be8866-fbe0-47d8-94cc-cf470691646c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208041000 +0000" stop="20261208050000 +0000">
+		<title>Snow League '25/26: Yunding Snow Park, Snowboard H/L</title>
+		<desc>Sixteen of the world's best freeskiers joined the Snow League's snowboard roster at Yunding Snow Park in China on December 4-6, 2025.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780659'&amp;EntityType='LinearSchedule'&amp;EntityId='e9915953-5385-42b8-8eab-09387fd7b567'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208050000 +0000" stop="20261208070500 +0000">
+		<title>Rome Half Marathon '26</title>
+		<desc>Over 40,000 runners take to the historic streets of Italy's capital for the prestigious Wizz Air Rome Half Marathon.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780643'&amp;EntityType='LinearSchedule'&amp;EntityId='1a4d02da-b291-4f22-883e-ae39746ff535'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208070500 +0000" stop="20261208082500 +0000">
+		<title>Malaysia Regional Cup '26: Wildcats v Johor</title>
+		<desc>The NSL Regional Cup 2026 is a new elite event: 3 NSL teams and 1 guest face off in a round-robin. The top two then battle for the trophy in a high-stakes championship final.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780647'&amp;EntityType='LinearSchedule'&amp;EntityId='e4ac5c05-201d-40b5-9850-d4ae4bd1586f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208082500 +0000" stop="20261208105000 +0000">
+		<title>WSWC '27 Gr. B: Puerto Rico v Venezuela</title>
+		<desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780651'&amp;EntityType='LinearSchedule'&amp;EntityId='1b76ac0b-b229-453a-92f6-b6686a4a4a45'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208105000 +0000" stop="20261208121000 +0000">
+		<title>Netball Super League '26: Forest v Lightning</title>
+		<desc>The Netball Super League features the 8 Top Netball franchises from across the United Kingdom. Watch Forest v Lightning.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780655'&amp;EntityType='LinearSchedule'&amp;EntityId='b549eab7-5877-4bc9-8921-5ac684ba71b8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208121000 +0000" stop="20261208134000 +0000">
+		<title>Netball Super League '26: Panthers v Forest</title>
+		<desc>The Netball Super League features the 8 Top Netball franchises from across the United Kingdom. Watch Panthers v Forest.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780670'&amp;EntityType='LinearSchedule'&amp;EntityId='8f6a9f4d-3fcf-42c1-a805-c357591bf58b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208134000 +0000" stop="20261208164500 +0000">
+		<title>Valencia Marathon '26</title>
+		<desc>Watch the Valencia Marathon 2026! One of the world's fastest marathons brings athletics' elite to Valencia's flat course. Who will set a new record?</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17780674'&amp;EntityType='LinearSchedule'&amp;EntityId='129b5370-472a-49d3-be24-281e0ee2fefb'&amp;Width=1280&amp;Height=720" />
+	</programme>
 	<programme channel="97098" start="20261208163000 +0000" stop="20261208173000 +0000">
 		<title>Matlock S1 - EP 3</title>
 		<desc>Madeline Matlock rejoins the work force at a prestigious law firm, where she uses her wily tactics to win cases and expose wrongdoing.</desc>
@@ -2993,7 +3123,7 @@
 	</programme>
 	<programme channel="97129" start="20261209040000 +0000" stop="20261209041400 +0000">
 		<title>The Wonder Shop - EP 335</title>
-		<desc>The Wonder Shop brings you curated deals and our hosts test out the products so you know exactly what you're buying! We want to inspire you to shop smarter through entertaining content. Watch and shop with our hosts as they introduce you to the latest shopping trends and amazing deals from Health &amp; Beauty, Home &amp; Living, Food &amp; Beverage and many more! Find out on wondershop.sg or call our sales hotline 6386 8686 from Mon-Fri, 9am-6pm, Sat-Sun 8am-4pm.</desc>
+		<desc>Bu Shen Yi Jing Wan is a 15-herb formula developed and used for over 10 years by Singapore Thong Chai Medical Institution. In TCM, it is traditionally used to support vitality and address fatigue, as well as soreness and weakness in the lower back and knees. Made by Yi Shi Yuan in a GMP-certified facility in Singapore. Suitable for adult men and women.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17903427'&amp;EntityType='LinearSchedule'&amp;EntityId='c245bc94-ceb2-4231-8b5f-f7f0cfb5add0'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97129" start="20261209041400 +0000" stop="20261209041600 +0000">
@@ -3717,24 +3847,14 @@
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17905275'&amp;EntityType='LinearSchedule'&amp;EntityId='8bfa0397-7ff4-4f0d-aa96-419ff7b29e43'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="98202" start="20261209160000 +0000" stop="20261210133000 +0000">
-		<title>No Programme available now. Next Broadcast on 10th December, Thursday 09.30pm. FIFA U-17 World Cup Qatar 2026™ Semi-final</title>
-		<desc>LIVE 5 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final on 10th December, Thursday 09.30pm. Please stay tuned!</desc>
+		<title>No Programme available now. Next Broadcast on 10th December, Thursday 09.30pm. FIFA U-17 World Cup Qatar 2026™ Semi-final: Spain vs Senegal</title>
+		<desc>LIVE 5 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final: Spain vs Senegal on 10th December, Thursday 09.30pm. Please stay tuned!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17995006'&amp;EntityType='LinearSchedule'&amp;EntityId='c7ad0c0a-bc56-41e4-973d-20f6b1b6880f'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="204746" start="20261209160000 +0000" stop="20261210160000 +0000">
-		<title>No Programme available now. Next Broadcast on 11th December, Friday 12.00am. FIFA U-17 World Cup Qatar 2026™ Semi-final</title>
-		<desc>LIVE 6 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final on 11th December, Friday 12.00am. Please stay tuned!</desc>
+		<title>No Programme available now. Next Broadcast on 11th December, Friday 12.00am. FIFA U-17 World Cup Qatar 2026™ Semi-final: Fance vs Itay</title>
+		<desc>LIVE 6 will commence broadcast of the FIFA U-17 World Cup Qatar 2026™ Semi-final: Fance vs Itay on 11th December, Friday 12.00am. Please stay tuned!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17905669'&amp;EntityType='LinearSchedule'&amp;EntityId='0eca3cc2-aadd-43f6-9474-b9f1dc8fca97'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="497989" start="20261209160000 +0000" stop="20261210160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17907352'&amp;EntityType='LinearSchedule'&amp;EntityId='e39e9d4d-73f5-4984-954a-14900fecf79f'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="554063" start="20261209160000 +0000" stop="20261210160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17907356'&amp;EntityType='LinearSchedule'&amp;EntityId='27a9b52c-d511-4a76-9296-0b2590432ea5'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="558278" start="20261208164744 +0000" stop="20261208173946 +0000">
 		<title>MasterChef New Zealand Season 05 - Classic Kiwi Dishes with a Twist</title>
@@ -4980,5 +5100,160 @@
 		<title>Neeya Naana - EP870</title>
 		<desc>A talk show where two polarised groups of society are given the platform to share their views and see a different perspective on socially-relevant topics.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='17939921'&amp;EntityType='LinearSchedule'&amp;EntityId='6c44eb95-3c28-44f3-b06d-eebbdfda0f6f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208164725 +0000" stop="20261208175007 +0000">
+		<title>Moments | The Official Film of the 2023 FIFA Women’s World Cup™</title>
+		<desc>A review of key moments in the biggest women’s sporting event in the World, both on and off the pitch.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978078'&amp;EntityType='LinearSchedule'&amp;EntityId='991cc2bf-490e-4e52-b8d0-b32e7af796d0'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208175007 +0000" stop="20261208182420 +0000">
+		<title>FACTS: Spain v England | Australia/New Zealand 2023</title>
+		<desc>Spain overcomes England in an unforgettable final in Sydney.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978085'&amp;EntityType='LinearSchedule'&amp;EntityId='d54615c8-b65d-4a0a-964a-bb6f0eb8281b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208182420 +0000" stop="20261208200000 +0000">
+		<title>Brazil v USA | Group B | FIFA Women's World Cup China PR 1991™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Brazil and USA played on 19 November 1991 in Panyu.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978070'&amp;EntityType='LinearSchedule'&amp;EntityId='6643f720-a69c-4437-9ffc-7e4d26077c01'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208200000 +0000" stop="20261208215129 +0000">
+		<title>Brazil v China PR | Group D | FIFA Women's World Cup China 2007™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Brazil and China PR from Wuhan, 15 September 2007.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978062'&amp;EntityType='LinearSchedule'&amp;EntityId='02d6e3e4-fe3b-4d00-935d-535b4a1f8021'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208215129 +0000" stop="20261208234503 +0000">
+		<title>Germany v Sweden | Round of 16 | FIFA Women's World Cup Canada 2015™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Germany and Sweden from Ottawa, 20 June 2015.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978074'&amp;EntityType='LinearSchedule'&amp;EntityId='3f1e6f9b-1089-42cf-aed2-53ecc57d51c1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261208234503 +0000" stop="20261209001917 +0000">
+		<title>FACTS: Spain v England | Australia/New Zealand 2023</title>
+		<desc>Spain overcomes England in an unforgettable final in Sydney.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17978066'&amp;EntityType='LinearSchedule'&amp;EntityId='25ae0267-fd4e-4cea-97c3-c8a9bba23e99'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261209001917 +0000" stop="20261209021312 +0000">
+		<title>Spain v Netherlands | Group B | 2014 FIFA World Cup Brazil™ | Full Match Replay</title>
+		<desc>Watch the full match replay from the match between Spain and Netherlands</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18014848'&amp;EntityType='LinearSchedule'&amp;EntityId='9c9c75cc-a5e2-44d6-bd71-819c2b900471'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261209021312 +0000" stop="20261209044725 +0000">
+		<title>Argentina v Switzerland | Round of 16 | 2014 FIFA World Cup Brazil™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Argentina and Switzerland at Arena de São Paulo, São Paulo.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18014799'&amp;EntityType='LinearSchedule'&amp;EntityId='02639d7c-d876-410c-8680-618ecb0d4dbb'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261209044725 +0000" stop="20261209052748 +0000">
+		<title>World Champions: France 2018</title>
+		<desc>The glorious victory of France at the 2018 FIFA World Cup™ in Russia.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18014814'&amp;EntityType='LinearSchedule'&amp;EntityId='be12f9cd-2b64-4941-96a4-5f78dba6591a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261209052748 +0000" stop="20261209063257 +0000">
+		<title>All Goals | FIFA Women's World Cup Australia &amp; New Zealand 2023™</title>
+		<desc>Watch all goals scored so far at the FIFA Women's World Cup Australia &amp; New Zealand 2023™.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18013932'&amp;EntityType='LinearSchedule'&amp;EntityId='d651788c-48e9-42b5-b7e5-842c535cebd5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261209063257 +0000" stop="20261209090442 +0000">
+		<title>Real Madrid v Kashima Antlers | Final | FIFA Club World Cup Japan 2016™ | Full Match Replay</title>
+		<desc>Watch the full match replay from the match between Real Madrid and Kashima Antlers played at Yokohama Stadium.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18014286'&amp;EntityType='LinearSchedule'&amp;EntityId='36a2dc71-2516-466f-b183-c806f91c4c6e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261209090442 +0000" stop="20261209105837 +0000">
+		<title>Spain v Netherlands | Group B | 2014 FIFA World Cup Brazil™ | Full Match Replay</title>
+		<desc>Watch the full match replay from the match between Spain and Netherlands</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18014828'&amp;EntityType='LinearSchedule'&amp;EntityId='e0edae4c-c7f5-4f0b-a9de-d51a45471754'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261209105837 +0000" stop="20261209133251 +0000">
+		<title>Argentina v Switzerland | Round of 16 | 2014 FIFA World Cup Brazil™ | Full Match Replay</title>
+		<desc>Watch the full match replay between Argentina and Switzerland at Arena de São Paulo, São Paulo.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18014760'&amp;EntityType='LinearSchedule'&amp;EntityId='a2ad5a5c-0b58-4eb2-a115-78643aed6294'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261209133251 +0000" stop="20261209140701 +0000">
+		<title>World Champions: France 2018</title>
+		<desc>The glorious victory of France at the 2018 FIFA World Cup™ in Russia.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18014841'&amp;EntityType='LinearSchedule'&amp;EntityId='361d33a4-d5dd-4ef3-84ef-c34395116247'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261209140701 +0000" stop="20261209151211 +0000">
+		<title>All Goals | FIFA Women's World Cup Australia &amp; New Zealand 2023™</title>
+		<desc>Watch all goals scored so far at the FIFA Women's World Cup Australia &amp; New Zealand 2023™.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18014772'&amp;EntityType='LinearSchedule'&amp;EntityId='c3bca8b3-b38b-4fd7-befd-9f1b6463456a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="557763" start="20261209151211 +0000" stop="20261209170505 +0000">
+		<title>Spain v Netherlands | Group B | 2014 FIFA World Cup Brazil™ | Full Match Replay</title>
+		<desc>Watch the full match replay from the match between Spain and Netherlands</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18014784'&amp;EntityType='LinearSchedule'&amp;EntityId='dec7a2aa-f99a-4cb2-8936-33db267b2864'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208164500 +0000" stop="20261208174500 +0000">
+		<title>CSI Dinard '26 Highlights: Dinard '26 H/L -Rolex Grand Prix</title>
+		<desc>Highlights from top-level show jumping in Dinard, featuring the prestigious Derby de Bretagne and Rolex Grand Prix, with elite riders and world-class horses.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831467'&amp;EntityType='LinearSchedule'&amp;EntityId='731c1139-f509-4056-93b6-801c0fe8e2e4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208174500 +0000" stop="20261208195500 +0000">
+		<title>WBWC '26 Gr. Rockford: Korea v Canada</title>
+		<desc>Welcome to the group stage of the 10th WBSC Women's Baseball World Cup. The world's elite national teams go head-to-head for a spot in the finals. Don't miss a single pitch!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831418'&amp;EntityType='LinearSchedule'&amp;EntityId='b5008eca-b427-401b-b26b-72cf084b3e4c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208195500 +0000" stop="20261208212500 +0000">
+		<title>Jump Saudi '25: CSI4 World Cup Qualification</title>
+		<desc>Jump Saudi 2025 is an international equestrian show jumping championship held in Saudi Arabia. It brings together some of the best riders and horses from around the world.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831475'&amp;EntityType='LinearSchedule'&amp;EntityId='beceb75d-97a4-4e4a-af72-a2a929dcf8f0'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261208212500 +0000" stop="20261209000000 +0000">
+		<title>WSWC '27 Gr. A: Italy v Australia</title>
+		<desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group A from Prague, Czech Republic throughout the stage.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831532'&amp;EntityType='LinearSchedule'&amp;EntityId='c110febf-5d0a-47e1-9a42-459ca05729a9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209000000 +0000" stop="20261209040000 +0000">
+		<title>Shergar Cup 2026: Shergar Cup '26</title>
+		<desc>The Shergar Cup is a unique six-race team equestrian competition, famous for featuring an all-female riding team.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831452'&amp;EntityType='LinearSchedule'&amp;EntityId='616f2996-969a-4e8c-ba9b-f74ae7dff773'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209040000 +0000" stop="20261209050000 +0000">
+		<title>MP '26: Le Marathon des Sables, MP '26</title>
+		<desc>Mass Participation celebrates the energy, passion, and spirit of athletes, covering multiple endurance sports from marathons to trail running.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831540'&amp;EntityType='LinearSchedule'&amp;EntityId='13289f8d-9870-4f3a-ac82-5511e86a1ad2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209050000 +0000" stop="20261209053000 +0000">
+		<title>Spartan Race '26: Spartan Race '26 Abu Dhabi H/L</title>
+		<desc>The Spartan Race World Championships Series are the ultimate test of grit, strength, and determination.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831428'&amp;EntityType='LinearSchedule'&amp;EntityId='c0710252-a887-48df-8e75-869fa12eb2e2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209053000 +0000" stop="20261209072000 +0000">
+		<title>WSWC '27 Gr. B: Peru v Great Britain</title>
+		<desc>The global softball 2026 tournament leads to the April 2027 finals in Redcliffe, Australia. You can watch Group B from Lima, Peru throughout the stage.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831554'&amp;EntityType='LinearSchedule'&amp;EntityId='29d736f4-d662-4da4-bb89-db2be5b99719'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209072000 +0000" stop="20261209075000 +0000">
+		<title>Jump Saudi '25 H/L: CSI4 FEI World Cup stage H/L</title>
+		<desc>Jump Saudi 2025 is recognized as one of the major equestrian show jumping events in the world.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831485'&amp;EntityType='LinearSchedule'&amp;EntityId='51fe90ee-1a6c-41c0-afee-0305cbe4d225'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209075000 +0000" stop="20261209102500 +0000">
+		<title>The Route du Rhum '26: The Route du Rhum '26-Start</title>
+		<desc>This legendary race brings together the world's best sailors and passionate amateurs on the same start line. Skippers will race 6,562 kilometers across the Atlantic.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831569'&amp;EntityType='LinearSchedule'&amp;EntityId='0471ae79-2fd2-4007-9330-12ef95d4051b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209102500 +0000" stop="20261209112500 +0000">
+		<title>CSI Dinard '26 Highlights: Dinard '26 H/L - Derby</title>
+		<desc>Highlights from top-level show jumping in Dinard, featuring the prestigious Derby de Bretagne and Rolex Grand Prix, with elite riders and world-class horses.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831443'&amp;EntityType='LinearSchedule'&amp;EntityId='d10a6a26-9a22-44d9-9b8e-d2754247c9e4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209112500 +0000" stop="20261209115500 +0000">
+		<title>Spartan Race '26: Spartan Race: Hvar H/L</title>
+		<desc>The Spartan Race World Championships Series are the ultimate test of grit, strength, and determination.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831502'&amp;EntityType='LinearSchedule'&amp;EntityId='3c8a9184-8733-4686-864d-82eb826e48d0'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209115500 +0000" stop="20261209132500 +0000">
+		<title>Netball Super League '26: Lightning v Mavericks</title>
+		<desc>The Netball Super League features the 8 Top Netball franchises from across the United Kingdom. Watch Lightning v Mavericks.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831508'&amp;EntityType='LinearSchedule'&amp;EntityId='bb5f9836-3823-4f10-8506-795f072168f8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209132500 +0000" stop="20261209145500 +0000">
+		<title>Netball Super League '26: Rhinos v Forest</title>
+		<desc>The Netball Super League features the 8 Top Netball franchises from across the United Kingdom. Watch Rhinos v Forest.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831519'&amp;EntityType='LinearSchedule'&amp;EntityId='d2acd2a0-34b2-4012-9ac1-95a293db74a9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="558112" start="20261209145500 +0000" stop="20261209171000 +0000">
+		<title>2026 ATHLOS season: 2026 ATHLOS London</title>
+		<desc>6 elite women athletes compete across 7 disciplines 100m, 200m, 400m, 800m, mile, 100m hurdles and long jump in ATHLOS London and ATHLOS NYC.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='17831494'&amp;EntityType='LinearSchedule'&amp;EntityId='7e8a0b2b-7b70-491f-8430-d9d376f283b8'&amp;Width=1280&amp;Height=720" />
 	</programme>
 </tv>
