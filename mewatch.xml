@@ -32,14 +32,6 @@
 		<display-name>LIVE 1</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='6318742'&amp;EntityType='Item'&amp;EntityId='97073'&amp;Width=488&amp;Height=249" />
 	</channel>
-	<channel id="97078">
-		<display-name>LIVE 2</display-name>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='6318744'&amp;EntityType='Item'&amp;EntityId='97078'&amp;Width=515&amp;Height=250" />
-	</channel>
-	<channel id="98202">
-		<display-name>LIVE 5</display-name>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='6318756'&amp;EntityType='Item'&amp;EntityId='98202'&amp;Width=516&amp;Height=250" />
-	</channel>
 	<channel id="558278">
 		<display-name>MasterChef</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='10089891'&amp;EntityType='Item'&amp;EntityId='558278'&amp;Width=62&amp;Height=59" />
@@ -95,6 +87,14 @@
 	<channel id="556888">
 		<display-name>TRACE Sport Stars</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358846'&amp;EntityType='Item'&amp;EntityId='556888'&amp;Width=350&amp;Height=250" />
+	</channel>
+	<channel id="556893">
+		<display-name>Kartoon Channel!</display-name>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358834'&amp;EntityType='Item'&amp;EntityId='556893'&amp;Width=350&amp;Height=250" />
+	</channel>
+	<channel id="556877">
+		<display-name>TG Junior</display-name>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358838'&amp;EntityType='Item'&amp;EntityId='556877'&amp;Width=264&amp;Height=250" />
 	</channel>
 	<programme channel="97098" start="20261220143000 +0000" stop="20261220161500 +0000">
 		<title>The 12 Days of Christmas Eve</title>
@@ -1490,26 +1490,6 @@
 		<title>No programme available now. Next broadcast on 22nd December, Tuesday 7pm. The Wonder Shop Home Shopping</title>
 		<desc>LIVE 1 will commence broadcast of The Wonder Shop (Home Shopping) on 22nd December, Tuesday 7pm. Please stay tuned!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18187006'&amp;EntityType='LinearSchedule'&amp;EntityId='da7cdcd5-9add-4449-bc20-f4458a4ff145'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="97078" start="20261220160000 +0000" stop="20261221160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18115324'&amp;EntityType='LinearSchedule'&amp;EntityId='d8cdc1dc-ef91-4acf-ac3e-8a2cf2f9a2b0'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="97078" start="20261221160000 +0000" stop="20261222160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18132137'&amp;EntityType='LinearSchedule'&amp;EntityId='ff3f5e8b-4e09-423e-a7b4-631117a8b784'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="98202" start="20261220160000 +0000" stop="20261221160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18115474'&amp;EntityType='LinearSchedule'&amp;EntityId='dc15116b-23e6-4f13-b5fb-a2189c45f944'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="98202" start="20261221160000 +0000" stop="20261222160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18132442'&amp;EntityType='LinearSchedule'&amp;EntityId='8db16580-45ae-4d72-a9f2-b49b3f4272c3'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="558278" start="20261220152016 +0000" stop="20261220162912 +0000">
 		<title>MasterChef Australia Season 08 - Pressure Test: Christy Tania</title>
@@ -3271,6 +3251,626 @@
 		<desc>Countdown of the top 10 darlings of social media.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18133772'&amp;EntityType='LinearSchedule'&amp;EntityId='14bb12bc-fd1a-4ab6-9c66-ef364c7ccc68'&amp;Width=1280&amp;Height=720" />
 	</programme>
+	<programme channel="556893" start="20261220160000 +0000" stop="20261220162500 +0000">
+		<title>Rainbow Rangers S1 - Henpecked / Rangers in Space - EP14</title>
+		<desc>The Rangers save farm hens from overcrowding. / The Rangers save farm hens from overcrowding.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116985'&amp;EntityType='LinearSchedule'&amp;EntityId='b33d6154-6a64-4838-a50c-da3d1cd117e8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220162500 +0000" stop="20261220165500 +0000">
+		<title>Shaq's Garage - Night Beat - EP14</title>
+		<desc>Tibbs tries to be like Officer Cool, her favourite character from the TV series "Night Beat."</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116881'&amp;EntityType='LinearSchedule'&amp;EntityId='0d60350e-0f40-4c53-a234-44283d023347'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220165500 +0000" stop="20261220172500 +0000">
+		<title>Rainbow Rangers S2 - Teacup Tigers / Glass Warfare - EP20</title>
+		<desc>Preston tries to shrink his own teacup tigers to take home to Patty, so the Rangers have to stop him; the Rangers save an entire desert and its inhabitants from Priscilla.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116929'&amp;EntityType='LinearSchedule'&amp;EntityId='aa3155bb-96f7-48ae-9d82-46077ccf9f63'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220172500 +0000" stop="20261220174000 +0000">
+		<title>Giselle and the Green Team - The Case of the Stormdrain Sludge - EP5</title>
+		<desc>Gisele and her Green Team fight Nick Slick from dumping oil sludge into the city's storm drains.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117025'&amp;EntityType='LinearSchedule'&amp;EntityId='e61a7c29-14ec-4fc7-a51f-2a1588fe3b32'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220174000 +0000" stop="20261220175000 +0000">
+		<title>Mellodees - Jingle Bells - EP18</title>
+		<desc>Is that Santa Claus I see? Come join the fun and help Santa deliver presents!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116885'&amp;EntityType='LinearSchedule'&amp;EntityId='802ec490-12cb-4ce8-b1be-217676c689b0'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220175000 +0000" stop="20261220180500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep19 - EP19</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18116989'&amp;EntityType='LinearSchedule'&amp;EntityId='96ddf26c-ef9f-4bb3-9773-0b0f4767dccf'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220180500 +0000" stop="20261220183500 +0000">
+		<title>Thomas Edison's Secret Lab - Von Bolt Meets Santa” (Christmas Part 5) / And to All a Good Flight” (Christmas Part 6) - EP26</title>
+		<desc>The Secret Lab Kids must devise functioning space suits so they can travel to the moon aboard Rupert's custom-made, super-duper jet to rescue Von Bolt and Bob. To make things even more interesting, Von Bolt accidentally discovers that Bob is actually – Santa Claus! / Marooned on the moon on December 24th by Rupert and the elves, the Secret Lab Kids have only a few hours left to get back to Earth, restore Santa Claus to his sleigh and save Christmas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116933'&amp;EntityType='LinearSchedule'&amp;EntityId='3f3c518a-3bf4-4802-ba37-a08bfd8f253b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220183500 +0000" stop="20261220185500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep4 - EP4</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117029'&amp;EntityType='LinearSchedule'&amp;EntityId='19416649-b7fb-414c-adaa-2b4ada22744b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220185500 +0000" stop="20261220192000 +0000">
+		<title>Rainbow Rangers S1 - Chimp in Kaleidoscopia / Pigeon Problems - EP13</title>
+		<desc>The Rangers try to rescue a chimp by bringing him to Kaleidoscopia. / Rangers have to help a homing pigeon during a solar storm.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116941'&amp;EntityType='LinearSchedule'&amp;EntityId='01329162-ca28-4b30-a521-b68a45883181'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220192000 +0000" stop="20261220195500 +0000">
+		<title>Thomas Edison's Secret Lab - Stranger in a Strange Lab” (Christmas Part 1) / Sturm und Drag” (Christmas Part 2) - EP24</title>
+		<desc>It’s just a few days before Christmas when a mysterious elderly friend of Edison’s visits the Secret Lab and asks the kids to help him with an urgent, top-secret project, they have to follow him through a wormhole to the North Pole to get to his own secret lab. / The Secret Lab Kids race an impossible deadline to finish a secret new aircraft -that must fly around the world in a single night - for the mysterious, jovial character named "Bob.”</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116945'&amp;EntityType='LinearSchedule'&amp;EntityId='912a6c3d-6a05-4e62-8818-22474ceb78b6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220195500 +0000" stop="20261220202500 +0000">
+		<title>Shaq's Garage - My Frozen Friend - EP13</title>
+		<desc>Gronk runs into the Abominable Snowman.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117033'&amp;EntityType='LinearSchedule'&amp;EntityId='079e2d2d-9219-47cc-9f13-a8957558befe'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220202500 +0000" stop="20261220204000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep1 - EP1</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117101'&amp;EntityType='LinearSchedule'&amp;EntityId='9d30db00-0fe2-44a3-afb4-5d021a3727b9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220204000 +0000" stop="20261220205500 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep10 - EP10</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117037'&amp;EntityType='LinearSchedule'&amp;EntityId='8b981913-a962-45b6-848c-7a98d4a9a65e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220205500 +0000" stop="20261220213000 +0000">
+		<title>Kids' Planet - Differences - EP21</title>
+		<desc>In this chapter, we will discover that culture is a way of life that is passed down from generation to generation, and through speaking of our differences we learn about other cultures. We will understand that putting ourselves in someone else's shoes means thinking about what they might be feeling, or what they might be struggling within their lives.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116889'&amp;EntityType='LinearSchedule'&amp;EntityId='59f316d1-9f20-433b-ba17-6fc016079536'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220213000 +0000" stop="20261220214500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep4 - EP4</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117041'&amp;EntityType='LinearSchedule'&amp;EntityId='7766e289-8ba4-47b6-925c-66b361756ab6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220214500 +0000" stop="20261220220000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep18 - EP18</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117105'&amp;EntityType='LinearSchedule'&amp;EntityId='281d8900-8159-4b4b-b000-4e223f89ef67'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220220000 +0000" stop="20261220222500 +0000">
+		<title>Rainbow Rangers S1 - Henpecked / Rangers in Space - EP14</title>
+		<desc>The Rangers save farm hens from overcrowding. / The Rangers save farm hens from overcrowding.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116925'&amp;EntityType='LinearSchedule'&amp;EntityId='5392d05e-ac66-4656-9523-d84b8a792878'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220222500 +0000" stop="20261220225500 +0000">
+		<title>Shaq's Garage - Night Beat - EP14</title>
+		<desc>Tibbs tries to be like Officer Cool, her favourite character from the TV series "Night Beat."</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117109'&amp;EntityType='LinearSchedule'&amp;EntityId='62dc3d2a-9f1c-4982-b9ae-0bf61c9dbff4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220225500 +0000" stop="20261220232500 +0000">
+		<title>Rainbow Rangers S2 - Teacup Tigers / Glass Warfare - EP20</title>
+		<desc>Preston tries to shrink his own teacup tigers to take home to Patty, so the Rangers have to stop him; the Rangers save an entire desert and its inhabitants from Priscilla.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117113'&amp;EntityType='LinearSchedule'&amp;EntityId='6873df89-419c-4c4d-98a4-06c43a5e8a62'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220232500 +0000" stop="20261220234000 +0000">
+		<title>Giselle and the Green Team - The Case of the Stormdrain Sludge - EP5</title>
+		<desc>Gisele and her Green Team fight Nick Slick from dumping oil sludge into the city's storm drains.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117045'&amp;EntityType='LinearSchedule'&amp;EntityId='6588babc-efdc-45e5-8b6c-28740f73759f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220234000 +0000" stop="20261220235000 +0000">
+		<title>Mellodees - Jingle Bells - EP18</title>
+		<desc>Is that Santa Claus I see? Come join the fun and help Santa deliver presents!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117121'&amp;EntityType='LinearSchedule'&amp;EntityId='92478b8b-338f-4998-80e6-b2f2bcb3479c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261220235000 +0000" stop="20261221000500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep19 - EP19</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18116893'&amp;EntityType='LinearSchedule'&amp;EntityId='f6d0a6e2-72fa-4031-ab5b-7654c4b53048'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221000500 +0000" stop="20261221003500 +0000">
+		<title>Thomas Edison's Secret Lab - Von Bolt Meets Santa” (Christmas Part 5) / And to All a Good Flight” (Christmas Part 6) - EP26</title>
+		<desc>The Secret Lab Kids must devise functioning space suits so they can travel to the moon aboard Rupert's custom-made, super-duper jet to rescue Von Bolt and Bob. To make things even more interesting, Von Bolt accidentally discovers that Bob is actually – Santa Claus! / Marooned on the moon on December 24th by Rupert and the elves, the Secret Lab Kids have only a few hours left to get back to Earth, restore Santa Claus to his sleigh and save Christmas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117049'&amp;EntityType='LinearSchedule'&amp;EntityId='efb861b7-fefc-4cb4-afd6-16018342da1a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221003500 +0000" stop="20261221005500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep4 - EP4</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116993'&amp;EntityType='LinearSchedule'&amp;EntityId='e11dd3e7-82cd-4553-8a26-5beea828e92e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221005500 +0000" stop="20261221012000 +0000">
+		<title>Rainbow Rangers S1 - Chimp in Kaleidoscopia / Pigeon Problems - EP13</title>
+		<desc>The Rangers try to rescue a chimp by bringing him to Kaleidoscopia. / Rangers have to help a homing pigeon during a solar storm.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117125'&amp;EntityType='LinearSchedule'&amp;EntityId='ebeaa819-9fe6-421c-942a-d69fc32558b7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221012000 +0000" stop="20261221015500 +0000">
+		<title>Thomas Edison's Secret Lab - Stranger in a Strange Lab” (Christmas Part 1) / Sturm und Drag” (Christmas Part 2) - EP24</title>
+		<desc>It’s just a few days before Christmas when a mysterious elderly friend of Edison’s visits the Secret Lab and asks the kids to help him with an urgent, top-secret project, they have to follow him through a wormhole to the North Pole to get to his own secret lab. / The Secret Lab Kids race an impossible deadline to finish a secret new aircraft -that must fly around the world in a single night - for the mysterious, jovial character named "Bob.”</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116997'&amp;EntityType='LinearSchedule'&amp;EntityId='48636696-6f75-4464-a6b4-fc4a6df58345'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221015500 +0000" stop="20261221022500 +0000">
+		<title>Shaq's Garage - My Frozen Friend - EP13</title>
+		<desc>Gronk runs into the Abominable Snowman.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117053'&amp;EntityType='LinearSchedule'&amp;EntityId='0e6fd5af-7b6e-4594-af25-dca2e65a76fe'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221022500 +0000" stop="20261221024000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep1 - EP1</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117129'&amp;EntityType='LinearSchedule'&amp;EntityId='e860f2e6-2f4b-487a-be12-13cde29de7ce'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221024000 +0000" stop="20261221025500 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep10 - EP10</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18116973'&amp;EntityType='LinearSchedule'&amp;EntityId='97e28239-a57d-4a3a-b95a-458adf7463a1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221025500 +0000" stop="20261221033000 +0000">
+		<title>Kids' Planet - Differences - EP21</title>
+		<desc>In this chapter, we will discover that culture is a way of life that is passed down from generation to generation, and through speaking of our differences we learn about other cultures. We will understand that putting ourselves in someone else's shoes means thinking about what they might be feeling, or what they might be struggling within their lives.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117133'&amp;EntityType='LinearSchedule'&amp;EntityId='f111e5f1-2721-40ef-8791-80e5514d4940'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221033000 +0000" stop="20261221034500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep4 - EP4</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117057'&amp;EntityType='LinearSchedule'&amp;EntityId='3e94430e-c8a6-4492-a437-06d376638dd7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221034500 +0000" stop="20261221040000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep18 - EP18</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18116901'&amp;EntityType='LinearSchedule'&amp;EntityId='ba02d375-4bbb-4c0c-b710-1f20806f92c0'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221040000 +0000" stop="20261221042500 +0000">
+		<title>Rainbow Rangers S1 - Henpecked / Rangers in Space - EP14</title>
+		<desc>The Rangers save farm hens from overcrowding. / The Rangers save farm hens from overcrowding.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116977'&amp;EntityType='LinearSchedule'&amp;EntityId='40886f80-9970-4c09-9979-5d428b6e7020'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221042500 +0000" stop="20261221045500 +0000">
+		<title>Shaq's Garage - Night Beat - EP14</title>
+		<desc>Tibbs tries to be like Officer Cool, her favourite character from the TV series "Night Beat."</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117064'&amp;EntityType='LinearSchedule'&amp;EntityId='522af0cc-39bf-4e29-8d7f-571b2002c6a3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221045500 +0000" stop="20261221052500 +0000">
+		<title>Rainbow Rangers S2 - Teacup Tigers / Glass Warfare - EP20</title>
+		<desc>Preston tries to shrink his own teacup tigers to take home to Patty, so the Rangers have to stop him; the Rangers save an entire desert and its inhabitants from Priscilla.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116905'&amp;EntityType='LinearSchedule'&amp;EntityId='29e3e07a-a9fc-4737-86be-dbdd3123594f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221052500 +0000" stop="20261221054000 +0000">
+		<title>Giselle and the Green Team - The Case of the Stormdrain Sludge - EP5</title>
+		<desc>Gisele and her Green Team fight Nick Slick from dumping oil sludge into the city's storm drains.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117137'&amp;EntityType='LinearSchedule'&amp;EntityId='cccdc88a-8c10-4500-b1d7-363936e943f6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221054000 +0000" stop="20261221055000 +0000">
+		<title>Mellodees - Jingle Bells - EP18</title>
+		<desc>Is that Santa Claus I see? Come join the fun and help Santa deliver presents!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116981'&amp;EntityType='LinearSchedule'&amp;EntityId='9a76c4f9-05f1-46a5-afab-645ee4822457'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221055000 +0000" stop="20261221060500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep19 - EP19</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117141'&amp;EntityType='LinearSchedule'&amp;EntityId='85abbade-5886-40b9-82ec-3fa61cce265e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221060500 +0000" stop="20261221063500 +0000">
+		<title>Thomas Edison's Secret Lab - Von Bolt Meets Santa” (Christmas Part 5) / And to All a Good Flight” (Christmas Part 6) - EP26</title>
+		<desc>The Secret Lab Kids must devise functioning space suits so they can travel to the moon aboard Rupert's custom-made, super-duper jet to rescue Von Bolt and Bob. To make things even more interesting, Von Bolt accidentally discovers that Bob is actually – Santa Claus! / Marooned on the moon on December 24th by Rupert and the elves, the Secret Lab Kids have only a few hours left to get back to Earth, restore Santa Claus to his sleigh and save Christmas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116909'&amp;EntityType='LinearSchedule'&amp;EntityId='32df9799-70e1-4bba-adff-649ce00116de'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221063500 +0000" stop="20261221065500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep4 - EP4</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116949'&amp;EntityType='LinearSchedule'&amp;EntityId='6fefbd9e-a912-4147-b619-f0ef01f6509e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221065500 +0000" stop="20261221072000 +0000">
+		<title>Rainbow Rangers S1 - Chimp in Kaleidoscopia / Pigeon Problems - EP13</title>
+		<desc>The Rangers try to rescue a chimp by bringing him to Kaleidoscopia. / Rangers have to help a homing pigeon during a solar storm.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116913'&amp;EntityType='LinearSchedule'&amp;EntityId='ee1ecfb3-6a54-4ceb-93ec-997d1a6d8e45'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221072000 +0000" stop="20261221075500 +0000">
+		<title>Thomas Edison's Secret Lab - Stranger in a Strange Lab” (Christmas Part 1) / Sturm und Drag” (Christmas Part 2) - EP24</title>
+		<desc>It’s just a few days before Christmas when a mysterious elderly friend of Edison’s visits the Secret Lab and asks the kids to help him with an urgent, top-secret project, they have to follow him through a wormhole to the North Pole to get to his own secret lab. / The Secret Lab Kids race an impossible deadline to finish a secret new aircraft -that must fly around the world in a single night - for the mysterious, jovial character named "Bob.”</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117017'&amp;EntityType='LinearSchedule'&amp;EntityId='876ad7c1-3c66-48f2-a23c-3c9123e15068'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221075500 +0000" stop="20261221082500 +0000">
+		<title>Shaq's Garage - My Frozen Friend - EP13</title>
+		<desc>Gronk runs into the Abominable Snowman.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117145'&amp;EntityType='LinearSchedule'&amp;EntityId='a6164a3b-f7bd-4d75-830e-8c4281183c7c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221082500 +0000" stop="20261221084000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep1 - EP1</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117153'&amp;EntityType='LinearSchedule'&amp;EntityId='d36c1ced-24d6-4e1d-9897-d03c21561979'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221084000 +0000" stop="20261221085500 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep10 - EP10</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117001'&amp;EntityType='LinearSchedule'&amp;EntityId='3dd3c400-2317-40b2-8cac-1694da4d6587'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221085500 +0000" stop="20261221093000 +0000">
+		<title>Kids' Planet - Differences - EP21</title>
+		<desc>In this chapter, we will discover that culture is a way of life that is passed down from generation to generation, and through speaking of our differences we learn about other cultures. We will understand that putting ourselves in someone else's shoes means thinking about what they might be feeling, or what they might be struggling within their lives.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116917'&amp;EntityType='LinearSchedule'&amp;EntityId='f3092cd4-4cb9-474d-825c-6a2b82dc8eb4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221093000 +0000" stop="20261221094500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep4 - EP4</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116953'&amp;EntityType='LinearSchedule'&amp;EntityId='844212ff-14ee-46b9-abb9-ffbfed0a158a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221094500 +0000" stop="20261221100000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep18 - EP18</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18116957'&amp;EntityType='LinearSchedule'&amp;EntityId='c94dbb84-8b7f-4534-9b27-8c7340309411'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221100000 +0000" stop="20261221102500 +0000">
+		<title>Rainbow Rangers S1 - Tornado Hunters / The Air Up There - EP16</title>
+		<desc>The Rangers save Patty and Preston from a tornado. / The Rangers save the air in a polluted city.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117005'&amp;EntityType='LinearSchedule'&amp;EntityId='ec9ace49-4c47-4104-9f7f-452ad4de209f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221102500 +0000" stop="20261221105500 +0000">
+		<title>Shaq's Garage - Attack of the 50 Foot Shaq - EP16</title>
+		<desc>Shaq's friend, Keb, makes Shaq a special gift that's larger than life.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117009'&amp;EntityType='LinearSchedule'&amp;EntityId='139b1933-303d-4a59-b756-6e6d997f88a9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221105500 +0000" stop="20261221112500 +0000">
+		<title>Rainbow Rangers S2 - Who Said Bat / What's Mine Is Mine - EP21</title>
+		<desc>The Rangers need to help bats from flying into wind turbines; pollution from a gold mine threatens the otters in the ocean.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117013'&amp;EntityType='LinearSchedule'&amp;EntityId='5d6d89f2-3320-4705-9a0e-c7839ee56d8b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221112500 +0000" stop="20261221114000 +0000">
+		<title>Giselle and the Green Team - The Case of the Leopard Elixir - EP8</title>
+		<desc>Nick slick and a bunch of poachers are out hunting leopards in Africa. Now it's time for Gisele and the Green Team to stop them.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117021'&amp;EntityType='LinearSchedule'&amp;EntityId='1f5457bc-2d7f-418e-a217-6716bf99559b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221114000 +0000" stop="20261221115000 +0000">
+		<title>Mellodees - Silent Night - EP20</title>
+		<desc>Come join Dee and learn all about different holiday celebrations around the world!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117081'&amp;EntityType='LinearSchedule'&amp;EntityId='c5dab1b4-73d3-4927-bf80-135af63dbf72'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221115000 +0000" stop="20261221120500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep21 - EP21</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117085'&amp;EntityType='LinearSchedule'&amp;EntityId='38789145-d9fc-40e0-87dc-d2d1d4272afe'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221120500 +0000" stop="20261221123500 +0000">
+		<title>Thomas Edison's Secret Lab - All the Heavy Lifting” (Christmas Part 3) / ’Twas the Night Before Liftoff” (Christmas Part 4) - EP25</title>
+		<desc>While our heroes try to figure out how to carry thousands of tons of “packages” aboard Bob's secret aircraft (with an odd robotic assistant named Rupert hindering their efforts), Von Bolt suspects that Bob is keeping a very big secret from them. / With time running out, the Secret Lab Kids must invent a cloaking device to make Bob’s new airship invisible to everyone on the ground – but find themselves locked out of Bob’s impenetrable mountain secret lab and must use science to get back inside!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117089'&amp;EntityType='LinearSchedule'&amp;EntityId='50678cf2-972a-4f67-941d-5cf92922e609'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221123500 +0000" stop="20261221125500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep5 - EP5</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117093'&amp;EntityType='LinearSchedule'&amp;EntityId='305c22f5-1e83-4e89-b4e8-ad3c449dae96'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221125500 +0000" stop="20261221132000 +0000">
+		<title>Rainbow Rangers S1 - What A Gas / Turtle Trek - EP15</title>
+		<desc>The Rangers save the cows that are currently providing power to Preston's farm via their methane gas burps. / The Rangers save a newly hatched baby turtle who struggles to find the ocean.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117069'&amp;EntityType='LinearSchedule'&amp;EntityId='8a0135d5-de71-44d2-8876-2bb2ceb3f004'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221132000 +0000" stop="20261221135500 +0000">
+		<title>Thomas Edison's Secret Lab - Von Bolt Meets Santa” (Christmas Part 5) / And to All a Good Flight” (Christmas Part 6) - EP26</title>
+		<desc>The Secret Lab Kids must devise functioning space suits so they can travel to the moon aboard Rupert's custom-made, super-duper jet to rescue Von Bolt and Bob. To make things even more interesting, Von Bolt accidentally discovers that Bob is actually – Santa Claus! / Marooned on the moon on December 24th by Rupert and the elves, the Secret Lab Kids have only a few hours left to get back to Earth, restore Santa Claus to his sleigh and save Christmas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117097'&amp;EntityType='LinearSchedule'&amp;EntityId='9903a783-e3b9-4436-9860-6cfa8e24edb7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221135500 +0000" stop="20261221142500 +0000">
+		<title>Shaq's Garage - Pizza! Pizza! Pizza! - EP15</title>
+		<desc>Shaq's favourite pizzeria is swamped with orders, luckily the Shaq Paq has nothing better to do that day, so they sign up to help deliver.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116921'&amp;EntityType='LinearSchedule'&amp;EntityId='0482dc88-4a71-450b-a109-019ddc0d41c7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221142500 +0000" stop="20261221144000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116961'&amp;EntityType='LinearSchedule'&amp;EntityId='be696d35-277b-4234-ab3c-ec818121be88'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221144000 +0000" stop="20261221145500 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep11 - EP11</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18116965'&amp;EntityType='LinearSchedule'&amp;EntityId='bd8fa244-d655-4282-94c1-a93b291057df'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221145500 +0000" stop="20261221153000 +0000">
+		<title>Kids' Planet - Consideration - EP22</title>
+		<desc>In this episode we will understand that prudence is related to common sense and caution, to think about what you are going to say and when you can say it. Discretion is to behave in a way that does not offend anyone or reveal information. If you want to be discreet, you have to act with caution! You should think first of the consequences of your actions in order to make the best decisions.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18117073'&amp;EntityType='LinearSchedule'&amp;EntityId='1e099555-7de2-4830-8691-8c368935b33f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221153000 +0000" stop="20261221154500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep5 - EP5</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18116969'&amp;EntityType='LinearSchedule'&amp;EntityId='f5adb8e0-1a44-41b3-8744-117ea55fce02'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221154500 +0000" stop="20261221160000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep20 - EP20</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117077'&amp;EntityType='LinearSchedule'&amp;EntityId='92a151c2-74e7-47ff-b230-67bfc4161ec7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221160000 +0000" stop="20261221162500 +0000">
+		<title>Rainbow Rangers S1 - Tornado Hunters / The Air Up There - EP16</title>
+		<desc>The Rangers save Patty and Preston from a tornado. / The Rangers save the air in a polluted city.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133844'&amp;EntityType='LinearSchedule'&amp;EntityId='e5225ee4-e1ce-4b6c-b42d-30d7b11e0fca'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220160000 +0000" stop="20261220163000 +0000">
+		<title>The Fixies</title>
+		<desc>The Fixies follows the comical misadventures of Tom Thomas and his secret friendship with Simka and Nolik, the children of the Fixie family that lives in his apartment. There’s just no end to the troubles Tom Thomas and his Fixie friends get themselves into with all the gadgets and appliances around them!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117684'&amp;EntityType='LinearSchedule'&amp;EntityId='a0fde505-bdd3-4102-bb96-f51a08ff4c86'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220163000 +0000" stop="20261220170000 +0000">
+		<title>BarryTiger</title>
+		<desc>BarryTiger is a 3D animated musical series designed by the BarryTiger brand for children aged 1-8. With delightful and engaging music, multiple characters bring to life the everyday adventures of BarryTiger and his friends. The show features a wide range of themes, diverse scenes, and captivating content. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a true audiovisual feast for children.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117688'&amp;EntityType='LinearSchedule'&amp;EntityId='e4f6f045-d42e-44bd-bf3d-ee3e3b34c59f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220170000 +0000" stop="20261220170523 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Numbers - Dino and the Clock</title>
+		<desc>Oh no, Dino's clock is missing its numbers! Let's collect and put them all in order.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117827'&amp;EntityType='LinearSchedule'&amp;EntityId='955ecba7-c55c-4133-83ac-8fd002222095'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220170523 +0000" stop="20261220171119 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Goes Fishing</title>
+		<desc>It's fishing time! Let's join Dino and fish out all the eggs from the giant bowl and discover what's inside!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117692'&amp;EntityType='LinearSchedule'&amp;EntityId='e5cf8b3d-1f72-44ff-988d-1aac5e8f641c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220171119 +0000" stop="20261220171438 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Animals - Dino Looks for Hidden Animals</title>
+		<desc>Let's find all the cute, hidden animals with Dino! Little creatures, big furry ones—let's catch them all.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117696'&amp;EntityType='LinearSchedule'&amp;EntityId='d091555b-c54d-4dca-ae88-f709ff067790'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220171438 +0000" stop="20261220172010 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Chooses Coloured Backpacks</title>
+		<desc>Dino and his Mummy must find him a backpack for nursery! Let's help him choose a colourful one.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117621'&amp;EntityType='LinearSchedule'&amp;EntityId='3468e48f-1a60-427d-bed5-cdbe7be352f8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220172010 +0000" stop="20261220172606 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Lost His Toys</title>
+		<desc>Oh no, Dino lost all his toys at the amusement park! Let's help him find them one by one.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117831'&amp;EntityType='LinearSchedule'&amp;EntityId='b16a5980-754d-4645-ac0f-8ea21b53eda2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220172606 +0000" stop="20261220173000 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino &amp; Dina Bouncy Fun</title>
+		<desc>Dino and Dina have a blast catching colourful balloons while jumping on the bounciest trampolines.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117744'&amp;EntityType='LinearSchedule'&amp;EntityId='2d90a368-a231-4f45-9d01-daadbeb0ee77'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220173000 +0000" stop="20261220180000 +0000">
+		<title>Ebb and Flo</title>
+		<desc>The world of Ebb and Flo is seen through Ebb’s eyes and Ebb reveals all the emotions grown-ups try to hide. Flo doesn’t think of Ebb as a dog, and Ebb doesn’t think of Flo as a small human, they just are the best of friends. Until Bird arrives to lovingly disrupt Ebb’s world. Ebb and Flo’s home is an old boat moored by the beach. Things Couldn’t Be Better!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117783'&amp;EntityType='LinearSchedule'&amp;EntityId='4580ac14-9208-4099-a024-ebed12186e3f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220180000 +0000" stop="20261220183000 +0000">
+		<title>Talking Tom and Friends Minis</title>
+		<desc>Get ready to watch Talking Tom and Friends at their cutest! Mini in size, but massive in fun, the Minis check out the day-to-day world of the friends we all know and love where they do the most ordinary things in the most extraordinary ways.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117700'&amp;EntityType='LinearSchedule'&amp;EntityId='1e619ce4-bb50-420d-ba72-0dadf7f1b0a0'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220183000 +0000" stop="20261220190000 +0000">
+		<title>Domi Kids</title>
+		<desc>Domi Kids is a brand-new 3D animated musical series created by Leqing Media. With lively and engaging music, multiple characters bring to life the warm and joyful daily adventures of Domi and his family of five. The show features diverse themes, captivating stories, and vibrant scenes. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a delightful audiovisual experience for children. With positive and entertaining content, the series helps young kids learn about the world at an age-appropriate pace while supporting parents in making parenting easier and more enjoyable.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117751'&amp;EntityType='LinearSchedule'&amp;EntityId='6e3bc877-7f94-4d3c-90e1-5d73202519cf'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220190000 +0000" stop="20261220193000 +0000">
+		<title>Timmy Time</title>
+		<desc>Being an ‘only lamb in the flock’ Timmy has been used to getting his own way. Now for the first time Timmy is going to have to learn to get along with other little animals. Timmy is going to Nursery! Self-willed and naughty Timmy is going to have to learn how to share things with other youngsters and think about their feelings – not just his. Timmy is a gifted little footballer who needs to learn that it’s not enough to kick the ball – you have to pass it too. Harriet Heron and Osbourne Owl, who run the Nursery are going to have their hands full, but Timmy gets it right in the end with a little help from his friends of the furry, feathery and spikey type.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117625'&amp;EntityType='LinearSchedule'&amp;EntityId='408e5d13-acfe-4375-96cd-b8ccc6fd1681'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220193000 +0000" stop="20261220200000 +0000">
+		<title>Misha, the Purple Cat </title>
+		<desc>Misha is a very lively, alert cat. She is very interested in investigating everything going on around her, which means she has some very entertaining adventures with her friends. Many things can happen in Misha’s world; especially exciting adventures, mysterious investigations, hilarious competitions... all with a feeling of close friendship.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117676'&amp;EntityType='LinearSchedule'&amp;EntityId='37b82c04-9290-47b7-b423-807041da3e8b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220200000 +0000" stop="20261220203000 +0000">
+		<title>BarryTiger</title>
+		<desc>BarryTiger is a 3D animated musical series designed by the BarryTiger brand for children aged 1-8. With delightful and engaging music, multiple characters bring to life the everyday adventures of BarryTiger and his friends. The show features a wide range of themes, diverse scenes, and captivating content. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a true audiovisual feast for children.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117755'&amp;EntityType='LinearSchedule'&amp;EntityId='41ec605e-f019-4826-bee4-b41bdc5c300e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220203000 +0000" stop="20261220203523 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Numbers - Dino and the Clock</title>
+		<desc>Oh no, Dino's clock is missing its numbers! Let's collect and put them all in order.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117835'&amp;EntityType='LinearSchedule'&amp;EntityId='55c30965-11cc-48f6-acb9-67fcd0327fcf'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220203523 +0000" stop="20261220204119 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Goes Fishing</title>
+		<desc>It's fishing time! Let's join Dino and fish out all the eggs from the giant bowl and discover what's inside!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117759'&amp;EntityType='LinearSchedule'&amp;EntityId='e13b3b4f-69c4-4e22-a24f-65dab7ab644f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220204119 +0000" stop="20261220204438 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Animals - Dino Looks for Hidden Animals</title>
+		<desc>Let's find all the cute, hidden animals with Dino! Little creatures, big furry ones—let's catch them all.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117680'&amp;EntityType='LinearSchedule'&amp;EntityId='101d0b6e-74f4-40cc-b854-d5568acfc7fc'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220204438 +0000" stop="20261220205010 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Chooses Coloured Backpacks</title>
+		<desc>Dino and his Mummy must find him a backpack for nursery! Let's help him choose a colourful one.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117839'&amp;EntityType='LinearSchedule'&amp;EntityId='a5d4f251-a533-4298-a315-964d94e95baa'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220205010 +0000" stop="20261220205606 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Lost His Toys</title>
+		<desc>Oh no, Dino lost all his toys at the amusement park! Let's help him find them one by one.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117787'&amp;EntityType='LinearSchedule'&amp;EntityId='160736f7-6422-4411-ac7d-38cf14d48a38'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220205606 +0000" stop="20261220210000 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino &amp; Dina Bouncy Fun</title>
+		<desc>Dino and Dina have a blast catching colourful balloons while jumping on the bounciest trampolines.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117629'&amp;EntityType='LinearSchedule'&amp;EntityId='37e4b49d-7b85-47da-9c2b-f1513495c16c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220210000 +0000" stop="20261220213000 +0000">
+		<title>Domi Kids</title>
+		<desc>Domi Kids is a brand-new 3D animated musical series created by Leqing Media. With lively and engaging music, multiple characters bring to life the warm and joyful daily adventures of Domi and his family of five. The show features diverse themes, captivating stories, and vibrant scenes. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a delightful audiovisual experience for children. With positive and entertaining content, the series helps young kids learn about the world at an age-appropriate pace while supporting parents in making parenting easier and more enjoyable.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117633'&amp;EntityType='LinearSchedule'&amp;EntityId='1e972a40-0bc4-4d32-97f2-9b8a8aeda60a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220213000 +0000" stop="20261220220000 +0000">
+		<title>Princess Play Time</title>
+		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117791'&amp;EntityType='LinearSchedule'&amp;EntityId='c19b1124-da29-4928-aab8-d7c842cb5ed5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220220000 +0000" stop="20261220223000 +0000">
+		<title>Baby Riki</title>
+		<desc>The show covers all aspects of a child’s life from physical well-being to cognitive and soft skills. The musical stories are based around age-appropriate experiences with educational concepts introduced in familiar surroundings and context for infants.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117637'&amp;EntityType='LinearSchedule'&amp;EntityId='796813f5-e77b-497f-9286-65e2fd1329be'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220223000 +0000" stop="20261220230000 +0000">
+		<title>Talking Tom and Friends Minis</title>
+		<desc>Get ready to watch Talking Tom and Friends at their cutest! Mini in size, but massive in fun, the Minis check out the day-to-day world of the friends we all know and love where they do the most ordinary things in the most extraordinary ways.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117763'&amp;EntityType='LinearSchedule'&amp;EntityId='e2716f3f-bdc3-440f-8660-dcd7ce2fa215'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220230000 +0000" stop="20261220233000 +0000">
+		<title>Leo the Wildlife Ranger</title>
+		<desc>Leo the Wildlife Ranger presenta los secretos y las maravillas de la naturaleza y la vida silvestre que nos rodea y estimula la curiosidad y la pasión por la naturaleza en los niños. Con interesantes misiones y aventuras, los niños se divierten mientras aprenden lecciones positivas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117736'&amp;EntityType='LinearSchedule'&amp;EntityId='8a634c97-af9a-4a90-946d-d8d5a8f2ccc4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261220233000 +0000" stop="20261221000000 +0000">
+		<title>Counting With Paula</title>
+		<desc>The show features Paula and her friends, Tim, Billy, Chalky, Calc, and the Numbers as they go on exciting adventures in colorful and exotic places. From the Amazon jungles to the deepest oceans, and to the hottest deserts, Paula and friends solve problems, have fun and make more friends along the way!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117795'&amp;EntityType='LinearSchedule'&amp;EntityId='816fa5be-3cf8-4c64-8827-f35080d638e7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221000000 +0000" stop="20261221003000 +0000">
+		<title>Angry Birds Toons</title>
+		<desc>Check out Angry Birds Toons compilations! Each compilation has several episodes from your favorite shows including Angry Birds, Piggy Tales, and Stella!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117704'&amp;EntityType='LinearSchedule'&amp;EntityId='00b6184b-ef01-42b9-9f61-850aa2069f57'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221003000 +0000" stop="20261221010000 +0000">
+		<title>Ebb and Flo</title>
+		<desc>The world of Ebb and Flo is seen through Ebb’s eyes and Ebb reveals all the emotions grown-ups try to hide. Flo doesn’t think of Ebb as a dog, and Ebb doesn’t think of Flo as a small human, they just are the best of friends. Until Bird arrives to lovingly disrupt Ebb’s world. Ebb and Flo’s home is an old boat moored by the beach. Things Couldn’t Be Better!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117641'&amp;EntityType='LinearSchedule'&amp;EntityId='b9ad899a-f117-4bdf-b279-a2d676297a61'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221010000 +0000" stop="20261221013000 +0000">
+		<title>Bino &amp; Fino</title>
+		<desc>Bino &amp; Fino is about a brother and sister named Bino and Fino who live with their grandparents 'Mama' and 'Papa' in a modern day city in Africa. Bino and Fino have many adventures where, with the help of their friend Zeena the Magic Butterfly, they discover and learn things about the world.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117843'&amp;EntityType='LinearSchedule'&amp;EntityId='e9e41250-e5d5-42a9-859f-ae38afe7b752'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221013000 +0000" stop="20261221020000 +0000">
+		<title>Princess Play Time</title>
+		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117847'&amp;EntityType='LinearSchedule'&amp;EntityId='cb171820-982b-4c03-9c47-1d391ece66bb'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221020000 +0000" stop="20261221023000 +0000">
+		<title>Ebb and Flo</title>
+		<desc>The world of Ebb and Flo is seen through Ebb’s eyes and Ebb reveals all the emotions grown-ups try to hide. Flo doesn’t think of Ebb as a dog, and Ebb doesn’t think of Flo as a small human, they just are the best of friends. Until Bird arrives to lovingly disrupt Ebb’s world. Ebb and Flo’s home is an old boat moored by the beach. Things Couldn’t Be Better!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117851'&amp;EntityType='LinearSchedule'&amp;EntityId='93194ba7-8ed4-4692-b6d0-860063410d99'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221023000 +0000" stop="20261221030000 +0000">
+		<title>Nutri Ventures</title>
+		<desc>Protecting Healthy Foods At All Costs!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117645'&amp;EntityType='LinearSchedule'&amp;EntityId='1b9ba5f4-e5fc-4fb2-a40c-279b3d1dc396'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221030000 +0000" stop="20261221033000 +0000">
+		<title>Chefclub Kids</title>
+		<desc>With Chefclub Kids, the little ones get their hands dirty all while having fun in the kitchen. Whether they're learning to prepare dinner, bake goodies, or explore new flavors, Chefclub Kids is a way for children to gain confidence through cooking!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117799'&amp;EntityType='LinearSchedule'&amp;EntityId='885380ef-5caa-4485-9ac1-e163678f717b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221033000 +0000" stop="20261221040000 +0000">
+		<title>Hogie the Globehopper</title>
+		<desc>Hogie the Globehopper is a fun tv show that will inspire a curiosity and fascination about the world and its people. Hogie and his friends Lorna, Bernie and Floaty travel the world, making lots of friends along the way.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117740'&amp;EntityType='LinearSchedule'&amp;EntityId='55e72cd5-acc8-447c-8d7b-583f55d8e6f1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221040000 +0000" stop="20261221043000 +0000">
+		<title>Mya Go</title>
+		<desc>Mya Go is a preschool animated show about a young girl whose enthusiasm infects everyone around her. Set in the bustling town of Everyday, Mya Go lives here with the Go family and lives nearby her closest friends.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117803'&amp;EntityType='LinearSchedule'&amp;EntityId='97fd057f-abf8-470c-8cb2-1961276c7186'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221043000 +0000" stop="20261221050000 +0000">
+		<title>Bernard</title>
+		<desc>Follow Bernard as he makes a mess of things!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117708'&amp;EntityType='LinearSchedule'&amp;EntityId='9a3644c6-af64-4d26-be4c-4b3d18cd39f9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221050000 +0000" stop="20261221053000 +0000">
+		<title>The Fixies</title>
+		<desc>The Fixies follows the comical misadventures of Tom Thomas and his secret friendship with Simka and Nolik, the children of the Fixie family that lives in his apartment. There’s just no end to the troubles Tom Thomas and his Fixie friends get themselves into with all the gadgets and appliances around them!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117855'&amp;EntityType='LinearSchedule'&amp;EntityId='6fd1bc78-1eb0-4ab8-9c0c-da2baea876e5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221053000 +0000" stop="20261221060000 +0000">
+		<title>Domi Kids</title>
+		<desc>Domi Kids is a brand-new 3D animated musical series created by Leqing Media. With lively and engaging music, multiple characters bring to life the warm and joyful daily adventures of Domi and his family of five. The show features diverse themes, captivating stories, and vibrant scenes. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a delightful audiovisual experience for children. With positive and entertaining content, the series helps young kids learn about the world at an age-appropriate pace while supporting parents in making parenting easier and more enjoyable.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117649'&amp;EntityType='LinearSchedule'&amp;EntityId='de63299e-3422-4d69-b671-1cc1a3667cd8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221060000 +0000" stop="20261221063000 +0000">
+		<title>Nutri Ventures</title>
+		<desc>Protecting Healthy Foods At All Costs!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117859'&amp;EntityType='LinearSchedule'&amp;EntityId='33f8298e-d163-417e-a8cf-89202a09e45d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221063000 +0000" stop="20261221070000 +0000">
+		<title>Chefclub Kids</title>
+		<desc>With Chefclub Kids, the little ones get their hands dirty all while having fun in the kitchen. Whether they're learning to prepare dinner, bake goodies, or explore new flavors, Chefclub Kids is a way for children to gain confidence through cooking!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117717'&amp;EntityType='LinearSchedule'&amp;EntityId='5062cd29-b312-4c26-b00f-fb695a005d25'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221070000 +0000" stop="20261221073000 +0000">
+		<title>Timmy Time</title>
+		<desc>Being an ‘only lamb in the flock’ Timmy has been used to getting his own way. Now for the first time Timmy is going to have to learn to get along with other little animals. Timmy is going to Nursery! Self-willed and naughty Timmy is going to have to learn how to share things with other youngsters and think about their feelings – not just his. Timmy is a gifted little footballer who needs to learn that it’s not enough to kick the ball – you have to pass it too. Harriet Heron and Osbourne Owl, who run the Nursery are going to have their hands full, but Timmy gets it right in the end with a little help from his friends of the furry, feathery and spikey type.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117653'&amp;EntityType='LinearSchedule'&amp;EntityId='8cf2f6f0-c646-4f46-a544-db29ac8698cc'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221073000 +0000" stop="20261221080000 +0000">
+		<title>Misha, the Purple Cat </title>
+		<desc>Misha is a very lively, alert cat. She is very interested in investigating everything going on around her, which means she has some very entertaining adventures with her friends. Many things can happen in Misha’s world; especially exciting adventures, mysterious investigations, hilarious competitions... all with a feeling of close friendship.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117657'&amp;EntityType='LinearSchedule'&amp;EntityId='2656d176-39ae-4438-a20b-fd51df3b7135'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221080000 +0000" stop="20261221083000 +0000">
+		<title>BarryTiger</title>
+		<desc>BarryTiger is a colorful and exciting 3D animated show full of music, dancing, and fun adventures! It follows BarryTiger and his lovable friends as they play, learn, and discover new things every day. With happy songs, cheerful characters, and amazing places to visit, each episode brings smiles and laughter. The music is made by real musicians, so every tune is catchy and sounds great! Get ready to sing along, move to the beat, and have a roaring good time with BarryTiger!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117767'&amp;EntityType='LinearSchedule'&amp;EntityId='4cb50cdc-8b4b-409f-a4d7-f00d997b373e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221083000 +0000" stop="20261221090000 +0000">
+		<title>Talking Tom and Friends Minis</title>
+		<desc>Get ready to watch Talking Tom and Friends at their cutest! Mini in size, but massive in fun, the Minis check out the day-to-day world of the friends we all know and love where they do the most ordinary things in the most extraordinary ways.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117721'&amp;EntityType='LinearSchedule'&amp;EntityId='45c950b5-48c9-4b1c-ac4f-b3c32fc06389'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221090000 +0000" stop="20261221093000 +0000">
+		<title>Leo the Wildlife Ranger</title>
+		<desc>Leo the Wildlife Ranger introduces the secrets and wonders of nature and wildlife around us and kickstarts a curiosity and passion for nature in kids. With engaging missions and adventures, kids have fun while learning positive lessons!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117661'&amp;EntityType='LinearSchedule'&amp;EntityId='155492ff-3286-4df4-92ad-8b9c4231075e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221093000 +0000" stop="20261221100000 +0000">
+		<title>Counting With Paula</title>
+		<desc>The show features Paula and her friends, Tim, Billy, Chalky, Calc, and the Numbers as they go on exciting adventures in colorful and exotic places. From the Amazon jungles to the deepest oceans, and to the hottest deserts, Paula and friends solve problems, have fun and make more friends along the way!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117779'&amp;EntityType='LinearSchedule'&amp;EntityId='c52befcd-b9d6-4ea4-afe5-2f77b95c4c7c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221100000 +0000" stop="20261221103000 +0000">
+		<title>Angry Birds Toons</title>
+		<desc>Check out Angry Birds Toons compilations! Each compilation has several episodes from your favorite shows including Angry Birds, Piggy Tales, and Stella!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117863'&amp;EntityType='LinearSchedule'&amp;EntityId='d9617cd8-c427-4ea2-8e54-82bdb4af40f4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221103000 +0000" stop="20261221110000 +0000">
+		<title>Princess Play Time </title>
+		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117725'&amp;EntityType='LinearSchedule'&amp;EntityId='812e98b3-3f11-4e4b-a47f-f53983c9e0cc'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221110000 +0000" stop="20261221113000 +0000">
+		<title>Bino &amp; Fino</title>
+		<desc>Bino &amp; Fino is about a brother and sister named Bino and Fino who live with their grandparents 'Mama' and 'Papa' in a modern day city in Africa. Bino and Fino have many adventures where, with the help of their friend Zeena the Magic Butterfly, they discover and learn things about the world.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117807'&amp;EntityType='LinearSchedule'&amp;EntityId='f970e9e5-9f6a-4228-8f23-a01ccc155a17'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221113000 +0000" stop="20261221120000 +0000">
+		<title>Ebb and Flo</title>
+		<desc>The world of Ebb and Flo is seen through Ebb’s eyes and Ebb reveals all the emotions grown-ups try to hide. Flo doesn’t think of Ebb as a dog, and Ebb doesn’t think of Flo as a small human, they just are the best of friends. Until Bird arrives to lovingly disrupt Ebb’s world. Ebb and Flo’s home is an old boat moored by the beach. Things Couldn’t Be Better!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117665'&amp;EntityType='LinearSchedule'&amp;EntityId='10ac05fc-58a9-4ab9-8637-504a9e6ef09b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221120000 +0000" stop="20261221123000 +0000">
+		<title>Horaci the Inuit</title>
+		<desc>Packed with adventure, fun and excitement, HORACI THE INUIT will transport you to the Lands of the North where, together with his best friend Sedna, he will have to solve all kinds of mysteries! Horaci the Inuit takes place in a remote village and talks about universal values such as caring for nature, being intuitive and open-minded and, above all, having a loving respect for family and friends!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117771'&amp;EntityType='LinearSchedule'&amp;EntityId='6e0a41e5-6ddb-4ad4-a60a-f826b92b9f6a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221123000 +0000" stop="20261221130000 +0000">
+		<title>Leo the Wildlife Ranger</title>
+		<desc>Leo the Wildlife Ranger introduces the secrets and wonders of nature and wildlife around us and kickstarts a curiosity and passion for nature in kids. With engaging missions and adventures, kids have fun while learning positive lessons!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117775'&amp;EntityType='LinearSchedule'&amp;EntityId='734c08e4-38ce-4c01-b7b6-3211c836fbc5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221130000 +0000" stop="20261221133000 +0000">
+		<title>Chefclub Kids</title>
+		<desc>With Chefclub Kids, the little ones get their hands dirty all while having fun in the kitchen. Whether they're learning to prepare dinner, bake goodies, or explore new flavors, Chefclub Kids is a way for children to gain confidence through cooking!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117815'&amp;EntityType='LinearSchedule'&amp;EntityId='a796fa7e-c104-4fbf-a821-393276b47df9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221133000 +0000" stop="20261221140000 +0000">
+		<title>Ebb and Flo</title>
+		<desc>The world of Ebb and Flo is seen through Ebb’s eyes and Ebb reveals all the emotions grown-ups try to hide. Flo doesn’t think of Ebb as a dog, and Ebb doesn’t think of Flo as a small human, they just are the best of friends. Until Bird arrives to lovingly disrupt Ebb’s world. Ebb and Flo’s home is an old boat moored by the beach. Things Couldn’t Be Better!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117811'&amp;EntityType='LinearSchedule'&amp;EntityId='83d60c10-001d-4270-a9ca-28199bb4a830'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221140000 +0000" stop="20261221143000 +0000">
+		<title>Domi Kids</title>
+		<desc>Domi Kids is a brand-new 3D animated musical series created by Leqing Media. With lively and engaging music, multiple characters bring to life the warm and joyful daily adventures of Domi and his family of five. The show features diverse themes, captivating stories, and vibrant scenes. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a delightful audiovisual experience for children. With positive and entertaining content, the series helps young kids learn about the world at an age-appropriate pace while supporting parents in making parenting easier and more enjoyable.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117819'&amp;EntityType='LinearSchedule'&amp;EntityId='e5739012-f425-4cfe-bbc2-6b1f498f0051'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221143000 +0000" stop="20261221150000 +0000">
+		<title>Hogie the Globehopper</title>
+		<desc>Hogie the Globehopper is a fun tv show that will inspire a curiosity and fascination about the world and its people. Hogie and his friends Lorna, Bernie and Floaty travel the world, making lots of friends along the way.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117823'&amp;EntityType='LinearSchedule'&amp;EntityId='2c864206-2fd1-447e-9e5a-7f813f395268'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221150000 +0000" stop="20261221153000 +0000">
+		<title>BarryTiger</title>
+		<desc>BarryTiger is a colorful and exciting 3D animated show full of music, dancing, and fun adventures! It follows BarryTiger and his lovable friends as they play, learn, and discover new things every day. With happy songs, cheerful characters, and amazing places to visit, each episode brings smiles and laughter. The music is made by real musicians, so every tune is catchy and sounds great! Get ready to sing along, move to the beat, and have a roaring good time with BarryTiger!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117672'&amp;EntityType='LinearSchedule'&amp;EntityId='072f0d47-e293-4c4b-92ff-e6724db81d94'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221153000 +0000" stop="20261221160000 +0000">
+		<title>Bernard</title>
+		<desc>Follow Bernard as he makes a mess of things!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18117732'&amp;EntityType='LinearSchedule'&amp;EntityId='1054fbb0-b000-409e-9219-a904d3b8021c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221160000 +0000" stop="20261221163000 +0000">
+		<title>The Fixies</title>
+		<desc>The Fixies follows the comical misadventures of Tom Thomas and his secret friendship with Simka and Nolik, the children of the Fixie family that lives in his apartment. There’s just no end to the troubles Tom Thomas and his Fixie friends get themselves into with all the gadgets and appliances around them!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134792'&amp;EntityType='LinearSchedule'&amp;EntityId='3b4fe0ca-1f95-4869-ad62-32b29df99482'&amp;Width=1280&amp;Height=720" />
+	</programme>
 	<programme channel="97098" start="20261221163000 +0000" stop="20261221173000 +0000">
 		<title>Matlock S1 - EP 11</title>
 		<desc>Madeline Matlock rejoins the work force at a prestigious law firm, where she uses her wily tactics to win cases and expose wrongdoing.</desc>
@@ -4470,16 +5070,6 @@
 		<title>No programme available now. Next broadcast on 23rd December, Wednesday 7pm. The Wonder Shop Home Shopping</title>
 		<desc>LIVE 1 will commence broadcast of The Wonder Shop (Home Shopping) on 23rd December, Wednesday 7pm. Please stay tuned!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18187262'&amp;EntityType='LinearSchedule'&amp;EntityId='7bf0491b-9dfc-407b-9dbd-fad9962410ea'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="97078" start="20261222160000 +0000" stop="20261223160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18151949'&amp;EntityType='LinearSchedule'&amp;EntityId='af4e7a11-4aa0-4cba-928f-49304e0f0eca'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="98202" start="20261222160000 +0000" stop="20261223160000 +0000">
-		<title>No programmes streaming LIVE at this moment</title>
-		<desc>There are currently no programmes on this channel.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18152161'&amp;EntityType='LinearSchedule'&amp;EntityId='d016f59a-3527-410e-87f9-a48dcf39bcb2'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="558278" start="20261221164505 +0000" stop="20261221174049 +0000">
 		<title>MasterChef Australia Junior Season 01 - EP5</title>
@@ -6200,5 +6790,605 @@
 		<title>The Short List - Top 10 Sporting Moments That Inspired Movies - EP4</title>
 		<desc>Here are the top 10 sporting moments which have inspired films.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18153634'&amp;EntityType='LinearSchedule'&amp;EntityId='d3a9e973-50ee-41e7-86ea-bcd714878a08'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221162500 +0000" stop="20261221165500 +0000">
+		<title>Shaq's Garage - Attack of the 50 Foot Shaq - EP16</title>
+		<desc>Shaq's friend, Keb, makes Shaq a special gift that's larger than life.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133848'&amp;EntityType='LinearSchedule'&amp;EntityId='023484ab-74f3-43fb-abfc-71659baa83f9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221165500 +0000" stop="20261221172500 +0000">
+		<title>Rainbow Rangers S2 - Who Said Bat / What's Mine Is Mine - EP21</title>
+		<desc>The Rangers need to help bats from flying into wind turbines; pollution from a gold mine threatens the otters in the ocean.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134013'&amp;EntityType='LinearSchedule'&amp;EntityId='080b6e1c-3a48-4e62-a02d-d5cf808dd2eb'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221172500 +0000" stop="20261221174000 +0000">
+		<title>Giselle and the Green Team - The Case of the Leopard Elixir - EP8</title>
+		<desc>Nick slick and a bunch of poachers are out hunting leopards in Africa. Now it's time for Gisele and the Green Team to stop them.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133852'&amp;EntityType='LinearSchedule'&amp;EntityId='6156574b-797b-4d6a-9f51-57aee2a71d4c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221174000 +0000" stop="20261221175000 +0000">
+		<title>Mellodees - Silent Night - EP20</title>
+		<desc>Come join Dee and learn all about different holiday celebrations around the world!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133973'&amp;EntityType='LinearSchedule'&amp;EntityId='ee582ab0-14a5-4081-a986-8dcdf6d2f17a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221175000 +0000" stop="20261221180500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep21 - EP21</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134017'&amp;EntityType='LinearSchedule'&amp;EntityId='bff4d8c9-32ed-4aa4-a476-47d998b93e62'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221180500 +0000" stop="20261221183500 +0000">
+		<title>Thomas Edison's Secret Lab - All the Heavy Lifting” (Christmas Part 3) / ’Twas the Night Before Liftoff” (Christmas Part 4) - EP25</title>
+		<desc>While our heroes try to figure out how to carry thousands of tons of “packages” aboard Bob's secret aircraft (with an odd robotic assistant named Rupert hindering their efforts), Von Bolt suspects that Bob is keeping a very big secret from them. / With time running out, the Secret Lab Kids must invent a cloaking device to make Bob’s new airship invisible to everyone on the ground – but find themselves locked out of Bob’s impenetrable mountain secret lab and must use science to get back inside!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134061'&amp;EntityType='LinearSchedule'&amp;EntityId='5bd76d1f-f671-4224-9638-70351f7cf034'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221183500 +0000" stop="20261221185500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep5 - EP5</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134065'&amp;EntityType='LinearSchedule'&amp;EntityId='3bbaacd2-5e6e-440a-909a-1fa3ae307804'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221185500 +0000" stop="20261221192000 +0000">
+		<title>Rainbow Rangers S1 - What A Gas / Turtle Trek - EP15</title>
+		<desc>The Rangers save the cows that are currently providing power to Preston's farm via their methane gas burps. / The Rangers save a newly hatched baby turtle who struggles to find the ocean.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133856'&amp;EntityType='LinearSchedule'&amp;EntityId='d26a0e73-6fa4-4a12-bf25-6c3653e4c774'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221192000 +0000" stop="20261221195500 +0000">
+		<title>Thomas Edison's Secret Lab - Von Bolt Meets Santa” (Christmas Part 5) / And to All a Good Flight” (Christmas Part 6) - EP26</title>
+		<desc>The Secret Lab Kids must devise functioning space suits so they can travel to the moon aboard Rupert's custom-made, super-duper jet to rescue Von Bolt and Bob. To make things even more interesting, Von Bolt accidentally discovers that Bob is actually – Santa Claus! / Marooned on the moon on December 24th by Rupert and the elves, the Secret Lab Kids have only a few hours left to get back to Earth, restore Santa Claus to his sleigh and save Christmas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133977'&amp;EntityType='LinearSchedule'&amp;EntityId='35e72c45-4c31-4453-ad9e-1db53a63868e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221195500 +0000" stop="20261221202500 +0000">
+		<title>Shaq's Garage - Pizza! Pizza! Pizza! - EP15</title>
+		<desc>Shaq's favourite pizzeria is swamped with orders, luckily the Shaq Paq has nothing better to do that day, so they sign up to help deliver.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133933'&amp;EntityType='LinearSchedule'&amp;EntityId='6fbc0461-a3d0-4808-b779-1d71ffe75373'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221202500 +0000" stop="20261221204000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133937'&amp;EntityType='LinearSchedule'&amp;EntityId='6c801df6-ef4b-4d08-8827-23fda2adaeb2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221204000 +0000" stop="20261221205500 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep11 - EP11</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18133981'&amp;EntityType='LinearSchedule'&amp;EntityId='69bd24a3-adb6-4c9b-b3fa-3f47ec076de4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221205500 +0000" stop="20261221213000 +0000">
+		<title>Kids' Planet - Consideration - EP22</title>
+		<desc>In this episode we will understand that prudence is related to common sense and caution, to think about what you are going to say and when you can say it. Discretion is to behave in a way that does not offend anyone or reveal information. If you want to be discreet, you have to act with caution! You should think first of the consequences of your actions in order to make the best decisions.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133921'&amp;EntityType='LinearSchedule'&amp;EntityId='9e4cb857-33a4-4389-b536-762b97ea8d37'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221213000 +0000" stop="20261221214500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep5 - EP5</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134021'&amp;EntityType='LinearSchedule'&amp;EntityId='68dabac5-c506-4555-82ff-d29654ac1d25'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221214500 +0000" stop="20261221220000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep20 - EP20</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18133860'&amp;EntityType='LinearSchedule'&amp;EntityId='898f86f0-7278-499e-935c-857fe02ab4c3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221220000 +0000" stop="20261221222500 +0000">
+		<title>Rainbow Rangers S1 - Tornado Hunters / The Air Up There - EP16</title>
+		<desc>The Rangers save Patty and Preston from a tornado. / The Rangers save the air in a polluted city.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133864'&amp;EntityType='LinearSchedule'&amp;EntityId='0be12e6f-0753-4b02-837f-5b2cdc4044dd'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221222500 +0000" stop="20261221225500 +0000">
+		<title>Shaq's Garage - Attack of the 50 Foot Shaq - EP16</title>
+		<desc>Shaq's friend, Keb, makes Shaq a special gift that's larger than life.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133925'&amp;EntityType='LinearSchedule'&amp;EntityId='a946d652-b54b-496e-a791-ab0f5982c8f4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221225500 +0000" stop="20261221232500 +0000">
+		<title>Rainbow Rangers S2 - Who Said Bat / What's Mine Is Mine - EP21</title>
+		<desc>The Rangers need to help bats from flying into wind turbines; pollution from a gold mine threatens the otters in the ocean.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134025'&amp;EntityType='LinearSchedule'&amp;EntityId='1e29d0be-4960-413c-9eda-a946ff09c832'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221232500 +0000" stop="20261221234000 +0000">
+		<title>Giselle and the Green Team - The Case of the Leopard Elixir - EP8</title>
+		<desc>Nick slick and a bunch of poachers are out hunting leopards in Africa. Now it's time for Gisele and the Green Team to stop them.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134069'&amp;EntityType='LinearSchedule'&amp;EntityId='4e1a62dc-e298-4d70-9cce-84c4d049f69b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221234000 +0000" stop="20261221235000 +0000">
+		<title>Mellodees - Silent Night - EP20</title>
+		<desc>Come join Dee and learn all about different holiday celebrations around the world!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133929'&amp;EntityType='LinearSchedule'&amp;EntityId='0bc944d6-0d57-4b48-82be-e852018cf1e8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261221235000 +0000" stop="20261222000500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep21 - EP21</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134073'&amp;EntityType='LinearSchedule'&amp;EntityId='faa8d70c-01ff-42e7-9b9e-e66031fdf6a5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222000500 +0000" stop="20261222003500 +0000">
+		<title>Thomas Edison's Secret Lab - All the Heavy Lifting” (Christmas Part 3) / ’Twas the Night Before Liftoff” (Christmas Part 4) - EP25</title>
+		<desc>While our heroes try to figure out how to carry thousands of tons of “packages” aboard Bob's secret aircraft (with an odd robotic assistant named Rupert hindering their efforts), Von Bolt suspects that Bob is keeping a very big secret from them. / With time running out, the Secret Lab Kids must invent a cloaking device to make Bob’s new airship invisible to everyone on the ground – but find themselves locked out of Bob’s impenetrable mountain secret lab and must use science to get back inside!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133985'&amp;EntityType='LinearSchedule'&amp;EntityId='9f4c0133-dcbc-4ca6-a457-d53b6c920449'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222003500 +0000" stop="20261222005500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep5 - EP5</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133868'&amp;EntityType='LinearSchedule'&amp;EntityId='5c92e75a-11aa-42eb-abab-14be56de0c66'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222005500 +0000" stop="20261222012000 +0000">
+		<title>Rainbow Rangers S1 - What A Gas / Turtle Trek - EP15</title>
+		<desc>The Rangers save the cows that are currently providing power to Preston's farm via their methane gas burps. / The Rangers save a newly hatched baby turtle who struggles to find the ocean.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133872'&amp;EntityType='LinearSchedule'&amp;EntityId='eb412d05-2c17-40fd-b632-a0601b91df64'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222012000 +0000" stop="20261222015500 +0000">
+		<title>Thomas Edison's Secret Lab - Von Bolt Meets Santa” (Christmas Part 5) / And to All a Good Flight” (Christmas Part 6) - EP26</title>
+		<desc>The Secret Lab Kids must devise functioning space suits so they can travel to the moon aboard Rupert's custom-made, super-duper jet to rescue Von Bolt and Bob. To make things even more interesting, Von Bolt accidentally discovers that Bob is actually – Santa Claus! / Marooned on the moon on December 24th by Rupert and the elves, the Secret Lab Kids have only a few hours left to get back to Earth, restore Santa Claus to his sleigh and save Christmas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133876'&amp;EntityType='LinearSchedule'&amp;EntityId='30f24a7b-2b4c-4fc8-92c4-f1f6f457a4c1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222015500 +0000" stop="20261222022500 +0000">
+		<title>Shaq's Garage - Pizza! Pizza! Pizza! - EP15</title>
+		<desc>Shaq's favourite pizzeria is swamped with orders, luckily the Shaq Paq has nothing better to do that day, so they sign up to help deliver.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133941'&amp;EntityType='LinearSchedule'&amp;EntityId='5294cdaa-f90b-4991-9e0c-93613c15458e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222022500 +0000" stop="20261222024000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134077'&amp;EntityType='LinearSchedule'&amp;EntityId='ea34462f-0bef-4f79-bfa8-0957488fe8ab'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222024000 +0000" stop="20261222025500 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep11 - EP11</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18133969'&amp;EntityType='LinearSchedule'&amp;EntityId='8ed80860-d64b-4f05-bf57-8756bdc21a35'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222025500 +0000" stop="20261222033000 +0000">
+		<title>Kids' Planet - Consideration - EP22</title>
+		<desc>In this episode we will understand that prudence is related to common sense and caution, to think about what you are going to say and when you can say it. Discretion is to behave in a way that does not offend anyone or reveal information. If you want to be discreet, you have to act with caution! You should think first of the consequences of your actions in order to make the best decisions.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134081'&amp;EntityType='LinearSchedule'&amp;EntityId='b0bf2d56-35dc-44d0-9ba6-4c0fe8210095'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222033000 +0000" stop="20261222034500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep5 - EP5</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134029'&amp;EntityType='LinearSchedule'&amp;EntityId='ec8368e7-5a00-46d3-a199-79b7d303b540'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222034500 +0000" stop="20261222040000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep20 - EP20</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18133880'&amp;EntityType='LinearSchedule'&amp;EntityId='7d11be94-fe8e-44e8-ae9a-ad6b32c0b2c4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222040000 +0000" stop="20261222042500 +0000">
+		<title>Rainbow Rangers S1 - Tornado Hunters / The Air Up There - EP16</title>
+		<desc>The Rangers save Patty and Preston from a tornado. / The Rangers save the air in a polluted city.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133884'&amp;EntityType='LinearSchedule'&amp;EntityId='91dcdc6d-e835-4e88-a3e5-cb025758cbcc'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222042500 +0000" stop="20261222045500 +0000">
+		<title>Shaq's Garage - Attack of the 50 Foot Shaq - EP16</title>
+		<desc>Shaq's friend, Keb, makes Shaq a special gift that's larger than life.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134033'&amp;EntityType='LinearSchedule'&amp;EntityId='07ac860c-a94a-4b96-91bc-34de320742f0'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222045500 +0000" stop="20261222052500 +0000">
+		<title>Rainbow Rangers S2 - Who Said Bat / What's Mine Is Mine - EP21</title>
+		<desc>The Rangers need to help bats from flying into wind turbines; pollution from a gold mine threatens the otters in the ocean.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134037'&amp;EntityType='LinearSchedule'&amp;EntityId='5a33e795-8f74-4856-b489-ab682342cafc'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222052500 +0000" stop="20261222054000 +0000">
+		<title>Giselle and the Green Team - The Case of the Leopard Elixir - EP8</title>
+		<desc>Nick slick and a bunch of poachers are out hunting leopards in Africa. Now it's time for Gisele and the Green Team to stop them.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134085'&amp;EntityType='LinearSchedule'&amp;EntityId='ba56dc60-3d04-4270-8329-edef7a2e4085'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222054000 +0000" stop="20261222055000 +0000">
+		<title>Mellodees - Silent Night - EP20</title>
+		<desc>Come join Dee and learn all about different holiday celebrations around the world!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133945'&amp;EntityType='LinearSchedule'&amp;EntityId='c1bb9ee5-e3a8-42b7-9bea-ec2d70575036'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222055000 +0000" stop="20261222060500 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep21 - EP21</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18133949'&amp;EntityType='LinearSchedule'&amp;EntityId='bb7fa37a-994c-4e57-958f-3fdbc8929284'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222060500 +0000" stop="20261222063500 +0000">
+		<title>Thomas Edison's Secret Lab - All the Heavy Lifting” (Christmas Part 3) / ’Twas the Night Before Liftoff” (Christmas Part 4) - EP25</title>
+		<desc>While our heroes try to figure out how to carry thousands of tons of “packages” aboard Bob's secret aircraft (with an odd robotic assistant named Rupert hindering their efforts), Von Bolt suspects that Bob is keeping a very big secret from them. / With time running out, the Secret Lab Kids must invent a cloaking device to make Bob’s new airship invisible to everyone on the ground – but find themselves locked out of Bob’s impenetrable mountain secret lab and must use science to get back inside!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134089'&amp;EntityType='LinearSchedule'&amp;EntityId='352e26c0-46f2-49cc-9e03-7ff8624cd233'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222063500 +0000" stop="20261222065500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep5 - EP5</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133888'&amp;EntityType='LinearSchedule'&amp;EntityId='7cde59a3-70c9-4450-a846-ee9ab83051f4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222065500 +0000" stop="20261222072000 +0000">
+		<title>Rainbow Rangers S1 - What A Gas / Turtle Trek - EP15</title>
+		<desc>The Rangers save the cows that are currently providing power to Preston's farm via their methane gas burps. / The Rangers save a newly hatched baby turtle who struggles to find the ocean.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133892'&amp;EntityType='LinearSchedule'&amp;EntityId='76ea2ee9-850a-46c4-a006-88067a479f85'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222072000 +0000" stop="20261222075500 +0000">
+		<title>Thomas Edison's Secret Lab - Von Bolt Meets Santa” (Christmas Part 5) / And to All a Good Flight” (Christmas Part 6) - EP26</title>
+		<desc>The Secret Lab Kids must devise functioning space suits so they can travel to the moon aboard Rupert's custom-made, super-duper jet to rescue Von Bolt and Bob. To make things even more interesting, Von Bolt accidentally discovers that Bob is actually – Santa Claus! / Marooned on the moon on December 24th by Rupert and the elves, the Secret Lab Kids have only a few hours left to get back to Earth, restore Santa Claus to his sleigh and save Christmas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134093'&amp;EntityType='LinearSchedule'&amp;EntityId='2055d593-60e7-4362-8d4c-addbe129af64'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222075500 +0000" stop="20261222082500 +0000">
+		<title>Shaq's Garage - Pizza! Pizza! Pizza! - EP15</title>
+		<desc>Shaq's favourite pizzeria is swamped with orders, luckily the Shaq Paq has nothing better to do that day, so they sign up to help deliver.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133989'&amp;EntityType='LinearSchedule'&amp;EntityId='6f678b81-48f4-4b57-9d3c-67cfd8513666'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222082500 +0000" stop="20261222084000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep2 - EP2</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133896'&amp;EntityType='LinearSchedule'&amp;EntityId='f3eadc76-58ee-423d-a340-7a91c406a359'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222084000 +0000" stop="20261222085500 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep11 - EP11</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134001'&amp;EntityType='LinearSchedule'&amp;EntityId='7c94a22e-2985-4840-b510-a8a8cd21ad24'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222085500 +0000" stop="20261222093000 +0000">
+		<title>Kids' Planet - Consideration - EP22</title>
+		<desc>In this episode we will understand that prudence is related to common sense and caution, to think about what you are going to say and when you can say it. Discretion is to behave in a way that does not offend anyone or reveal information. If you want to be discreet, you have to act with caution! You should think first of the consequences of your actions in order to make the best decisions.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133953'&amp;EntityType='LinearSchedule'&amp;EntityId='61175e6e-c3df-4430-838e-f2726a89270d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222093000 +0000" stop="20261222094500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep5 - EP5</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134005'&amp;EntityType='LinearSchedule'&amp;EntityId='0c9d4345-a4d1-45fa-a074-9a9cdacf6a34'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222094500 +0000" stop="20261222100000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep20 - EP20</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134097'&amp;EntityType='LinearSchedule'&amp;EntityId='17fba1fc-9c24-494b-81df-1bb2b575f89d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222100000 +0000" stop="20261222102500 +0000">
+		<title>Rainbow Rangers S1 - A Hot Topic / Giant Catfish - EP18</title>
+		<desc>The Rangers have to save the unique animals at a hydrothermal vent. / The Rangers rescue a giant catfish.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133900'&amp;EntityType='LinearSchedule'&amp;EntityId='d2370311-fe9e-47f9-b0b3-fae8db7ce53d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222102500 +0000" stop="20261222105500 +0000">
+		<title>Shaq's Garage - Whale of a Tale - EP18</title>
+		<desc>An underwater treasure hunt quickly turns into a rescue operation.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134101'&amp;EntityType='LinearSchedule'&amp;EntityId='dfa41f5a-3359-4910-b044-f6dd3f069178'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222105500 +0000" stop="20261222112500 +0000">
+		<title>Rainbow Rangers S2 - Green Is the New Black / Plastic Bottle Island - EP22</title>
+		<desc>Microfibres from Preston's new fashion line causes environmental problems in the ocean; a bottle-nosed dolphin gets a plastic six-pack ring stuck on its nose and mouth.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134009'&amp;EntityType='LinearSchedule'&amp;EntityId='c50bfe83-4026-42f9-aada-27c2260e49f1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222112500 +0000" stop="20261222114000 +0000">
+		<title>Giselle and the Green Team - The Case of the Acid Rain - EP11</title>
+		<desc>Gisele and the Green Team stop Nick Slick from burning sulfur coal and polluting the environment.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133957'&amp;EntityType='LinearSchedule'&amp;EntityId='05843fb5-bf73-4d06-b820-b86204629f46'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222114000 +0000" stop="20261222115000 +0000">
+		<title>Mellodees - O Christmas Tree - EP23</title>
+		<desc>Uh oh! It’s look like the Grinch is out to ruin Christmas! Come join Dee at The Farm and see what happens!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134049'&amp;EntityType='LinearSchedule'&amp;EntityId='162f2402-e327-41c8-b7ef-0282ecacba54'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222115000 +0000" stop="20261222120000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep2 - EP2</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18133961'&amp;EntityType='LinearSchedule'&amp;EntityId='ac2ee695-75e3-4f9f-bbdb-4507db3b58a1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222120000 +0000" stop="20261222123500 +0000">
+		<title>Thomas Edison's Secret Lab - Von Bolt Meets Santa” (Christmas Part 5) / And to All a Good Flight” (Christmas Part 6) - EP26</title>
+		<desc>The Secret Lab Kids must devise functioning space suits so they can travel to the moon aboard Rupert's custom-made, super-duper jet to rescue Von Bolt and Bob. To make things even more interesting, Von Bolt accidentally discovers that Bob is actually – Santa Claus! / Marooned on the moon on December 24th by Rupert and the elves, the Secret Lab Kids have only a few hours left to get back to Earth, restore Santa Claus to his sleigh and save Christmas.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133904'&amp;EntityType='LinearSchedule'&amp;EntityId='dad92310-6058-4713-ab10-7cba1cbe4545'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222123500 +0000" stop="20261222125000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep6 - EP6</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134053'&amp;EntityType='LinearSchedule'&amp;EntityId='7f7fe2f9-831f-4bce-9e32-f0ccbe130cf6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222125000 +0000" stop="20261222132000 +0000">
+		<title>Rainbow Rangers S1 - Dust In The Wind / Catch a Tiger - EP17</title>
+		<desc>The Rangers save a family of Javelinas from an intense desert dust storm. / The Rangers have to save a tiger thought to be extinct.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18134057'&amp;EntityType='LinearSchedule'&amp;EntityId='e1aae5bf-b2b1-4996-9343-57938c2ac8ba'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222132000 +0000" stop="20261222135500 +0000">
+		<title>Thomas Edison's Secret Lab - Stranger in a Strange Lab” (Christmas Part 1) / Sturm und Drag” (Christmas Part 2) - EP24</title>
+		<desc>It’s just a few days before Christmas when a mysterious elderly friend of Edison’s visits the Secret Lab and asks the kids to help him with an urgent, top-secret project, they have to follow him through a wormhole to the North Pole to get to his own secret lab. / The Secret Lab Kids race an impossible deadline to finish a secret new aircraft -that must fly around the world in a single night - for the mysterious, jovial character named "Bob.”</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133993'&amp;EntityType='LinearSchedule'&amp;EntityId='2c4078fc-6bc6-46d0-9ca2-468dcdfc20af'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222135500 +0000" stop="20261222142000 +0000">
+		<title>Shaq's Garage - Daredevil Gronk - EP17</title>
+		<desc>The Shaq Paq helps Gronk get ready for the big debut with his daredevil hero, Cuckoo Carlos.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133911'&amp;EntityType='LinearSchedule'&amp;EntityId='a730ea1b-8461-4e66-ae6a-080ac28d9c9f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222142000 +0000" stop="20261222144000 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep3 - EP3</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133997'&amp;EntityType='LinearSchedule'&amp;EntityId='fe58d1e6-fa3c-4791-a474-34393460d976'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222144000 +0000" stop="20261222145000 +0000">
+		<title>The Twisted Tales of Felix the Cat - The Twisted Tales of Felix the Cat Ep1 - EP1</title>
+		<desc>The beyond surreal adventures of Felix The Cat and his friends set in an incredibly weird and fantastical toon world where everything is alive and only dream logic rules. Each episode has three segments.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134041'&amp;EntityType='LinearSchedule'&amp;EntityId='a9f686fc-cf47-47a1-9692-4833744ca854'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222145000 +0000" stop="20261222153000 +0000">
+		<title>Kids' Planet - Moral &amp; Ethics - EP23</title>
+		<desc>In this episode, we will go through everything related to Moral and Ethics. We will learn that morality helps us make good decisions and act responsibly all the time. We will also learn many valuable things about ethics and how to apply it in our lives, how it helps us to act in the right way and make good decisions. Being ethical means being respectful, honest, kind and trustworthy.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133917'&amp;EntityType='LinearSchedule'&amp;EntityId='dbdbeffb-0916-4bfe-ba55-af5b286d1f9f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222153000 +0000" stop="20261222154500 +0000">
+		<title>Kidaverse Roblox Rumble - Kidaverse Roblox Rumble Ep6 - EP6</title>
+		<desc>Eight kid gamers, ages eight to twelve, battle it out in ten different Roblox games to win prizes and find out who is the ultimate gamer! Video gamer, football star, and children’s book author Rashad Jennings hosts!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18133965'&amp;EntityType='LinearSchedule'&amp;EntityId='1370be4b-2d63-4dd2-beac-6f11b6454cea'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222154500 +0000" stop="20261222160000 +0000">
+		<title>Casper the Friendly Ghost - Casper the Friendly Ghost Ep1 - EP1</title>
+		<desc>Casper is a gentle ghost who refuses to scare humans. Despite frightening everyone he meets, he travels looking for friends, using his powers to help those in need.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134045'&amp;EntityType='LinearSchedule'&amp;EntityId='3c2e007c-dc9b-43b4-95b4-1fd7ff8a0c31'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556893" start="20261222160000 +0000" stop="20261222162500 +0000">
+		<title>Rainbow Rangers S1 - A Hot Topic / Giant Catfish - EP18</title>
+		<desc>The Rangers have to save the unique animals at a hydrothermal vent. / The Rangers rescue a giant catfish.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18153734'&amp;EntityType='LinearSchedule'&amp;EntityId='a3504245-3396-4c17-94c6-df848d62b4a5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221163000 +0000" stop="20261221170000 +0000">
+		<title>BarryTiger</title>
+		<desc>BarryTiger is a colorful and exciting 3D animated show full of music, dancing, and fun adventures! It follows BarryTiger and his lovable friends as they play, learn, and discover new things every day. With happy songs, cheerful characters, and amazing places to visit, each episode brings smiles and laughter. The music is made by real musicians, so every tune is catchy and sounds great! Get ready to sing along, move to the beat, and have a roaring good time with BarryTiger!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134670'&amp;EntityType='LinearSchedule'&amp;EntityId='654c91f8-6718-4699-a58d-63dc25e70bb4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221170000 +0000" stop="20261221170536 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Plays with Marc the Train</title>
+		<desc>Red, green, yellow, and blue! Let's hop on the train with Dino and learn about the marvellous colours that surround us!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134748'&amp;EntityType='LinearSchedule'&amp;EntityId='e7cfc907-faa5-410e-9891-85218dad1029'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221170536 +0000" stop="20261221171310 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Collects Bins with Gary</title>
+		<desc>Dino joins his friend Gary the Garbage Truck as he collects all the colourful bins around the city!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134674'&amp;EntityType='LinearSchedule'&amp;EntityId='63acecf8-9a58-4edb-90ba-f029b3288b9b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221171310 +0000" stop="20261221171815 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Shapes - Dino Searches for Shapes with Lucas the Monstertruck</title>
+		<desc>Dino goes on an exciting and colourful shape-finding adventure with his friend Lucas the Monstertruck!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134678'&amp;EntityType='LinearSchedule'&amp;EntityId='3cc1c277-7c88-4ee5-b8dc-8458a81d4e58'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221171815 +0000" stop="20261221172459 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Shapes - Dino and Marc's Shape Quest</title>
+		<desc>So many shapes, so little time. Hop on a shape-finding quest with Dino and Marc the Train!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134596'&amp;EntityType='LinearSchedule'&amp;EntityId='e3e2d8e5-4aef-41b0-bc3c-222afdeaae84'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221172459 +0000" stop="20261221173000 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Numbers - Dino Counts Little Red Cars</title>
+		<desc>It's a perfect day to watch traffic go by. Let's all count the little red cars with Dino!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134600'&amp;EntityType='LinearSchedule'&amp;EntityId='60724130-9c98-41c8-b9ca-40777ba76e4b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221173000 +0000" stop="20261221180000 +0000">
+		<title>Ebb and Flo</title>
+		<desc>The world of Ebb and Flo is seen through Ebb’s eyes and Ebb reveals all the emotions grown-ups try to hide. Flo doesn’t think of Ebb as a dog, and Ebb doesn’t think of Flo as a small human, they just are the best of friends. Until Bird arrives to lovingly disrupt Ebb’s world. Ebb and Flo’s home is an old boat moored by the beach. Things Couldn’t Be Better!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134752'&amp;EntityType='LinearSchedule'&amp;EntityId='2d7d2b5e-31c1-41c0-b4bc-d641e71fc0ca'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221180000 +0000" stop="20261221183000 +0000">
+		<title>Talking Tom and Friends Minis</title>
+		<desc>Get ready to watch Talking Tom and Friends at their cutest! Mini in size, but massive in fun, the Minis check out the day-to-day world of the friends we all know and love where they do the most ordinary things in the most extraordinary ways.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134604'&amp;EntityType='LinearSchedule'&amp;EntityId='f4a544b4-7d24-4a39-bd6d-1eda7f059e94'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221183000 +0000" stop="20261221190000 +0000">
+		<title>Domi Kids</title>
+		<desc>Domi Kids is a brand-new 3D animated musical series created by Leqing Media. With lively and engaging music, multiple characters bring to life the warm and joyful daily adventures of Domi and his family of five. The show features diverse themes, captivating stories, and vibrant scenes. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a delightful audiovisual experience for children. With positive and entertaining content, the series helps young kids learn about the world at an age-appropriate pace while supporting parents in making parenting easier and more enjoyable.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134611'&amp;EntityType='LinearSchedule'&amp;EntityId='35004fa0-e523-4c59-b333-fe43d86b1d54'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221190000 +0000" stop="20261221193000 +0000">
+		<title>Timmy Time</title>
+		<desc>Being an ‘only lamb in the flock’ Timmy has been used to getting his own way. Now for the first time Timmy is going to have to learn to get along with other little animals. Timmy is going to Nursery! Self-willed and naughty Timmy is going to have to learn how to share things with other youngsters and think about their feelings – not just his. Timmy is a gifted little footballer who needs to learn that it’s not enough to kick the ball – you have to pass it too. Harriet Heron and Osbourne Owl, who run the Nursery are going to have their hands full, but Timmy gets it right in the end with a little help from his friends of the furry, feathery and spikey type.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134796'&amp;EntityType='LinearSchedule'&amp;EntityId='64e82b61-5c04-40dd-98ea-646a326bd63f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221193000 +0000" stop="20261221200000 +0000">
+		<title>Misha, the Purple Cat </title>
+		<desc>Misha is a very lively, alert cat. She is very interested in investigating everything going on around her, which means she has some very entertaining adventures with her friends. Many things can happen in Misha’s world; especially exciting adventures, mysterious investigations, hilarious competitions... all with a feeling of close friendship.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134804'&amp;EntityType='LinearSchedule'&amp;EntityId='f6f9f0d2-fb64-45a5-988c-14f119b3dce6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221200000 +0000" stop="20261221203000 +0000">
+		<title>BarryTiger</title>
+		<desc>BarryTiger is a colorful and exciting 3D animated show full of music, dancing, and fun adventures! It follows BarryTiger and his lovable friends as they play, learn, and discover new things every day. With happy songs, cheerful characters, and amazing places to visit, each episode brings smiles and laughter. The music is made by real musicians, so every tune is catchy and sounds great! Get ready to sing along, move to the beat, and have a roaring good time with BarryTiger!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134551'&amp;EntityType='LinearSchedule'&amp;EntityId='475af293-2a91-414e-b8b1-04638018d8b2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221203000 +0000" stop="20261221203536 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Plays with Marc the Train</title>
+		<desc>Red, green, yellow, and blue! Let's hop on the train with Dino and learn about the marvellous colours that surround us!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134592'&amp;EntityType='LinearSchedule'&amp;EntityId='3ef04ea5-6add-4d0e-b56c-84bc82dce653'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221203536 +0000" stop="20261221204310 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Collects Bins with Gary</title>
+		<desc>Dino joins his friend Gary the Garbage Truck as he collects all the colourful bins around the city!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134808'&amp;EntityType='LinearSchedule'&amp;EntityId='b3b72ae8-9e2d-4b76-8b48-7cba4d19e3a1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221204310 +0000" stop="20261221204815 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Shapes - Dino Searches for Shapes with Lucas the Monstertruck</title>
+		<desc>Dino goes on an exciting and colourful shape-finding adventure with his friend Lucas the Monstertruck!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134690'&amp;EntityType='LinearSchedule'&amp;EntityId='458c9e60-0ec8-4907-81aa-1cdfbe1a2efe'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221204815 +0000" stop="20261221205459 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Shapes - Dino and Marc's Shape Quest</title>
+		<desc>So many shapes, so little time. Hop on a shape-finding quest with Dino and Marc the Train!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134812'&amp;EntityType='LinearSchedule'&amp;EntityId='60a1610d-9b85-47c4-af88-14177ba0c3d8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221205459 +0000" stop="20261221210000 +0000">
+		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Numbers - Dino Counts Little Red Cars</title>
+		<desc>It's a perfect day to watch traffic go by. Let's all count the little red cars with Dino!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134756'&amp;EntityType='LinearSchedule'&amp;EntityId='07ac5bbe-f8a2-4fd5-995a-18f39c307666'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221210000 +0000" stop="20261221213000 +0000">
+		<title>Domi Kids</title>
+		<desc>Domi Kids is a brand-new 3D animated musical series created by Leqing Media. With lively and engaging music, multiple characters bring to life the warm and joyful daily adventures of Domi and his family of five. The show features diverse themes, captivating stories, and vibrant scenes. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a delightful audiovisual experience for children. With positive and entertaining content, the series helps young kids learn about the world at an age-appropriate pace while supporting parents in making parenting easier and more enjoyable.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134694'&amp;EntityType='LinearSchedule'&amp;EntityId='772dfd84-5c84-45e5-9f59-8d1eb8594022'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221213000 +0000" stop="20261221220000 +0000">
+		<title>Princess Play Time </title>
+		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134555'&amp;EntityType='LinearSchedule'&amp;EntityId='0f052037-4bdd-4041-9cd3-b9f984e93c29'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221220000 +0000" stop="20261221223000 +0000">
+		<title>Baby Riki</title>
+		<desc>The show covers all aspects of a child’s life from physical well-being to cognitive and soft skills. The musical stories are based around age-appropriate experiences with educational concepts introduced in familiar surroundings and context for infants.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134560'&amp;EntityType='LinearSchedule'&amp;EntityId='3978e050-6c95-4840-bd8f-959668e088fc'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221223000 +0000" stop="20261221230000 +0000">
+		<title>Talking Tom and Friends Minis</title>
+		<desc>Get ready to watch Talking Tom and Friends at their cutest! Mini in size, but massive in fun, the Minis check out the day-to-day world of the friends we all know and love where they do the most ordinary things in the most extraordinary ways.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134816'&amp;EntityType='LinearSchedule'&amp;EntityId='dff7a593-04b1-4ece-960c-f5f276cc598e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221230000 +0000" stop="20261221233000 +0000">
+		<title>Leo the Wildlife Ranger</title>
+		<desc>Leo the Wildlife Ranger introduces the secrets and wonders of nature and wildlife around us and kickstarts a curiosity and passion for nature in kids. With engaging missions and adventures, kids have fun while learning positive lessons!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134564'&amp;EntityType='LinearSchedule'&amp;EntityId='814df77a-69ee-47d2-9f39-50ebb848b2e9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261221233000 +0000" stop="20261222000000 +0000">
+		<title>Counting With Paula</title>
+		<desc>The show features Paula and her friends, Tim, Billy, Chalky, Calc, and the Numbers as they go on exciting adventures in colorful and exotic places. From the Amazon jungles to the deepest oceans, and to the hottest deserts, Paula and friends solve problems, have fun and make more friends along the way!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134760'&amp;EntityType='LinearSchedule'&amp;EntityId='fb57cd75-9533-433d-82fa-510629f66be4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222000000 +0000" stop="20261222003000 +0000">
+		<title>Angry Birds Toons</title>
+		<desc>Check out Angry Birds Toons compilations! Each compilation has several episodes from your favorite shows including Angry Birds, Piggy Tales, and Stella!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134647'&amp;EntityType='LinearSchedule'&amp;EntityId='eedd55fe-8f21-421d-8135-530808147514'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222003000 +0000" stop="20261222010000 +0000">
+		<title>Ebb and Flo</title>
+		<desc>The world of Ebb and Flo is seen through Ebb’s eyes and Ebb reveals all the emotions grown-ups try to hide. Flo doesn’t think of Ebb as a dog, and Ebb doesn’t think of Flo as a small human, they just are the best of friends. Until Bird arrives to lovingly disrupt Ebb’s world. Ebb and Flo’s home is an old boat moored by the beach. Things Couldn’t Be Better!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134627'&amp;EntityType='LinearSchedule'&amp;EntityId='22a0fbbf-82ad-4670-ab2b-ed504b2de3ee'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222010000 +0000" stop="20261222013000 +0000">
+		<title>Bino &amp; Fino</title>
+		<desc>Bino &amp; Fino is about a brother and sister named Bino and Fino who live with their grandparents 'Mama' and 'Papa' in a modern day city in Africa. Bino and Fino have many adventures where, with the help of their friend Zeena the Magic Butterfly, they discover and learn things about the world.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134764'&amp;EntityType='LinearSchedule'&amp;EntityId='1b6bcfbb-a03c-4682-8885-a50c79a47f21'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222013000 +0000" stop="20261222020000 +0000">
+		<title>Princess Play Time </title>
+		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134655'&amp;EntityType='LinearSchedule'&amp;EntityId='9883ad96-cc70-422c-88ef-b416cdf65724'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222020000 +0000" stop="20261222023000 +0000">
+		<title>Ebb and Flo</title>
+		<desc>The world of Ebb and Flo is seen through Ebb’s eyes and Ebb reveals all the emotions grown-ups try to hide. Flo doesn’t think of Ebb as a dog, and Ebb doesn’t think of Flo as a small human, they just are the best of friends. Until Bird arrives to lovingly disrupt Ebb’s world. Ebb and Flo’s home is an old boat moored by the beach. Things Couldn’t Be Better!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134659'&amp;EntityType='LinearSchedule'&amp;EntityId='6cda33db-29dc-4c5d-ac37-87cf5fa6b12e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222023000 +0000" stop="20261222030000 +0000">
+		<title>Nutri Ventures</title>
+		<desc>Protecting Healthy Foods At All Costs!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134768'&amp;EntityType='LinearSchedule'&amp;EntityId='1e566497-1afc-468f-baee-87a9017b29d2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222030000 +0000" stop="20261222033000 +0000">
+		<title>Chefclub Kids</title>
+		<desc>With Chefclub Kids, the little ones get their hands dirty all while having fun in the kitchen. Whether they're learning to prepare dinner, bake goodies, or explore new flavors, Chefclub Kids is a way for children to gain confidence through cooking!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134772'&amp;EntityType='LinearSchedule'&amp;EntityId='e07a2f41-4828-48b9-9927-8f5576b78964'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222033000 +0000" stop="20261222040000 +0000">
+		<title>Hogie the Globehopper</title>
+		<desc>Hogie the Globehopper is a fun tv show that will inspire a curiosity and fascination about the world and its people. Hogie and his friends Lorna, Bernie and Floaty travel the world, making lots of friends along the way.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134663'&amp;EntityType='LinearSchedule'&amp;EntityId='ce99406d-c1f4-4ef6-bbf0-7cd62014492d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222040000 +0000" stop="20261222043000 +0000">
+		<title>Mya Go</title>
+		<desc>Mya Go is a preschool animated show about a young girl whose enthusiasm infects everyone around her. Set in the bustling town of Everyday, Mya Go lives here with the Go family and lives nearby her closest friends.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134820'&amp;EntityType='LinearSchedule'&amp;EntityId='93a4ef64-3b1d-46a4-acaa-d6679ab79646'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222043000 +0000" stop="20261222050000 +0000">
+		<title>Bernard</title>
+		<desc>Follow Bernard as he makes a mess of things!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134572'&amp;EntityType='LinearSchedule'&amp;EntityId='1712820f-ab85-42d3-b431-6b601597fbe7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222050000 +0000" stop="20261222053000 +0000">
+		<title>The Fixies</title>
+		<desc>The Fixies follows the comical misadventures of Tom Thomas and his secret friendship with Simka and Nolik, the children of the Fixie family that lives in his apartment. There’s just no end to the troubles Tom Thomas and his Fixie friends get themselves into with all the gadgets and appliances around them!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134635'&amp;EntityType='LinearSchedule'&amp;EntityId='39e4660c-2aaf-48f6-baea-4858087a623c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222053000 +0000" stop="20261222060000 +0000">
+		<title>Domi Kids</title>
+		<desc>Domi Kids is a brand-new 3D animated musical series created by Leqing Media. With lively and engaging music, multiple characters bring to life the warm and joyful daily adventures of Domi and his family of five. The show features diverse themes, captivating stories, and vibrant scenes. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a delightful audiovisual experience for children. With positive and entertaining content, the series helps young kids learn about the world at an age-appropriate pace while supporting parents in making parenting easier and more enjoyable.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134732'&amp;EntityType='LinearSchedule'&amp;EntityId='0222e67b-d4a1-4653-b10e-5694daaf126f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222060000 +0000" stop="20261222063000 +0000">
+		<title>Nutri Ventures</title>
+		<desc>Protecting Healthy Foods At All Costs!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134643'&amp;EntityType='LinearSchedule'&amp;EntityId='67d9a7a4-c40e-4d0e-bac4-cf4ca285a768'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222063000 +0000" stop="20261222070000 +0000">
+		<title>Chefclub Kids</title>
+		<desc>With Chefclub Kids, the little ones get their hands dirty all while having fun in the kitchen. Whether they're learning to prepare dinner, bake goodies, or explore new flavors, Chefclub Kids is a way for children to gain confidence through cooking!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134698'&amp;EntityType='LinearSchedule'&amp;EntityId='6c6654a0-a8e8-41b6-8239-e8bc99a93e78'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222070000 +0000" stop="20261222073000 +0000">
+		<title>Timmy Time</title>
+		<desc>Being an ‘only lamb in the flock’ Timmy has been used to getting his own way. Now for the first time Timmy is going to have to learn to get along with other little animals. Timmy is going to Nursery! Self-willed and naughty Timmy is going to have to learn how to share things with other youngsters and think about their feelings – not just his. Timmy is a gifted little footballer who needs to learn that it’s not enough to kick the ball – you have to pass it too. Harriet Heron and Osbourne Owl, who run the Nursery are going to have their hands full, but Timmy gets it right in the end with a little help from his friends of the furry, feathery and spikey type.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134740'&amp;EntityType='LinearSchedule'&amp;EntityId='f4a89b89-b4e2-4d9d-bdfb-f6a2584f23c7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222073000 +0000" stop="20261222080000 +0000">
+		<title>Misha, the Purple Cat </title>
+		<desc>Misha is a very lively, alert cat. She is very interested in investigating everything going on around her, which means she has some very entertaining adventures with her friends. Many things can happen in Misha’s world; especially exciting adventures, mysterious investigations, hilarious competitions... all with a feeling of close friendship.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134824'&amp;EntityType='LinearSchedule'&amp;EntityId='eceb0145-deb3-4d9a-952f-bcf3601ae542'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222080000 +0000" stop="20261222083000 +0000">
+		<title>BarryTiger</title>
+		<desc>BarryTiger is a colorful and exciting 3D animated show full of music, dancing, and fun adventures! It follows BarryTiger and his lovable friends as they play, learn, and discover new things every day. With happy songs, cheerful characters, and amazing places to visit, each episode brings smiles and laughter. The music is made by real musicians, so every tune is catchy and sounds great! Get ready to sing along, move to the beat, and have a roaring good time with BarryTiger!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134702'&amp;EntityType='LinearSchedule'&amp;EntityId='7031ea4c-e35a-478f-94be-42f2ac4b06ba'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222083000 +0000" stop="20261222090000 +0000">
+		<title>Talking Tom and Friends Minis</title>
+		<desc>Get ready to watch Talking Tom and Friends at their cutest! Mini in size, but massive in fun, the Minis check out the day-to-day world of the friends we all know and love where they do the most ordinary things in the most extraordinary ways.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134828'&amp;EntityType='LinearSchedule'&amp;EntityId='ac7fcb1a-31b2-4dd0-a63b-1438d26e541d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222090000 +0000" stop="20261222093000 +0000">
+		<title>Leo the Wildlife Ranger</title>
+		<desc>Leo the Wildlife Ranger introduces the secrets and wonders of nature and wildlife around us and kickstarts a curiosity and passion for nature in kids. With engaging missions and adventures, kids have fun while learning positive lessons!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134706'&amp;EntityType='LinearSchedule'&amp;EntityId='4214a2fd-da64-4672-84e1-1de09203c8c6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222093000 +0000" stop="20261222100000 +0000">
+		<title>Counting With Paula</title>
+		<desc>The show features Paula and her friends, Tim, Billy, Chalky, Calc, and the Numbers as they go on exciting adventures in colorful and exotic places. From the Amazon jungles to the deepest oceans, and to the hottest deserts, Paula and friends solve problems, have fun and make more friends along the way!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134744'&amp;EntityType='LinearSchedule'&amp;EntityId='eb1af45f-8f8a-4f1d-9bc1-149bfca2f2f6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222100000 +0000" stop="20261222103000 +0000">
+		<title>Angry Birds Toons</title>
+		<desc>Check out Angry Birds Toons compilations! Each compilation has several episodes from your favorite shows including Angry Birds, Piggy Tales, and Stella!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134710'&amp;EntityType='LinearSchedule'&amp;EntityId='7f4bcd27-c7ac-4992-b197-a26e4e36348d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222103000 +0000" stop="20261222110000 +0000">
+		<title>Princess Play Time </title>
+		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134576'&amp;EntityType='LinearSchedule'&amp;EntityId='52183899-34cb-47e4-bdc2-8b545f67fe32'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222110000 +0000" stop="20261222113000 +0000">
+		<title>Bino &amp; Fino</title>
+		<desc>Bino &amp; Fino is about a brother and sister named Bino and Fino who live with their grandparents 'Mama' and 'Papa' in a modern day city in Africa. Bino and Fino have many adventures where, with the help of their friend Zeena the Magic Butterfly, they discover and learn things about the world.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134580'&amp;EntityType='LinearSchedule'&amp;EntityId='90dc8d7c-eab4-4d41-8ec8-789473137cd4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222113000 +0000" stop="20261222120000 +0000">
+		<title>Ebb and Flo</title>
+		<desc>The world of Ebb and Flo is seen through Ebb’s eyes and Ebb reveals all the emotions grown-ups try to hide. Flo doesn’t think of Ebb as a dog, and Ebb doesn’t think of Flo as a small human, they just are the best of friends. Until Bird arrives to lovingly disrupt Ebb’s world. Ebb and Flo’s home is an old boat moored by the beach. Things Couldn’t Be Better!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134714'&amp;EntityType='LinearSchedule'&amp;EntityId='5b5d94da-9fe8-498b-94bb-d27dce24b282'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222120000 +0000" stop="20261222123000 +0000">
+		<title>Horaci the Inuit</title>
+		<desc>Packed with adventure, fun and excitement, HORACI THE INUIT will transport you to the Lands of the North where, together with his best friend Sedna, he will have to solve all kinds of mysteries! Horaci the Inuit takes place in a remote village and talks about universal values such as caring for nature, being intuitive and open-minded and, above all, having a loving respect for family and friends!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134718'&amp;EntityType='LinearSchedule'&amp;EntityId='eff8a843-5055-4f2b-9d85-ae5dbc87006e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222123000 +0000" stop="20261222130000 +0000">
+		<title>Leo the Wildlife Ranger</title>
+		<desc>Leo the Wildlife Ranger introduces the secrets and wonders of nature and wildlife around us and kickstarts a curiosity and passion for nature in kids. With engaging missions and adventures, kids have fun while learning positive lessons!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134776'&amp;EntityType='LinearSchedule'&amp;EntityId='9c0dd370-2719-4727-b7c1-261908e2a849'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222130000 +0000" stop="20261222133000 +0000">
+		<title>Chefclub Kids</title>
+		<desc>With Chefclub Kids, the little ones get their hands dirty all while having fun in the kitchen. Whether they're learning to prepare dinner, bake goodies, or explore new flavors, Chefclub Kids is a way for children to gain confidence through cooking!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134780'&amp;EntityType='LinearSchedule'&amp;EntityId='9f37c074-edad-4b2a-9123-1fd82f80deba'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222133000 +0000" stop="20261222140000 +0000">
+		<title>Ebb and Flo</title>
+		<desc>The world of Ebb and Flo is seen through Ebb’s eyes and Ebb reveals all the emotions grown-ups try to hide. Flo doesn’t think of Ebb as a dog, and Ebb doesn’t think of Flo as a small human, they just are the best of friends. Until Bird arrives to lovingly disrupt Ebb’s world. Ebb and Flo’s home is an old boat moored by the beach. Things Couldn’t Be Better!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134584'&amp;EntityType='LinearSchedule'&amp;EntityId='3d529cd8-f7c8-45fd-bf84-d041e656306c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222140000 +0000" stop="20261222143000 +0000">
+		<title>Domi Kids</title>
+		<desc>Domi Kids is a brand-new 3D animated musical series created by Leqing Media. With lively and engaging music, multiple characters bring to life the warm and joyful daily adventures of Domi and his family of five. The show features diverse themes, captivating stories, and vibrant scenes. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a delightful audiovisual experience for children. With positive and entertaining content, the series helps young kids learn about the world at an age-appropriate pace while supporting parents in making parenting easier and more enjoyable.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134588'&amp;EntityType='LinearSchedule'&amp;EntityId='217cfd9f-6086-4323-980e-c274f6ef8f54'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222143000 +0000" stop="20261222150000 +0000">
+		<title>Hogie the Globehopper</title>
+		<desc>Hogie the Globehopper is a fun tv show that will inspire a curiosity and fascination about the world and its people. Hogie and his friends Lorna, Bernie and Floaty travel the world, making lots of friends along the way.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134784'&amp;EntityType='LinearSchedule'&amp;EntityId='44822de2-e034-4ae5-abf4-e346d7b9ff6d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222150000 +0000" stop="20261222153000 +0000">
+		<title>BarryTiger</title>
+		<desc>BarryTiger is a colorful and exciting 3D animated show full of music, dancing, and fun adventures! It follows BarryTiger and his lovable friends as they play, learn, and discover new things every day. With happy songs, cheerful characters, and amazing places to visit, each episode brings smiles and laughter. The music is made by real musicians, so every tune is catchy and sounds great! Get ready to sing along, move to the beat, and have a roaring good time with BarryTiger!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134788'&amp;EntityType='LinearSchedule'&amp;EntityId='0ee1352d-16c0-4498-a74a-5833c2c0e99b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222153000 +0000" stop="20261222160000 +0000">
+		<title>Bernard</title>
+		<desc>Follow Bernard as he makes a mess of things!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18134728'&amp;EntityType='LinearSchedule'&amp;EntityId='36e7f6f3-2a2d-436e-b34a-24a6c596ebae'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="556877" start="20261222160000 +0000" stop="20261222163000 +0000">
+		<title>The Fixies</title>
+		<desc>The Fixies follows the comical misadventures of Tom Thomas and his secret friendship with Simka and Nolik, the children of the Fixie family that lives in his apartment. There’s just no end to the troubles Tom Thomas and his Fixie friends get themselves into with all the gadgets and appliances around them!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18157937'&amp;EntityType='LinearSchedule'&amp;EntityId='0c8d63ba-b046-4436-9613-2e6e7e536972'&amp;Width=1280&amp;Height=720" />
 	</programme>
 </tv>
