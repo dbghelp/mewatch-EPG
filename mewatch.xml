@@ -48,18 +48,6 @@
 		<display-name>River Monsters</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='10089297'&amp;EntityType='Item'&amp;EntityId='558241'&amp;Width=150&amp;Height=59" />
 	</channel>
-	<channel id="773721">
-		<display-name>That's 80s</display-name>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='13362956'&amp;EntityType='Item'&amp;EntityId='773721'&amp;Width=264&amp;Height=250" />
-	</channel>
-	<channel id="773723">
-		<display-name>That's 70s</display-name>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='13362982'&amp;EntityType='Item'&amp;EntityId='773723'&amp;Width=205&amp;Height=250" />
-	</channel>
-	<channel id="773722">
-		<display-name>That's Rock</display-name>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='13362968'&amp;EntityType='Item'&amp;EntityId='773722'&amp;Width=304&amp;Height=250" />
-	</channel>
 	<channel id="556894">
 		<display-name>Action Hollywood Movies</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358842'&amp;EntityType='Item'&amp;EntityId='556894'&amp;Width=304&amp;Height=250" />
@@ -95,6 +83,10 @@
 	<channel id="556877">
 		<display-name>TG Junior</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358838'&amp;EntityType='Item'&amp;EntityId='556877'&amp;Width=264&amp;Height=250" />
+	</channel>
+	<channel id="382872">
+		<display-name>CinemaWorld</display-name>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='6470217'&amp;EntityType='Item'&amp;EntityId='382872'&amp;Width=1500&amp;Height=515" />
 	</channel>
 	<programme channel="97098" start="20261223151500 +0000" stop="20261223161000 +0000">
 		<title>Inside The Police Coast Guard - EP 1</title>
@@ -434,7 +426,7 @@
 	<programme channel="97104" start="20261224130000 +0000" stop="20261224140000 +0000">
 		<title>The Airport Diary II - EP 1 飞常日志 II</title>
 		<desc>On board a Harbour Airlines flight, an intoxicated passenger suddenly falls unconscious, forcing Captain Qiguang and co-pilot Ke'er to make an emergency landing.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18177474'&amp;EntityType='LinearSchedule'&amp;EntityId='fe9b5553-a9e2-481f-a29b-846205cf73d3'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343055'&amp;EntityType='LinearSchedule'&amp;EntityId='fe9b5553-a9e2-481f-a29b-846205cf73d3'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97104" start="20261224140000 +0000" stop="20261224143000 +0000">
 		<title>(Live) News Tonight 晚间新闻</title>
@@ -1750,226 +1742,6 @@
 		<title>River Monsters - Coral Reef Killer</title>
 		<desc>A mysterious sea creature impales victims on the island of Sulawesi in Indonesia.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18210796'&amp;EntityType='LinearSchedule'&amp;EntityId='30dda254-30d4-49bd-ba75-ec5a29a7cabe'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261223160000 +0000" stop="20261223170000 +0000">
-		<title>Girls Of The 80s!</title>
-		<desc>Style, Sass and songs that defined a decade. These are the girls that ruled the 80s.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184797'&amp;EntityType='LinearSchedule'&amp;EntityId='b82272b8-bb1c-49c1-bb58-9c66bb50401e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261223170000 +0000" stop="20261223190000 +0000">
-		<title>Supermassive 80s Chart Hits!</title>
-		<desc>The biggest hits that will take you right back to the 80s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184801'&amp;EntityType='LinearSchedule'&amp;EntityId='38fbe642-6736-46ff-b418-f0101dff3a43'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261223190000 +0000" stop="20261223200000 +0000">
-		<title>Voices That Defined The 80s!</title>
-		<desc>Bold voices &amp; timeless hits, these are the unforgettable voices that soundtracked the decade!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184777'&amp;EntityType='LinearSchedule'&amp;EntityId='f75e8198-c618-48ee-972b-1cab6f800a79'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261223200000 +0000" stop="20261223220000 +0000">
-		<title>80s Flashback Party!</title>
-		<desc>Transport yourself back to the 80s for one supermassive house party!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184753'&amp;EntityType='LinearSchedule'&amp;EntityId='4c06491b-74b9-404d-b3f4-2a0e17c5106e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261223220000 +0000" stop="20261224000000 +0000">
-		<title>Biggest 80s Songs Ever!</title>
-		<desc>All time hits that defined the decade! This is your playlist of the biggest sounds from the 80s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184757'&amp;EntityType='LinearSchedule'&amp;EntityId='a781abe1-f628-4d66-aaa6-a31345bdf015'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224000000 +0000" stop="20261224020000 +0000">
-		<title>Super Freaky 80s Floorfillers!</title>
-		<desc>It's time to get your groove on &amp; bust out the moves as we play you the biggest 80s floor fillers!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184807'&amp;EntityType='LinearSchedule'&amp;EntityId='0d8377e5-7a00-4584-a0fc-71f1611fafd7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224020000 +0000" stop="20261224040000 +0000">
-		<title>80s Pop Queens!</title>
-		<desc>Big hair, big style and big tunes. Check out the hottest pop queens from the 80s</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184761'&amp;EntityType='LinearSchedule'&amp;EntityId='534a06aa-c27b-4904-9374-f93140e3a810'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224040000 +0000" stop="20261224060000 +0000">
-		<title>80s Hottest Hits!</title>
-		<desc>Chart toppers, dance floor fillers and guitar anthems, this chart has it all! Stay with us to find out who makes it to the top.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184769'&amp;EntityType='LinearSchedule'&amp;EntityId='c539f194-bcf2-4d46-822b-33d9678f167b'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224060000 +0000" stop="20261224080000 +0000">
-		<title>80s Chart Big Ones!</title>
-		<desc>These are the biggest songs that smashed the charts in the 80s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184773'&amp;EntityType='LinearSchedule'&amp;EntityId='a3da83bc-9d91-4f74-bf9e-97d7cdeb8415'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224080000 +0000" stop="20261224100000 +0000">
-		<title>Straight Up 80s Hits!</title>
-		<desc>No nonsense, just straight up 80s hits from the most iconic decade in music</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184811'&amp;EntityType='LinearSchedule'&amp;EntityId='0ee00c67-b1f5-41fc-874f-7f55df985e15'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224100000 +0000" stop="20261224120000 +0000">
-		<title>80s Pop Essentials!</title>
-		<desc>Step back in time and re-live the essential anthems of the 80s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184765'&amp;EntityType='LinearSchedule'&amp;EntityId='9770a32c-49de-4b38-b323-06a04cef0877'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224120000 +0000" stop="20261224140000 +0000">
-		<title>I Love 80s Rock 'N' Roll!</title>
-		<desc>This is the ultimate collection of rock anthems, guitar riffs &amp; big hair hits!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184781'&amp;EntityType='LinearSchedule'&amp;EntityId='18e902ee-118c-4525-8966-518b664c9703'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224140000 +0000" stop="20261224160000 +0000">
-		<title>Crush On You! 80s Hearthrobs!</title>
-		<desc>These are the ones that stole our hearts and gave us sweet dreams in the 80s</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184785'&amp;EntityType='LinearSchedule'&amp;EntityId='020527ee-5eac-4eb5-b77e-ddbd961fcd18'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224160000 +0000" stop="20261224170000 +0000">
-		<title>Ultimate 80s Power Ballads!</title>
-		<desc>Crank it up loud! These are the Power ballads that defined the decade.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208521'&amp;EntityType='LinearSchedule'&amp;EntityId='5fafb97d-9130-4db5-8aee-10d2ad47e770'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261223160000 +0000" stop="20261223180000 +0000">
-		<title>Magical Xmas Hits!</title>
-		<desc>Timeless festive favourites to soundtrack your perfect Christmas!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184729'&amp;EntityType='LinearSchedule'&amp;EntityId='95e398b1-3113-45c2-a2d9-bbaab3720096'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261223180000 +0000" stop="20261223190000 +0000">
-		<title>A-List Xmas Playlist!</title>
-		<desc>The ultimate festive playlist of hits to make you feel merry and bright!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184733'&amp;EntityType='LinearSchedule'&amp;EntityId='76f8c2a1-abe5-47c8-88e3-fad112b93281'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261223190000 +0000" stop="20261223200000 +0000">
-		<title>Jingle Bell Rock! Party Hits!</title>
-		<desc>A festive feast of upbeat Christmas hits to keep your party rocking all night long!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184713'&amp;EntityType='LinearSchedule'&amp;EntityId='0c8188e3-4407-4da1-ac48-8094d2bf15a6'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261223200000 +0000" stop="20261223220000 +0000">
-		<title>Xmas Mixtape!</title>
-		<desc>Cosy classics, party anthems and festive hits! Our mixtape has got you covered this Christmas!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184717'&amp;EntityType='LinearSchedule'&amp;EntityId='f0bc6893-cd1c-41ae-af08-9b85886a9060'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261223220000 +0000" stop="20261224000000 +0000">
-		<title>The Xmas Song Book!</title>
-		<desc>Timeless Christmas classics and festive favourites that we all know and love!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184693'&amp;EntityType='LinearSchedule'&amp;EntityId='8efe6ba8-f60a-43b9-aba4-33715feff2d2'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224000000 +0000" stop="20261224010000 +0000">
-		<title>Turn Up the Xmas Hits!</title>
-		<desc>Turn up the volume! It's time to spread some holiday cheer with these huge Christmas hits!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184701'&amp;EntityType='LinearSchedule'&amp;EntityId='07a05fe8-687c-4874-8356-755745240f26'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224010000 +0000" stop="20261224020000 +0000">
-		<title>Xmas Party Hits!</title>
-		<desc>Make your Christmas party sparkle and spread the festive cheer with our buffet of bangers!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184705'&amp;EntityType='LinearSchedule'&amp;EntityId='747a3ca1-a64e-4beb-a0f6-f460db5e0aa2'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224020000 +0000" stop="20261224040000 +0000">
-		<title>Definitive Xmas Classics!</title>
-		<desc>Your ultimate festive soundtrack, loaded with Christmas hits and holiday happiness!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184737'&amp;EntityType='LinearSchedule'&amp;EntityId='e3b2a8dd-22cc-4bcb-b1b3-51dcbcf9348c'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224040000 +0000" stop="20261224060000 +0000">
-		<title>I'm Dreaming of Xmas Hits!</title>
-		<desc>The biggest anthems and feel-good hits to soundtrack your Christmas!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184697'&amp;EntityType='LinearSchedule'&amp;EntityId='857eb0de-db41-40d9-a6e4-bc5c95d1a90b'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224060000 +0000" stop="20261224080000 +0000">
-		<title>Essential Xmas Anthems!</title>
-		<desc>All-time classics and cheesy favourites, these are your essential hits for the festive season!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184721'&amp;EntityType='LinearSchedule'&amp;EntityId='94cb82ea-4d27-44ff-9c86-0570ef21d857'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224080000 +0000" stop="20261224100000 +0000">
-		<title>Turn Up the Xmas Hits!</title>
-		<desc>Turn up the volume! It's time to spread some holiday cheer with these huge Christmas hits!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184749'&amp;EntityType='LinearSchedule'&amp;EntityId='4b5b8f6b-debe-48ea-9417-b63ed9784c39'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224100000 +0000" stop="20261224120000 +0000">
-		<title>Santa's Sing-along!</title>
-		<desc>Non-stop sing-along hits to get your Christmas Karaoke started!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184725'&amp;EntityType='LinearSchedule'&amp;EntityId='0811a87e-f89d-42b7-a6b3-78415aecb1b9'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224120000 +0000" stop="20261224140000 +0000">
-		<title>Holly Jolly Xmas Hits!</title>
-		<desc>It's never too early to start spreading some festive cheer! Your Christmas starts right here!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184709'&amp;EntityType='LinearSchedule'&amp;EntityId='1e42776f-cb86-42ed-b8e3-d3660a12fd61'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224140000 +0000" stop="20261224150000 +0000">
-		<title>100% Xmas Classics!</title>
-		<desc>Nothing but iconic Christmas hits that make the holidays magical!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184745'&amp;EntityType='LinearSchedule'&amp;EntityId='87a6babf-92c1-474f-91fa-86ffd344587c'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224150000 +0000" stop="20261224160000 +0000">
-		<title>Jingle Bell Rock! Party Hits!</title>
-		<desc>A festive feast of upbeat Christmas hits to keep your party rocking all night long!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184741'&amp;EntityType='LinearSchedule'&amp;EntityId='1b8910e4-211f-4f7f-8bd1-545a0761e4af'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224160000 +0000" stop="20261224180000 +0000">
-		<title>Santa's Soundtrack!</title>
-		<desc>Joyful, nostalgic and full of festive magic! This is Santa's sleigh ride soundtrack!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208335'&amp;EntityType='LinearSchedule'&amp;EntityId='a4c6fa1c-a234-4506-aa63-3e8165261635'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261223160000 +0000" stop="20261223170000 +0000">
-		<title>Leading Ladies Of Rock!</title>
-		<desc>Powerhouse vocals &amp; unforgettable style, these are the leading ladies of rock!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184815'&amp;EntityType='LinearSchedule'&amp;EntityId='cde37b05-cd8f-480c-b10e-617de859aa7e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261223170000 +0000" stop="20261223190000 +0000">
-		<title>Highway To Hits!</title>
-		<desc>Turn It up for the biggest rock hits through the decades!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184836'&amp;EntityType='LinearSchedule'&amp;EntityId='b6244a78-815e-49d1-a41b-61fe4f5729e0'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261223190000 +0000" stop="20261223210000 +0000">
-		<title>Born To Be Wild! Rock Hits!</title>
-		<desc>Crank it up for these rock 'n' roll power anthems, packed with big choruses &amp; huge attitude!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184840'&amp;EntityType='LinearSchedule'&amp;EntityId='9d0d72ee-bb3c-4719-8150-af80617e4bca'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261223210000 +0000" stop="20261223230000 +0000">
-		<title>Party Hard! Rock Anthems!</title>
-		<desc>It's time to party, so crank up our playlist packed with the biggest Rock floorfillers</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184824'&amp;EntityType='LinearSchedule'&amp;EntityId='332c18d8-0e1f-46c7-92fe-35809552f9a3'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261223230000 +0000" stop="20261224000000 +0000">
-		<title>70s Rock Megastars!</title>
-		<desc>The biggest rock stars to storm the charts &amp; stadiums in the 70s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184828'&amp;EntityType='LinearSchedule'&amp;EntityId='8305a5a7-c2f3-414a-b48e-4cba16eb5f5b'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224000000 +0000" stop="20261224020000 +0000">
-		<title>Rocks Greatest Hits!</title>
-		<desc>This is rock 'n' roll at its very best! Turn it up for the biggest hits from 1970 - 2005!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184869'&amp;EntityType='LinearSchedule'&amp;EntityId='007d8335-8816-4a91-91c4-163ef8c5603e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224020000 +0000" stop="20261224040000 +0000">
-		<title>Eat, Sleep, Rock, Repeat!</title>
-		<desc>Non stop riffs and anthems that will have you rockin' all day long!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184832'&amp;EntityType='LinearSchedule'&amp;EntityId='202b0e55-b3d3-40c6-b9de-e82f60ec1018'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224040000 +0000" stop="20261224060000 +0000">
-		<title>Biggest Rock Bands Ever!</title>
-		<desc>Big songs and big atitude! It's time to celebrate the biggest rock bands in the world, ever!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184873'&amp;EntityType='LinearSchedule'&amp;EntityId='08c449c7-d686-4b27-8914-8f5641398262'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224060000 +0000" stop="20261224080000 +0000">
-		<title>Maximum Rock Overdrive!</title>
-		<desc>The playlist is so huge it comes with a warning! Mega rock hits only from the 70s to the 00s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184848'&amp;EntityType='LinearSchedule'&amp;EntityId='2763d854-e2da-4413-81e2-046ca6c7cf82'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224080000 +0000" stop="20261224100000 +0000">
-		<title>Global Rock Megastars!</title>
-		<desc>Icons only! These are the legends that rocked the decades!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184861'&amp;EntityType='LinearSchedule'&amp;EntityId='3d7e32a4-2ee5-4137-a020-9a96bf035df0'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224100000 +0000" stop="20261224120000 +0000">
-		<title>The Rock Don't Stop!</title>
-		<desc>Pure adrenaline hands in the air Rock Anthems Non-Stop!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184844'&amp;EntityType='LinearSchedule'&amp;EntityId='852e0182-6422-4da3-b2ff-08bcb9100b93'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224120000 +0000" stop="20261224140000 +0000">
-		<title>Play It Loud! Rock Hits!</title>
-		<desc>A heavy collection of the biggest rock hits of the 80s, 90s &amp; 00s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184865'&amp;EntityType='LinearSchedule'&amp;EntityId='78d4ae00-148f-432d-b56e-09296d526ce0'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224140000 +0000" stop="20261224160000 +0000">
-		<title>Classic Rock Non-Stop!</title>
-		<desc>Back to back Rock hits from through the decades, so expect big guitars and even bigger hair!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18184857'&amp;EntityType='LinearSchedule'&amp;EntityId='a64b1b42-1b5b-4f5d-acbe-803f22734d11'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224160000 +0000" stop="20261224170000 +0000">
-		<title>90s Rock Megastars!</title>
-		<desc>The biggest rock stars to storm the charts &amp; stadiums in the 90s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208680'&amp;EntityType='LinearSchedule'&amp;EntityId='9d2d54df-1137-4102-b55f-fac50b439010'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556894" start="20261223160000 +0000" stop="20261223182500 +0000">
 		<title>Krakatoa, East of Java - Krakatoa, East of Java</title>
@@ -3301,20 +3073,25 @@
 		<desc>Protecting Healthy Foods At All Costs!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18186024'&amp;EntityType='LinearSchedule'&amp;EntityId='becac8a8-69d1-4a60-80a6-96f2fd070f15'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224063000 +0000" stop="20261224073000 +0000">
+	<programme channel="556877" start="20261224063000 +0000" stop="20261224070000 +0000">
 		<title>Chefclub Kids</title>
 		<desc>With Chefclub Kids, the little ones get their hands dirty all while having fun in the kitchen. Whether they're learning to prepare dinner, bake goodies, or explore new flavors, Chefclub Kids is a way for children to gain confidence through cooking!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18185913'&amp;EntityType='LinearSchedule'&amp;EntityId='c1656dc0-e6d5-432a-ad51-0c8d205bad6b'&amp;Width=1280&amp;Height=720" />
 	</programme>
+	<programme channel="556877" start="20261224070000 +0000" stop="20261224073000 +0000">
+		<title>Timmy Time</title>
+		<desc>Being an ‘only lamb in the flock’ Timmy has been used to getting his own way. Now for the first time Timmy is going to have to learn to get along with other little animals. Timmy is going to Nursery! Self-willed and naughty Timmy is going to have to learn how to share things with other youngsters and think about their feelings – not just his. Timmy is a gifted little footballer who needs to learn that it’s not enough to kick the ball – you have to pass it too. Harriet Heron and Osbourne Owl, who run the Nursery are going to have their hands full, but Timmy gets it right in the end with a little help from his friends of the furry, feathery and spikey type.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342956'&amp;EntityType='LinearSchedule'&amp;EntityId='960cdf4d-6134-4bac-bd01-99e29209c090'&amp;Width=1280&amp;Height=720" />
+	</programme>
 	<programme channel="556877" start="20261224073000 +0000" stop="20261224080000 +0000">
 		<title>Misha, the Purple Cat </title>
 		<desc>Misha is a very lively, alert cat. She is very interested in investigating everything going on around her, which means she has some very entertaining adventures with her friends. Many things can happen in Misha’s world; especially exciting adventures, mysterious investigations, hilarious competitions... all with a feeling of close friendship.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18185954'&amp;EntityType='LinearSchedule'&amp;EntityId='2a74b5e0-21c5-4ff8-83e5-567e5028f9d7'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342940'&amp;EntityType='LinearSchedule'&amp;EntityId='2a74b5e0-21c5-4ff8-83e5-567e5028f9d7'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261224080000 +0000" stop="20261224083000 +0000">
 		<title>BarryTiger</title>
-		<desc>BarryTiger is a 3D animated musical series designed by the BarryTiger brand for children aged 1-8. With delightful and engaging music, multiple characters bring to life the everyday adventures of BarryTiger and his friends. The show features a wide range of themes, diverse scenes, and captivating content. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a true audiovisual feast for children.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18185966'&amp;EntityType='LinearSchedule'&amp;EntityId='0936908f-d1e8-442b-99f4-387df82d21d8'&amp;Width=1280&amp;Height=720" />
+		<desc>BarryTiger is a colorful and exciting 3D animated show full of music, dancing, and fun adventures! It follows BarryTiger and his lovable friends as they play, learn, and discover new things every day. With happy songs, cheerful characters, and amazing places to visit, each episode brings smiles and laughter. The music is made by real musicians, so every tune is catchy and sounds great! Get ready to sing along, move to the beat, and have a roaring good time with BarryTiger!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342944'&amp;EntityType='LinearSchedule'&amp;EntityId='0936908f-d1e8-442b-99f4-387df82d21d8'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261224083000 +0000" stop="20261224090000 +0000">
 		<title>Talking Tom and Friends Minis</title>
@@ -3337,7 +3114,7 @@
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18185917'&amp;EntityType='LinearSchedule'&amp;EntityId='498a0446-1801-44e4-8c01-0174726a7e91'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261224103000 +0000" stop="20261224110000 +0000">
-		<title>Princess Play Time</title>
+		<title>Princess Play Time </title>
 		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18185999'&amp;EntityType='LinearSchedule'&amp;EntityId='9ee0270d-352c-4740-8ef1-64dbd5cda336'&amp;Width=1280&amp;Height=720" />
 	</programme>
@@ -3377,14 +3154,14 @@
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18185978'&amp;EntityType='LinearSchedule'&amp;EntityId='284c6068-af26-4168-8604-12089522ae44'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261224143000 +0000" stop="20261224150000 +0000">
-		<title>Princess Play Time</title>
-		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18185982'&amp;EntityType='LinearSchedule'&amp;EntityId='fce030af-fb43-4b16-a24f-7424935d9dc4'&amp;Width=1280&amp;Height=720" />
+		<title>Hogie the Globehopper</title>
+		<desc>Hogie the Globehopper is a fun tv show that will inspire a curiosity and fascination about the world and its people. Hogie and his friends Lorna, Bernie and Floaty travel the world, making lots of friends along the way.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342948'&amp;EntityType='LinearSchedule'&amp;EntityId='fce030af-fb43-4b16-a24f-7424935d9dc4'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261224150000 +0000" stop="20261224153000 +0000">
 		<title>BarryTiger</title>
-		<desc>BarryTiger is a 3D animated musical series designed by the BarryTiger brand for children aged 1-8. With delightful and engaging music, multiple characters bring to life the everyday adventures of BarryTiger and his friends. The show features a wide range of themes, diverse scenes, and captivating content. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a true audiovisual feast for children.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18185986'&amp;EntityType='LinearSchedule'&amp;EntityId='5388c0ba-c6c9-4abb-844b-1c1a97459976'&amp;Width=1280&amp;Height=720" />
+		<desc>BarryTiger is a colorful and exciting 3D animated show full of music, dancing, and fun adventures! It follows BarryTiger and his lovable friends as they play, learn, and discover new things every day. With happy songs, cheerful characters, and amazing places to visit, each episode brings smiles and laughter. The music is made by real musicians, so every tune is catchy and sounds great! Get ready to sing along, move to the beat, and have a roaring good time with BarryTiger!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342952'&amp;EntityType='LinearSchedule'&amp;EntityId='5388c0ba-c6c9-4abb-844b-1c1a97459976'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261224153000 +0000" stop="20261224160000 +0000">
 		<title>Bernard</title>
@@ -3395,6 +3172,81 @@
 		<title>The Fixies</title>
 		<desc>The Fixies follows the comical misadventures of Tom Thomas and his secret friendship with Simka and Nolik, the children of the Fixie family that lives in his apartment. There’s just no end to the troubles Tom Thomas and his Fixie friends get themselves into with all the gadgets and appliances around them!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192411'&amp;EntityType='LinearSchedule'&amp;EntityId='99313c6e-d6a7-4294-9dc9-aff6bdad8db8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261223145000 +0000" stop="20261223164500 +0000">
+		<title>Natatorium</title>
+		<desc>Lilja stays with her estranged grandparents while she auditions for a performance group. When her dad and aunt find out, a sense of panic arises. Dark secrets emerge from the household that threaten to destroy her future career and her life. </desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18152855'&amp;EntityType='LinearSchedule'&amp;EntityId='02b9ea3c-68a6-4173-8406-da38bb6a8da3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261223164500 +0000" stop="20261223185000 +0000">
+		<title>I Want You</title>
+		<desc>In this achingly melancholic sequel to Three Meters Above the Sky, Mario Casas is the soulful Hache, a man trying to forget his first love, Babi. When he meets Gin, he thinks he might love again. But a chance encounter with Babi shatters it all.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174143'&amp;EntityType='LinearSchedule'&amp;EntityId='a0c8a972-e244-4177-9c6e-517a545e0bab'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261223185000 +0000" stop="20261223202500 +0000">
+		<title>Run Up!</title>
+		<desc>After a life-altering accident shatters her dreams, Elodie, a young hiker turned paraplegic, discovers the power of wheelchair sports. With the help of her trainer Isabelle, she is able to awaken from her lethargy and recognize true victories in life.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174009'&amp;EntityType='LinearSchedule'&amp;EntityId='a23fde1d-330b-4588-8d23-7dced48d7982'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261223202500 +0000" stop="20261223220000 +0000">
+		<title>A Murder Of Crows The Detective And The Fear</title>
+		<desc>When Inspector Martin Brühl awakens in the morning, he is alarmed by partner Susanne Koch’s absence. Unbeknownst to him, Susanne witnessed a crime on her nightly walk home. Critically injured in an ATM explosion, she was kidnapped by the perpetrators.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174339'&amp;EntityType='LinearSchedule'&amp;EntityId='449aeef5-8a6c-4c27-8ab9-14d32f00fcef'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261223220000 +0000" stop="20261223234500 +0000">
+		<title>Turkish For Beginners</title>
+		<desc>Could things be worse? While on a vacation she never wanted, Lena’s plane crashes on a remote Andaman island. Now she’s stranded with a sexy Turk, his religious sister and a stuttering Greek</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174519'&amp;EntityType='LinearSchedule'&amp;EntityId='487ea438-9d7f-407d-8b14-9a8242bfc651'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261223234500 +0000" stop="20261224012000 +0000">
+		<title>The Peace And Love Process</title>
+		<desc>Marie and Simon, a couple with two children, are deeply in love despite constant fights in their paired life. To save their marriage, they come up with a chart of Ten Rules to seek love and peace.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174536'&amp;EntityType='LinearSchedule'&amp;EntityId='988c57aa-7180-4855-b1b9-30270d4acc3d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224012000 +0000" stop="20261224025500 +0000">
+		<title>Oddball</title>
+		<desc>An eccentric chicken farmer, with the help of his granddaughter, trains his mischievous dog Oddball to protect a penguin sanctuary from fox attacks in an attempt to reunite his family and save their seaside town.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174699'&amp;EntityType='LinearSchedule'&amp;EntityId='9bd18c59-0fbf-47da-8cf3-fe2f383b7028'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224025500 +0000" stop="20261224042500 +0000">
+		<title>Binti</title>
+		<desc>Faced with potential deportation as an immigrant, Binti, a 12-year-old vlogger plots a scheme with her new friend to bring their parents together to save her future.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174221'&amp;EntityType='LinearSchedule'&amp;EntityId='c39268a3-d21c-47ad-a9ca-93a215a47cd9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224042500 +0000" stop="20261224055500 +0000">
+		<title>Black As The Snow 4: The Devil's Eye</title>
+		<desc>After receiving a mysterious wooden sculpture of a devil with glowing red eyes, Meyer finds himself entangled in a disturbing case. Kat, a mystical-looking sculptor, may hold the key to this case where technology and occult forces intertwine.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174838'&amp;EntityType='LinearSchedule'&amp;EntityId='dd456a0f-e381-4f12-967c-d895c30a1d2d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224055500 +0000" stop="20261224075000 +0000">
+		<title>Falling Into Place</title>
+		<desc>Kira and Ian meet all too briefly over a winter weekend on the Isle of Skye and form a sudden and deep bond. Back in London, they try to move on with their separate lives - but both have to stop running from themselves before they are ready to meet again.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174953'&amp;EntityType='LinearSchedule'&amp;EntityId='b535c0f0-0111-4732-9ab4-c203c5387713'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224075000 +0000" stop="20261224093500 +0000">
+		<title>Natatorium</title>
+		<desc>Lilja stays with her estranged grandparents while she auditions for a performance group. When her dad and aunt find out, a sense of panic arises. Dark secrets emerge from the household that threaten to destroy her future career and her life. </desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174365'&amp;EntityType='LinearSchedule'&amp;EntityId='f1d64ecb-4b2e-4a60-bf32-4642a23204f7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224093500 +0000" stop="20261224111500 +0000">
+		<title>Breathing Underwater</title>
+		<desc>When Emma has to leave her picture-perfect life for a women's shelter, covered in bruises and unexpectedly pregnant, her unlikely friendship with a ragtag group of women pushes them all into a fight to take back their power.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18175000'&amp;EntityType='LinearSchedule'&amp;EntityId='ffe3a223-b483-4deb-b056-baff8bd5afae'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224111500 +0000" stop="20261224130000 +0000">
+		<title>Oskar &amp; Lilli: Where No One Knows Us</title>
+		<desc>Chechen siblings Oskar and Lilli face deportation from Austria but are separated in foster care after their mother’s suicide attempt. Meeting in secret, the siblings hold onto hope that they will reunite as a family someday.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174016'&amp;EntityType='LinearSchedule'&amp;EntityId='89e0a609-e9b8-4988-b2e6-dd56859a8e74'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224130000 +0000" stop="20261224143000 +0000">
+		<title>Time For Love</title>
+		<desc>Mikolaj jumps on a train smitten by a beautiful woman. But he is without a ticket. With the aid of charming Edyta, he tries to control the chaos on the train and in his life. Will this journey be enough to find love before Christmas?</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174376'&amp;EntityType='LinearSchedule'&amp;EntityId='eef9ebf7-723e-494c-a1b9-04c939aacf16'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224143000 +0000" stop="20261224163000 +0000">
+		<title>The Pension Heist</title>
+		<desc>Written off by their spouses, employers, and society for being ‘too old’, three feisty women in their 60s refuse to go quietly into retirement. When their circumstances leave them broke and betrayed, they team up to rob the Norwegian Oil Fund.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18174038'&amp;EntityType='LinearSchedule'&amp;EntityId='ae2b1de2-26c0-49f6-8d64-4e4167d3d245'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97098" start="20261224163000 +0000" stop="20261224170000 +0000">
 		<title>Just For Laughs S25 - EP 12</title>
@@ -3594,7 +3446,7 @@
 	<programme channel="97104" start="20261225000000 +0000" stop="20261225010000 +0000">
 		<title>The Airport Diary II - EP 1 飞常日志 II</title>
 		<desc>On board a Harbour Airlines flight, an intoxicated passenger suddenly falls unconscious, forcing Captain Qiguang and co-pilot Ke'er to make an emergency landing.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18190025'&amp;EntityType='LinearSchedule'&amp;EntityId='876f5d70-b426-443b-8a4b-865e46308ff1'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343064'&amp;EntityType='LinearSchedule'&amp;EntityId='876f5d70-b426-443b-8a4b-865e46308ff1'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97104" start="20261225010000 +0000" stop="20261225013000 +0000">
 		<title>Talk of The Town - EP 193 狮城热话</title>
@@ -4074,12 +3926,12 @@
 	<programme channel="97096" start="20261224230000 +0000" stop="20261224233000 +0000">
 		<title>Ungalukkaga Paadalgal Package 3 - EP 3</title>
 		<desc>Enjoy and groove to your new favourite songs!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210654'&amp;EntityType='LinearSchedule'&amp;EntityId='24d60893-cf8b-4ee8-adc2-c54ece0caaa9'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342911'&amp;EntityType='LinearSchedule'&amp;EntityId='24d60893-cf8b-4ee8-adc2-c54ece0caaa9'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97096" start="20261224233000 +0000" stop="20261225000000 +0000">
 		<title>Ungalukkaga Paadalgal Package 3 - EP 5</title>
 		<desc>Enjoy and groove to your new favourite songs!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18210650'&amp;EntityType='LinearSchedule'&amp;EntityId='dada8340-80f1-44bf-a934-b658ee3f6d1c'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342916'&amp;EntityType='LinearSchedule'&amp;EntityId='dada8340-80f1-44bf-a934-b658ee3f6d1c'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97096" start="20261225000000 +0000" stop="20261225003000 +0000">
 		<title>Samayal Singgari - EP 6</title>
@@ -5120,216 +4972,6 @@
 		<title>River Monsters - Asian Slayer</title>
 		<desc>Jeremy Wade travels to the Himalayas to investigate river attacks.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18237478'&amp;EntityType='LinearSchedule'&amp;EntityId='ea202f1e-63e4-40ff-b522-a7fee2807acd'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224170000 +0000" stop="20261224190000 +0000">
-		<title>80s Pop Don't Stop!</title>
-		<desc>Non-stop 80s pop is coming your way right now!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208559'&amp;EntityType='LinearSchedule'&amp;EntityId='f28bb2ef-08fa-4ea0-9088-f695b993cba7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224190000 +0000" stop="20261224210000 +0000">
-		<title>Electric Dreams: 80s Hits!</title>
-		<desc>A huge mix of all your favourite 80s hits!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208498'&amp;EntityType='LinearSchedule'&amp;EntityId='d47c7b32-0deb-4fba-8700-2b4ff1f9b328'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224210000 +0000" stop="20261224230000 +0000">
-		<title>Club Classics: 1980 - 1989!</title>
-		<desc>Get into the groove as we play you the biggest club classis from 1980 - 1989!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208544'&amp;EntityType='LinearSchedule'&amp;EntityId='088a9fbd-5437-4930-ac1b-12b0b736fa37'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261224230000 +0000" stop="20261225010000 +0000">
-		<title>80s Chart Champions!</title>
-		<desc>Nothing but back-to-back hits that stormed the charts across the globe!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208567'&amp;EntityType='LinearSchedule'&amp;EntityId='bf865bcc-c3f7-47ad-9d27-8933805ea461'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261225010000 +0000" stop="20261225030000 +0000">
-		<title>Flashback 80s Floorfillers!</title>
-		<desc>Get ready to party with these huge 80s dance anthems!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208575'&amp;EntityType='LinearSchedule'&amp;EntityId='7d6bd24d-8505-4d12-9c5f-bb0f3a25b3de'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261225030000 +0000" stop="20261225040000 +0000">
-		<title>Don't Worry, Be Happy! 80s Hits!</title>
-		<desc>All the feelgood 80s tunes that will make you feel happy all day long!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208480'&amp;EntityType='LinearSchedule'&amp;EntityId='1ba0613d-146a-4837-9413-dfcc97650c3f'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261225040000 +0000" stop="20261225060000 +0000">
-		<title>80s Rock Rewind!</title>
-		<desc>We are transporting you back to the decade of big hair, big energy &amp; huge riffs!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208507'&amp;EntityType='LinearSchedule'&amp;EntityId='35ab1ade-cb46-40bb-b676-0e484c3bb149'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261225060000 +0000" stop="20261225080000 +0000">
-		<title>80s A-List Hits!</title>
-		<desc>A-List hits only! These are the big ones of the decade!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208583'&amp;EntityType='LinearSchedule'&amp;EntityId='47fccf5e-b637-463f-88f0-37ffe65d21a6'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261225080000 +0000" stop="20261225100000 +0000">
-		<title>80s Workout Anthems!</title>
-		<desc>Legwarmers and headbands at the ready! It's time for non stop 80s hits that will work up a sweat!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208489'&amp;EntityType='LinearSchedule'&amp;EntityId='69df3e35-fe97-4bd9-bb67-2eb35da67dae'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261225100000 +0000" stop="20261225120000 +0000">
-		<title>Biggest 80s Pop Stars Ever!</title>
-		<desc>Icons Only! Check out the hottest tunes from the biggest pop stars of the decade!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208513'&amp;EntityType='LinearSchedule'&amp;EntityId='8abafc9a-56ca-4f4d-98c5-bb8fba1b9889'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261225120000 +0000" stop="20261225130000 +0000">
-		<title>Soft 80s Essentials!</title>
-		<desc>Relax &amp; unwind to these smooth grooves &amp; feelgood classics!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208529'&amp;EntityType='LinearSchedule'&amp;EntityId='54f906af-42a3-4733-bdf0-388432d58f7e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261225130000 +0000" stop="20261225150000 +0000">
-		<title>Hot In The 80s!</title>
-		<desc>All the pop stars &amp; anthems that we loved in the 80s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208537'&amp;EntityType='LinearSchedule'&amp;EntityId='8f0e1a47-7b36-4f92-bc27-24d72bcc7fdc'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773721" start="20261225150000 +0000" stop="20261225170000 +0000">
-		<title>What A Feeling! 80s Chart Hits!</title>
-		<desc>The biggest chart hits to transport you right back to the 80s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208552'&amp;EntityType='LinearSchedule'&amp;EntityId='80b214ee-5c14-4e02-9df1-8ccdf66062e1'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224180000 +0000" stop="20261224190000 +0000">
-		<title>Massive Xmas Hits!</title>
-		<desc>Pure Christmas pop perfection! These are the biggest festive hits through the decades!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208343'&amp;EntityType='LinearSchedule'&amp;EntityId='2034116f-7e71-4a3f-ab47-30b3a9d42fbf'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224190000 +0000" stop="20261224200000 +0000">
-		<title>Throwback Xmas Party!</title>
-		<desc>Rewind back in time for the ultimate throwback Christmas Party!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208410'&amp;EntityType='LinearSchedule'&amp;EntityId='6f106830-1052-4083-9e90-c7576b03f77d'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224200000 +0000" stop="20261224220000 +0000">
-		<title>Songs For Santa!</title>
-		<desc>A sleigh full of festive hits approved by the big man himself!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208367'&amp;EntityType='LinearSchedule'&amp;EntityId='27df2fc7-0373-463d-bb99-64474f56f921'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224220000 +0000" stop="20261224230000 +0000">
-		<title>100% Xmas Classics!</title>
-		<desc>Nothing but iconic Christmas hits that make the holidays magical!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208402'&amp;EntityType='LinearSchedule'&amp;EntityId='1736fa43-726d-4e7c-85b3-748e3b904e7e'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261224230000 +0000" stop="20261225000000 +0000">
-		<title>Jingle Bell Rock! Party Hits!</title>
-		<desc>A festive feast of upbeat Christmas hits to keep your party rocking all night long!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208464'&amp;EntityType='LinearSchedule'&amp;EntityId='1012bf2e-1fb9-4c98-bd53-a3bffd2f4e33'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225000000 +0000" stop="20261225020000 +0000">
-		<title>I'm Dreaming of Xmas Hits!</title>
-		<desc>The biggest anthems and feel-good hits to soundtrack your Christmas!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208426'&amp;EntityType='LinearSchedule'&amp;EntityId='6506f6b0-0135-4dbf-bfef-8afe17924e9f'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225020000 +0000" stop="20261225040000 +0000">
-		<title>Xmas Karaoke Classics!</title>
-		<desc>Sing your heart out to our playlist packed with the biggest festive hits!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208440'&amp;EntityType='LinearSchedule'&amp;EntityId='3a89f003-3199-4d45-8e95-3a9d2dff617d'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225040000 +0000" stop="20261225060000 +0000">
-		<title>Santa's Soundtrack!</title>
-		<desc>Joyful, nostalgic and full of festive magic! This is Santa's sleigh ride soundtrack!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208418'&amp;EntityType='LinearSchedule'&amp;EntityId='ce55e26b-bdbe-48d8-9fb7-578cc22020d0'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225060000 +0000" stop="20261225080000 +0000">
-		<title>Biggest Xmas Songs Ever!</title>
-		<desc>The most iconic Christmas hits for your perfect festive playlist!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208472'&amp;EntityType='LinearSchedule'&amp;EntityId='ef1e4d9a-59fd-48c5-8a2c-2fda11ae9a30'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225080000 +0000" stop="20261225100000 +0000">
-		<title>All I Want for Xmas Is Hits!</title>
-		<desc>The soundtrack to your Christmas starts right here with these massive festive hits!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208377'&amp;EntityType='LinearSchedule'&amp;EntityId='0d517418-edb9-4fc7-b88d-95eb6e75c88c'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225100000 +0000" stop="20261225110000 +0000">
-		<title>100% Xmas Classics!</title>
-		<desc>Nothing but iconic Christmas hits that make the holidays magical!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208386'&amp;EntityType='LinearSchedule'&amp;EntityId='51c66339-418f-415e-b9c6-94ba462d81cb'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225110000 +0000" stop="20261225120000 +0000">
-		<title>Xmas Party Hits!</title>
-		<desc>Make your Christmas party sparkle and spread the festive cheer with our buffet of bangers!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208394'&amp;EntityType='LinearSchedule'&amp;EntityId='5bc16b71-753f-4eed-95fe-84129adf2fef'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225120000 +0000" stop="20261225140000 +0000">
-		<title>Santa's Soundtrack!</title>
-		<desc>Joyful, nostalgic and full of festive magic! This is Santa's sleigh ride soundtrack!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208456'&amp;EntityType='LinearSchedule'&amp;EntityId='ededf77e-648f-4da8-9e46-b4110c0399a3'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225140000 +0000" stop="20261225150000 +0000">
-		<title>Greatest Xmas Playlist!</title>
-		<desc>The greatest anthems of all time! These are the songs that make Christmas magical!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208433'&amp;EntityType='LinearSchedule'&amp;EntityId='70f373dc-4c51-4f77-8841-c3cc3c99a1b9'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225150000 +0000" stop="20261225160000 +0000">
-		<title>Jingle Bell Rock! Party Hits!</title>
-		<desc>A festive feast of upbeat Christmas hits to keep your party rocking all night long!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208448'&amp;EntityType='LinearSchedule'&amp;EntityId='46751a93-36ee-413b-a9aa-b2aa0a75d6f2'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773723" start="20261225160000 +0000" stop="20261225180000 +0000">
-		<title>Magical Xmas Hits!</title>
-		<desc>Timeless festive favourites to soundtrack your perfect Christmas!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18234317'&amp;EntityType='LinearSchedule'&amp;EntityId='92d65130-ecfe-4155-b19c-0989767724b4'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224170000 +0000" stop="20261224190000 +0000">
-		<title>Old Skool Rock Out!</title>
-		<desc>Get ready to mosh, rock &amp; sing your heart out to the biggest rock anthems of all time!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208697'&amp;EntityType='LinearSchedule'&amp;EntityId='6852e889-9135-4468-a9f1-8abbafa884d1'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224190000 +0000" stop="20261224210000 +0000">
-		<title>Jump! 80s Rock Hits!</title>
-		<desc>This is your ultimate throwback playlist of 80s rock hits, grab your air guitar &amp; get ready to jump!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208649'&amp;EntityType='LinearSchedule'&amp;EntityId='62b79891-3ce7-44b1-98bb-28905bdfdf78'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224210000 +0000" stop="20261224230000 +0000">
-		<title>Supermassive Rock Party!</title>
-		<desc>High energy Rock Anthems that will have your walls and speakers shaking!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208657'&amp;EntityType='LinearSchedule'&amp;EntityId='ce7ad8ee-aa2a-4632-8526-d45ae8f0cde8'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261224230000 +0000" stop="20261225010000 +0000">
-		<title>Awesome Rock Anthems!</title>
-		<desc>Crank it up for the most awesome rock anthems ever!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208704'&amp;EntityType='LinearSchedule'&amp;EntityId='25ded343-6319-4f1a-9ae9-4737dfd8ed78'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261225010000 +0000" stop="20261225020000 +0000">
-		<title>80s Monster Rock Hits!</title>
-		<desc>Big riffs &amp; even bigger hair! These are the biggest rock hits of the 80s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208711'&amp;EntityType='LinearSchedule'&amp;EntityId='0353ee30-b56c-4a9c-b80d-072c459965dd'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261225020000 +0000" stop="20261225040000 +0000">
-		<title>Heavyweight Hits!</title>
-		<desc>Pure, powerful &amp; impossible not to turn up to the max! These are the biggest rock hits ever!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208688'&amp;EntityType='LinearSchedule'&amp;EntityId='2346a056-a6f8-4586-af0b-d6ab6e8c58ef'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261225040000 +0000" stop="20261225060000 +0000">
-		<title>Rock Megastars!</title>
-		<desc>A playlist packed with the biggest rock 'n' roll stars to grace the stages across the globe!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208595'&amp;EntityType='LinearSchedule'&amp;EntityId='7757a57a-b593-498b-ac21-764bfa66942d'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261225060000 +0000" stop="20261225080000 +0000">
-		<title>Rock Rewind!</title>
-		<desc>Rewind back in time for the biggest rock anthems from 1970 - 2005!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208623'&amp;EntityType='LinearSchedule'&amp;EntityId='0bf75678-efa4-4614-9c22-c16c51a50849'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261225080000 +0000" stop="20261225100000 +0000">
-		<title>Fist Pumping Rock Hits!</title>
-		<desc>Put your hands in the air &amp; get ready to rock to the biggest anthems ever!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208665'&amp;EntityType='LinearSchedule'&amp;EntityId='26d0a5a6-fe95-4076-8a16-3cd8d97ee144'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261225100000 +0000" stop="20261225120000 +0000">
-		<title>Rocking All Over The World!</title>
-		<desc>Non-stop, back-to-back anthems that stormed the charts all over the world!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208673'&amp;EntityType='LinearSchedule'&amp;EntityId='78e194a4-ae70-4f7d-8d30-9c5cb3baeda7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261225120000 +0000" stop="20261225140000 +0000">
-		<title>Loud &amp; Legendary Rock Hits!</title>
-		<desc>Keep the volume high for these legendary rock hits through the decades!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208640'&amp;EntityType='LinearSchedule'&amp;EntityId='546bcf7d-67a5-4aed-b050-76ceaf3bab35'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261225140000 +0000" stop="20261225160000 +0000">
-		<title>Ultimate Rock Mixtape!</title>
-		<desc>Rock, Metal, Grunge, Pop Punk, this playlist has it all and more!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18208630'&amp;EntityType='LinearSchedule'&amp;EntityId='92c2b4e4-a591-410d-ba32-e8bafff79736'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="773722" start="20261225160000 +0000" stop="20261225170000 +0000">
-		<title>90s Defining Rock Hits!</title>
-		<desc>Alt rock, grunge &amp; huge hits. These are the very best rock tracks of the 90s!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18234644'&amp;EntityType='LinearSchedule'&amp;EntityId='39e43838-72ab-41bc-b752-16300c3e47bb'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556894" start="20261224174000 +0000" stop="20261224200000 +0000">
 		<title>They Call Me Trinity - They Call Me Trinity</title>
@@ -6418,48 +6060,38 @@
 	</programme>
 	<programme channel="556877" start="20261224163000 +0000" stop="20261224170000 +0000">
 		<title>BarryTiger</title>
-		<desc>BarryTiger is a 3D animated musical series designed by the BarryTiger brand for children aged 1-8. With delightful and engaging music, multiple characters bring to life the everyday adventures of BarryTiger and his friends. The show features a wide range of themes, diverse scenes, and captivating content. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a true audiovisual feast for children.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192415'&amp;EntityType='LinearSchedule'&amp;EntityId='81861866-bf7a-4c2e-ad8a-ee109690b35e'&amp;Width=1280&amp;Height=720" />
+		<desc>BarryTiger is a colorful and exciting 3D animated show full of music, dancing, and fun adventures! It follows BarryTiger and his lovable friends as they play, learn, and discover new things every day. With happy songs, cheerful characters, and amazing places to visit, each episode brings smiles and laughter. The music is made by real musicians, so every tune is catchy and sounds great! Get ready to sing along, move to the beat, and have a roaring good time with BarryTiger!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342960'&amp;EntityType='LinearSchedule'&amp;EntityId='81861866-bf7a-4c2e-ad8a-ee109690b35e'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224170000 +0000" stop="20261224170322 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Fruits - Dino and the Fruity Claw Machine</title>
-		<desc>Dino found a very special claw machine; it dispenses the most colourful and delicious fruit. Come along and let's learn!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192447'&amp;EntityType='LinearSchedule'&amp;EntityId='939c4a92-e6ce-409a-bc90-33eda428eb5e'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224170000 +0000" stop="20261224170515 +0000">
+		<title>Dino the Dinosaur - Learn Colors - Dino Plays in the Ball Pit</title>
+		<desc>Playing in the ball pit is a burst of colourful fun! Let's learn all the colours with Dino.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342964'&amp;EntityType='LinearSchedule'&amp;EntityId='939c4a92-e6ce-409a-bc90-33eda428eb5e'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224170322 +0000" stop="20261224170615 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Finds the Hidden Cars</title>
-		<desc>Come along and join Dino as he bounces the balls into the trampolines to uncover all the hidden fun trucks!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192471'&amp;EntityType='LinearSchedule'&amp;EntityId='71b79695-9ca2-4712-afc0-8922d87d27b7'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224170515 +0000" stop="20261224171007 +0000">
+		<title>Dino the Dinosaur - Learn Colors - Dino Unboxes Colourful Gifts</title>
+		<desc>Opening presents is so much fun! Let's match the colourful gift boxes to the presents with Dino!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343012'&amp;EntityType='LinearSchedule'&amp;EntityId='32f6110d-c606-4e55-a97a-12f729127b24'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224170615 +0000" stop="20261224171216 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Shapes - Dino and the Demolishing Truck</title>
-		<desc>Let's join Dino and his demolishing truck for some fun while learning new shapes!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192480'&amp;EntityType='LinearSchedule'&amp;EntityId='9bbcb110-85dd-4cce-93a6-3d7cc2b79d86'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224171007 +0000" stop="20261224171406 +0000">
+		<title>Dino the Dinosaur - Learn Numbers - Dino Counts with Gary</title>
+		<desc>Dino joins his friend Gary the Garbage Truck as he collects and counts all the bins around the city!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343000'&amp;EntityType='LinearSchedule'&amp;EntityId='c85116f1-98b5-4959-b430-d0d582a26eab'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224171216 +0000" stop="20261224171528 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Goes Treasure Hunting</title>
-		<desc>Jump aboard the crane with Dino, and let's open some treasure chests. There are so many colours to learn in each one!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192451'&amp;EntityType='LinearSchedule'&amp;EntityId='a3634d01-00fc-4278-94d8-b678f343d9ac'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224171406 +0000" stop="20261224171926 +0000">
+		<title>Dino the Dinosaur - Learn Shapes - Dino Discovers New Shapes</title>
+		<desc>There are so many shapes around! Let's join Dino and learn what they are all called!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343024'&amp;EntityType='LinearSchedule'&amp;EntityId='ccd8517b-a738-4d0a-ac74-0417f11ac728'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224171528 +0000" stop="20261224171840 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Bakes a Technicolour Cake</title>
-		<desc>Dino loves baking! Let's make a colourful cake and learn all the colours with our prehistoric friend.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192484'&amp;EntityType='LinearSchedule'&amp;EntityId='1ded5fca-c5a7-4774-b3a2-cb48906f1059'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224171926 +0000" stop="20261224172409 +0000">
+		<title>Dino the Dinosaur - Learn Colors - Dino Goes Trainspotting</title>
+		<desc>Let's join Dino as he spends the day trainspotting! So many trains—fast ones, slow ones—so many colours to be learned.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343016'&amp;EntityType='LinearSchedule'&amp;EntityId='e9743128-494c-4712-82e7-5c809e2ba3de'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224171840 +0000" stop="20261224172253 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino's Ice Cream Machine</title>
-		<desc>Ice cream is everyone's favourite food, and Dino's too! Let's learn some colours while making some delicious cones.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192439'&amp;EntityType='LinearSchedule'&amp;EntityId='435fb306-256a-4697-a701-cbccc789fddb'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="556877" start="20261224172253 +0000" stop="20261224172558 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino and the Lollypop Canons</title>
-		<desc>Dino is a pirate today! Let's join him on his pirate ship and shoot some lollypops from the canons.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192516'&amp;EntityType='LinearSchedule'&amp;EntityId='e8eb5afc-c5ce-4481-9a81-bcfb4b296b41'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="556877" start="20261224172558 +0000" stop="20261224173000 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Shapes - Dino's Rollercoaster Ride</title>
-		<desc>Jump on the rollercoaster with Dino as he explores all the shapes he finds along the fun ride!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192419'&amp;EntityType='LinearSchedule'&amp;EntityId='5ec8ca52-6996-4387-925d-b1514b0e52f1'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224172409 +0000" stop="20261224173000 +0000">
+		<title>Dino the Dinosaur - Learn Colors &amp; Numbers - Dino Counts Cubes</title>
+		<desc>Counting is a lot of fun! Let's find all the cubes, count them with Dino, and throw them in the dump truck.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343032'&amp;EntityType='LinearSchedule'&amp;EntityId='158f5539-b67a-4a01-b5c0-1aad73978d40'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261224173000 +0000" stop="20261224180000 +0000">
 		<title>Ebb and Flo</title>
@@ -6484,52 +6116,42 @@
 	<programme channel="556877" start="20261224193000 +0000" stop="20261224200000 +0000">
 		<title>Misha, the Purple Cat </title>
 		<desc>Misha is a very lively, alert cat. She is very interested in investigating everything going on around her, which means she has some very entertaining adventures with her friends. Many things can happen in Misha’s world; especially exciting adventures, mysterious investigations, hilarious competitions... all with a feeling of close friendship.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192427'&amp;EntityType='LinearSchedule'&amp;EntityId='bdd61c13-e69c-44a4-be6f-824a088b8054'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342968'&amp;EntityType='LinearSchedule'&amp;EntityId='bdd61c13-e69c-44a4-be6f-824a088b8054'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261224200000 +0000" stop="20261224203000 +0000">
 		<title>BarryTiger</title>
-		<desc>BarryTiger is a 3D animated musical series designed by the BarryTiger brand for children aged 1-8. With delightful and engaging music, multiple characters bring to life the everyday adventures of BarryTiger and his friends. The show features a wide range of themes, diverse scenes, and captivating content. A professional music production team ensures high-quality melodies, arrangements, and vocals, creating a true audiovisual feast for children.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192528'&amp;EntityType='LinearSchedule'&amp;EntityId='b4846d9f-43e5-4edf-ad0a-e3e1b70ec102'&amp;Width=1280&amp;Height=720" />
+		<desc>BarryTiger is a colorful and exciting 3D animated show full of music, dancing, and fun adventures! It follows BarryTiger and his lovable friends as they play, learn, and discover new things every day. With happy songs, cheerful characters, and amazing places to visit, each episode brings smiles and laughter. The music is made by real musicians, so every tune is catchy and sounds great! Get ready to sing along, move to the beat, and have a roaring good time with BarryTiger!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342972'&amp;EntityType='LinearSchedule'&amp;EntityId='b4846d9f-43e5-4edf-ad0a-e3e1b70ec102'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224203000 +0000" stop="20261224203322 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Fruits - Dino and the Fruity Claw Machine</title>
-		<desc>Dino found a very special claw machine; it dispenses the most colourful and delicious fruit. Come along and let's learn!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192455'&amp;EntityType='LinearSchedule'&amp;EntityId='6a8191e6-90db-4992-9e94-f069af650bf9'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224203000 +0000" stop="20261224203515 +0000">
+		<title>Dino the Dinosaur - Learn Colors - Dino Plays in the Ball Pit</title>
+		<desc>Playing in the ball pit is a burst of colourful fun! Let's learn all the colours with Dino.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342976'&amp;EntityType='LinearSchedule'&amp;EntityId='6a8191e6-90db-4992-9e94-f069af650bf9'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224203322 +0000" stop="20261224203615 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Finds the Hidden Cars</title>
-		<desc>Come along and join Dino as he bounces the balls into the trampolines to uncover all the hidden fun trucks!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192431'&amp;EntityType='LinearSchedule'&amp;EntityId='04c9d849-2715-40ce-bd23-c6c7fc04a28e'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224203515 +0000" stop="20261224204007 +0000">
+		<title>Dino the Dinosaur - Learn Colors - Dino Unboxes Colourful Gifts</title>
+		<desc>Opening presents is so much fun! Let's match the colourful gift boxes to the presents with Dino!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343008'&amp;EntityType='LinearSchedule'&amp;EntityId='e22b3334-448b-49e5-903c-54e62e9df46f'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224203615 +0000" stop="20261224204216 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Shapes - Dino and the Demolishing Truck</title>
-		<desc>Let's join Dino and his demolishing truck for some fun while learning new shapes!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192459'&amp;EntityType='LinearSchedule'&amp;EntityId='3dff36de-51c0-4809-8aa5-51fad5258a8e'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224204007 +0000" stop="20261224204406 +0000">
+		<title>Dino the Dinosaur - Learn Numbers - Dino Counts with Gary</title>
+		<desc>Dino joins his friend Gary the Garbage Truck as he collects and counts all the bins around the city!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343036'&amp;EntityType='LinearSchedule'&amp;EntityId='0bbdeaae-4662-4019-8478-d8cea71e12aa'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224204216 +0000" stop="20261224204528 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Goes Treasure Hunting</title>
-		<desc>Jump aboard the crane with Dino, and let's open some treasure chests. There are so many colours to learn in each one!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192532'&amp;EntityType='LinearSchedule'&amp;EntityId='b357d9c7-03f5-4b92-a91f-baa9a30d7f63'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224204406 +0000" stop="20261224204926 +0000">
+		<title>Dino the Dinosaur - Learn Shapes - Dino Discovers New Shapes</title>
+		<desc>There are so many shapes around! Let's join Dino and learn what they are all called!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343028'&amp;EntityType='LinearSchedule'&amp;EntityId='8c0c5717-281d-4b15-bb3b-77abd3cba7eb'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224204528 +0000" stop="20261224204840 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino Bakes a Technicolour Cake</title>
-		<desc>Dino loves baking! Let's make a colourful cake and learn all the colours with our prehistoric friend.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192488'&amp;EntityType='LinearSchedule'&amp;EntityId='fdf2e80c-8490-499a-998b-22182a7f0bb6'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224204926 +0000" stop="20261224205409 +0000">
+		<title>Dino the Dinosaur - Learn Colors - Dino Goes Trainspotting</title>
+		<desc>Let's join Dino as he spends the day trainspotting! So many trains—fast ones, slow ones—so many colours to be learned.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343004'&amp;EntityType='LinearSchedule'&amp;EntityId='4b01bcb8-393b-41c9-b5b0-b186c1de534e'&amp;Width=1280&amp;Height=720" />
 	</programme>
-	<programme channel="556877" start="20261224204840 +0000" stop="20261224205253 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino's Ice Cream Machine</title>
-		<desc>Ice cream is everyone's favourite food, and Dino's too! Let's learn some colours while making some delicious cones.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192492'&amp;EntityType='LinearSchedule'&amp;EntityId='960f1f15-c726-41d4-8e6c-31fd57d23299'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="556877" start="20261224205253 +0000" stop="20261224205558 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Colors - Dino and the Lollypop Canons</title>
-		<desc>Dino is a pirate today! Let's join him on his pirate ship and shoot some lollypops from the canons.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192435'&amp;EntityType='LinearSchedule'&amp;EntityId='6a25ea3d-cc57-4860-967d-bde214b51a36'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="556877" start="20261224205558 +0000" stop="20261224210000 +0000">
-		<title>Dino the Dinosaur - Dino the Dinosaur - Learn Shapes - Dino's Rollercoaster Ride</title>
-		<desc>Jump on the rollercoaster with Dino as he explores all the shapes he finds along the fun ride!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192536'&amp;EntityType='LinearSchedule'&amp;EntityId='3413ec60-2cff-4d69-a05d-04a4f57f82b7'&amp;Width=1280&amp;Height=720" />
+	<programme channel="556877" start="20261224205409 +0000" stop="20261224210000 +0000">
+		<title>Dino the Dinosaur - Learn Colors &amp; Numbers - Dino Counts Cubes</title>
+		<desc>Counting is a lot of fun! Let's find all the cubes, count them with Dino, and throw them in the dump truck.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18343020'&amp;EntityType='LinearSchedule'&amp;EntityId='96c579d0-4490-49cc-8c41-f081f214528d'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261224210000 +0000" stop="20261224213000 +0000">
 		<title>Domi Kids</title>
@@ -6537,7 +6159,7 @@
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192496'&amp;EntityType='LinearSchedule'&amp;EntityId='fbf9cbd3-536b-4732-a0c3-179a6002b287'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261224213000 +0000" stop="20261224220000 +0000">
-		<title>Princess Play Time</title>
+		<title>Princess Play Time </title>
 		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18192500'&amp;EntityType='LinearSchedule'&amp;EntityId='fe61ccbb-b240-4a56-8e95-657ac9d1a654'&amp;Width=1280&amp;Height=720" />
 	</programme>
@@ -6577,7 +6199,7 @@
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18209950'&amp;EntityType='LinearSchedule'&amp;EntityId='dbd15a84-8284-480f-af6a-f699c07c557f'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261225013000 +0000" stop="20261225020000 +0000">
-		<title>Princess Play Time</title>
+		<title>Princess Play Time </title>
 		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18209845'&amp;EntityType='LinearSchedule'&amp;EntityId='a114280c-a999-4ea5-88aa-6c2fdff82203'&amp;Width=1280&amp;Height=720" />
 	</programme>
@@ -6639,7 +6261,7 @@
 	<programme channel="556877" start="20261225073000 +0000" stop="20261225080000 +0000">
 		<title>Misha, the Purple Cat </title>
 		<desc>Misha is a very lively, alert cat. She is very interested in investigating everything going on around her, which means she has some very entertaining adventures with her friends. Many things can happen in Misha’s world; especially exciting adventures, mysterious investigations, hilarious competitions... all with a feeling of close friendship.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18209809'&amp;EntityType='LinearSchedule'&amp;EntityId='708e725b-a52d-4e3e-a7dd-88fc1106b49b'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342980'&amp;EntityType='LinearSchedule'&amp;EntityId='708e725b-a52d-4e3e-a7dd-88fc1106b49b'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261225080000 +0000" stop="20261225083000 +0000">
 		<title>BarryTiger</title>
@@ -6653,8 +6275,8 @@
 	</programme>
 	<programme channel="556877" start="20261225090000 +0000" stop="20261225093000 +0000">
 		<title>Leo the Wildlife Ranger</title>
-		<desc>Leo the Wildlife Ranger presenta los secretos y las maravillas de la naturaleza y la vida silvestre que nos rodea y estimula la curiosidad y la pasión por la naturaleza en los niños. Con interesantes misiones y aventuras, los niños se divierten mientras aprenden lecciones positivas.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18209510'&amp;EntityType='LinearSchedule'&amp;EntityId='3f88c8f0-5928-493d-a0b8-094344b32e16'&amp;Width=1280&amp;Height=720" />
+		<desc>Leo the Wildlife Ranger introduces the secrets and wonders of nature and wildlife around us and kickstarts a curiosity and passion for nature in kids. With engaging missions and adventures, kids have fun while learning positive lessons!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342984'&amp;EntityType='LinearSchedule'&amp;EntityId='3f88c8f0-5928-493d-a0b8-094344b32e16'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261225093000 +0000" stop="20261225100000 +0000">
 		<title>Counting With Paula</title>
@@ -6667,7 +6289,7 @@
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18209902'&amp;EntityType='LinearSchedule'&amp;EntityId='4f4f9960-88da-465e-9073-fccaec49fd3e'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261225103000 +0000" stop="20261225110000 +0000">
-		<title>Princess Play Time</title>
+		<title>Princess Play Time </title>
 		<desc>The proud Princess likes to do things her own way, but her antics are always joined by her restless brother, Prince, who tends to turn everything topsy-turvy. Any playtime in their room transforms into a fantastic journey through unusual worlds: the children arrange a picnic on the Moon, conduct a detective investigation in a toy city, or search for pirate treasures on islands! Although initially, the Princess and Prince seem to clash and compete, by the end, they always find joy in each other's company and that of their cherished dog, Bona.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18209531'&amp;EntityType='LinearSchedule'&amp;EntityId='186d494b-71b0-44a8-aa30-8ff42fa0c846'&amp;Width=1280&amp;Height=720" />
 	</programme>
@@ -6684,17 +6306,17 @@
 	<programme channel="556877" start="20261225120000 +0000" stop="20261225123000 +0000">
 		<title>Horaci the Inuit</title>
 		<desc>Packed with adventure, fun and excitement, HORACI THE INUIT will transport you to the Lands of the North where, together with his best friend Sedna, he will have to solve all kinds of mysteries! Horaci the Inuit takes place in a remote village and talks about universal values such as caring for nature, being intuitive and open-minded and, above all, having a loving respect for family and friends!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18209316'&amp;EntityType='LinearSchedule'&amp;EntityId='47cd001f-c782-46e0-b998-39b33e3a3e92'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342988'&amp;EntityType='LinearSchedule'&amp;EntityId='47cd001f-c782-46e0-b998-39b33e3a3e92'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261225123000 +0000" stop="20261225130000 +0000">
 		<title>Leo the Wildlife Ranger</title>
-		<desc>Leo the Wildlife Ranger presenta los secretos y las maravillas de la naturaleza y la vida silvestre que nos rodea y estimula la curiosidad y la pasión por la naturaleza en los niños. Con interesantes misiones y aventuras, los niños se divierten mientras aprenden lecciones positivas.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18209564'&amp;EntityType='LinearSchedule'&amp;EntityId='74cb8f10-188a-4ffa-8559-996161fa97d9'&amp;Width=1280&amp;Height=720" />
+		<desc>Leo the Wildlife Ranger introduces the secrets and wonders of nature and wildlife around us and kickstarts a curiosity and passion for nature in kids. With engaging missions and adventures, kids have fun while learning positive lessons!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342992'&amp;EntityType='LinearSchedule'&amp;EntityId='74cb8f10-188a-4ffa-8559-996161fa97d9'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261225130000 +0000" stop="20261225133000 +0000">
 		<title>Chefclub Kids</title>
 		<desc>With Chefclub Kids, the little ones get their hands dirty all while having fun in the kitchen. Whether they're learning to prepare dinner, bake goodies, or explore new flavors, Chefclub Kids is a way for children to gain confidence through cooking!</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18209339'&amp;EntityType='LinearSchedule'&amp;EntityId='90165fea-ce6f-46ec-b499-d18abe48fd7b'&amp;Width=1280&amp;Height=720" />
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18342996'&amp;EntityType='LinearSchedule'&amp;EntityId='90165fea-ce6f-46ec-b499-d18abe48fd7b'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="556877" start="20261225133000 +0000" stop="20261225140000 +0000">
 		<title>Ebb and Flo</title>
@@ -6725,5 +6347,75 @@
 		<title>The Fixies</title>
 		<desc>The Fixies follows the comical misadventures of Tom Thomas and his secret friendship with Simka and Nolik, the children of the Fixie family that lives in his apartment. There’s just no end to the troubles Tom Thomas and his Fixie friends get themselves into with all the gadgets and appliances around them!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18217264'&amp;EntityType='LinearSchedule'&amp;EntityId='14fcd8f7-f75c-4a7b-8815-b61d83d5eb39'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224163000 +0000" stop="20261224181500 +0000">
+		<title>The Peace And Love Process</title>
+		<desc>Marie and Simon, a couple with two children, are deeply in love despite constant fights in their paired life. To save their marriage, they come up with a chart of Ten Rules to seek love and peace.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189712'&amp;EntityType='LinearSchedule'&amp;EntityId='3d0e47a3-4fa8-44f1-9ad7-58b6752e5341'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224181500 +0000" stop="20261224195500 +0000">
+		<title>Binti</title>
+		<desc>Faced with potential deportation as an immigrant, Binti, a 12-year-old vlogger plots a scheme with her new friend to bring their parents together to save her future.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189717'&amp;EntityType='LinearSchedule'&amp;EntityId='d94b663d-9f14-4bfe-8778-cde477ed39e4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224195500 +0000" stop="20261224220000 +0000">
+		<title>Falling Into Place</title>
+		<desc>Kira and Ian meet all too briefly over a winter weekend on the Isle of Skye and form a sudden and deep bond. Back in London, they try to move on with their separate lives - but both have to stop running from themselves before they are ready to meet again.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189761'&amp;EntityType='LinearSchedule'&amp;EntityId='a754ddab-f057-4b9c-9f6b-8697976fdca3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224220000 +0000" stop="20261224235000 +0000">
+		<title>Breathing Underwater</title>
+		<desc>When Emma has to leave her picture-perfect life for a women's shelter, covered in bruises and unexpectedly pregnant, her unlikely friendship with a ragtag group of women pushes them all into a fight to take back their power.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189745'&amp;EntityType='LinearSchedule'&amp;EntityId='1af42ac3-42fc-4e43-892b-ba809728ffa1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261224235000 +0000" stop="20261225013000 +0000">
+		<title>Risks And Side Effects</title>
+		<desc>When Pilates trainer Kathrin needs a new kidney, her husband’s hesitation to be her donor results in a crisis in their marriage. Faced with issues of life and death, the fragility of the couple’s relationship is laid bare.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189721'&amp;EntityType='LinearSchedule'&amp;EntityId='178666d1-ef0d-4b5d-a251-b10618fc6618'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261225013000 +0000" stop="20261225032500 +0000">
+		<title>Oskar &amp; Lilli: Where No One Knows Us</title>
+		<desc>Chechen siblings Oskar and Lilli face deportation from Austria but are separated in foster care after their mother’s suicide attempt. Meeting in secret, the siblings hold onto hope that they will reunite as a family someday.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189733'&amp;EntityType='LinearSchedule'&amp;EntityId='8af99361-a955-4eb9-8fbc-c997bde2e9ff'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261225032500 +0000" stop="20261225051000 +0000">
+		<title>Pure White</title>
+		<desc>Vural, a husband and a father who was raised in faith, leads a seemingly pious and conformist life. Yet, everything takes a sudden dark turn when he learns a truth that will force him to confront his views on religion and morality.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189753'&amp;EntityType='LinearSchedule'&amp;EntityId='b1cbaf1c-c754-4688-a1f3-8bd6a64fdbc5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261225051000 +0000" stop="20261225064000 +0000">
+		<title>Time For Love</title>
+		<desc>Mikolaj jumps on a train smitten by a beautiful woman. But he is without a ticket. With the aid of charming Edyta, he tries to control the chaos on the train and in his life. Will this journey be enough to find love before Christmas?</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189741'&amp;EntityType='LinearSchedule'&amp;EntityId='0ee6e9f3-5b37-4dca-9676-7ac87e16a4be'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261225064000 +0000" stop="20261225082000 +0000">
+		<title>One Day</title>
+		<desc>Anna is 40 – a mother of three and an overtaxed teacher. Daily, she struggles to balance her commitments. When she learns of her husband’s infidelity, the manic pace of her life spirals to a crashing – and catastrophic – halt for all involved. </desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189725'&amp;EntityType='LinearSchedule'&amp;EntityId='b3c12296-3477-4ded-b4b9-a09a976aaee6'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261225082000 +0000" stop="20261225101500 +0000">
+		<title>The Pension Heist</title>
+		<desc>Written off by their spouses, employers, and society for being ‘too old’, three feisty women in their 60s refuse to go quietly into retirement. When their circumstances leave them broke and betrayed, they team up to rob the Norwegian Oil Fund.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189729'&amp;EntityType='LinearSchedule'&amp;EntityId='611de858-d187-4f86-ae66-cf6e05fccdc2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261225101500 +0000" stop="20261225121000 +0000">
+		<title>The Cuban</title>
+		<desc>An unexpected friendship begins between an elderly Cuban musician with dementia who is brought out of his shell by his care worker, and a disillusioned young pre-med Afghan student named Mina. Through a shared love of music, both their lives are changed.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189749'&amp;EntityType='LinearSchedule'&amp;EntityId='dd93b251-172c-4757-9bea-3d6c5d1bf313'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261225121000 +0000" stop="20261225140000 +0000">
+		<title>I Never Shot Anyone</title>
+		<desc>An aging crime writer moonlights as a hitman to research for his novels—except he’s never actually shot anyone, instead he outsources his contracts. But when real assassins target his alter ego, his harmless lie explodes into hilarious and deadly chaos.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189765'&amp;EntityType='LinearSchedule'&amp;EntityId='b17210ac-9edb-4ced-a927-537d41333912'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261225140000 +0000" stop="20261225154000 +0000">
+		<title>Murder in Le Mans</title>
+		<desc>An investigation ensues after the body of a Le Mans driver is discovered on the track just as the first trials of Le Mans race have just begun. Captain Sabrina Nedjard, assisted by an American officer from LAPD, heads the investigation.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189757'&amp;EntityType='LinearSchedule'&amp;EntityId='9edf3516-3d68-4438-8e32-d2375e0344ab'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="382872" start="20261225154000 +0000" stop="20261225172000 +0000">
+		<title>Premiere Affaire</title>
+		<desc>Nora, a young and an inexperienced criminal defense lawyer is charged with the case of a teenage boy accused of murdering a neighbour.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18189737'&amp;EntityType='LinearSchedule'&amp;EntityId='e430274e-3ad8-42d1-869a-23f7a9806fb8'&amp;Width=1280&amp;Height=720" />
 	</programme>
 </tv>
