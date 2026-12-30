@@ -48,6 +48,18 @@
 		<display-name>River Monsters</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='10089297'&amp;EntityType='Item'&amp;EntityId='558241'&amp;Width=150&amp;Height=59" />
 	</channel>
+	<channel id="773721">
+		<display-name>That's 80s</display-name>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='13362956'&amp;EntityType='Item'&amp;EntityId='773721'&amp;Width=264&amp;Height=250" />
+	</channel>
+	<channel id="773723">
+		<display-name>That's 70s</display-name>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='13362982'&amp;EntityType='Item'&amp;EntityId='773723'&amp;Width=205&amp;Height=250" />
+	</channel>
+	<channel id="773722">
+		<display-name>That's Rock</display-name>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='13362968'&amp;EntityType='Item'&amp;EntityId='773722'&amp;Width=304&amp;Height=250" />
+	</channel>
 	<channel id="556894">
 		<display-name>Action Hollywood Movies</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358842'&amp;EntityType='Item'&amp;EntityId='556894'&amp;Width=304&amp;Height=250" />
@@ -83,10 +95,6 @@
 	<channel id="556877">
 		<display-name>TG Junior</display-name>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='9358838'&amp;EntityType='Item'&amp;EntityId='556877'&amp;Width=264&amp;Height=250" />
-	</channel>
-	<channel id="382872">
-		<display-name>CinemaWorld</display-name>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='6470217'&amp;EntityType='Item'&amp;EntityId='382872'&amp;Width=1500&amp;Height=515" />
 	</channel>
 	<programme channel="97098" start="20261229160000 +0000" stop="20261229163000 +0000">
 		<title>Eat Roam Relish - EP 2</title>
@@ -1973,6 +1981,216 @@
 		<desc>Jeremy Wade heads to south east Asia's Mekong river in search of a baby-faced killer.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18336856'&amp;EntityType='LinearSchedule'&amp;EntityId='3a821d2a-bdb1-4255-91b4-7dd8ec59823d'&amp;Width=1280&amp;Height=720" />
 	</programme>
+	<programme channel="773721" start="20261229160000 +0000" stop="20261229180000 +0000">
+		<title>Cheesy 80s Tunes!</title>
+		<desc>The 80s was full of cheese and we loved it! Here are the biggest full fat anthems.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312798'&amp;EntityType='LinearSchedule'&amp;EntityId='2c193649-dffe-4daa-8d5f-2ef4c35c9a7b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261229180000 +0000" stop="20261229190000 +0000">
+		<title>Greatest 80s Covers!</title>
+		<desc>Same song new voice! Check out the hottest cover versions of the 80s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312860'&amp;EntityType='LinearSchedule'&amp;EntityId='a3d6a4a9-5c35-46ac-bc35-f0c65e1aa420'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261229190000 +0000" stop="20261229210000 +0000">
+		<title>80s Thrillers, No Filler!</title>
+		<desc>All thriller &amp; no filler! This playlist is wall-to-wall 80s anthems guaranteed!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312808'&amp;EntityType='LinearSchedule'&amp;EntityId='958a1e17-67b7-4eb9-9382-1991b2afa7a2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261229210000 +0000" stop="20261229230000 +0000">
+		<title>Ultimate 80s Mixtape!</title>
+		<desc>High-energy dance hits to power ballads, this mixtape has everything you need for an 80s party!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312842'&amp;EntityType='LinearSchedule'&amp;EntityId='4ad28fe6-5ae7-4032-8d8b-4f61df140443'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261229230000 +0000" stop="20261230010000 +0000">
+		<title>80s Pop Throwbacks!</title>
+		<desc>Non-stop pop hits that will take you right back to the 80s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312869'&amp;EntityType='LinearSchedule'&amp;EntityId='eeb11b51-b201-4a54-9d7f-cc046460d5f4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230010000 +0000" stop="20261230030000 +0000">
+		<title>80s Monster Rock Hits!</title>
+		<desc>Big riffs and even bigger hair! These are the biggest rock hits of the 80s.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312896'&amp;EntityType='LinearSchedule'&amp;EntityId='a5c5b03b-4a66-4482-bb18-93670bbff523'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230030000 +0000" stop="20261230050000 +0000">
+		<title>80s Pop Mix!</title>
+		<desc>It's time for a huge pop mix of the biggest songs of the 80s, so make sure you turn it up loud!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312905'&amp;EntityType='LinearSchedule'&amp;EntityId='d9c308b1-1595-4fcd-a498-8ca4a56d35f5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230050000 +0000" stop="20261230060000 +0000">
+		<title>It Was Acceptable In The 80s!</title>
+		<desc>Legwarmers, big hair &amp; glitter, the 80s were all about fun, fashion &amp; feel good hits!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312818'&amp;EntityType='LinearSchedule'&amp;EntityId='e634662f-ea6e-47b9-ad45-68c949435146'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230060000 +0000" stop="20261230080000 +0000">
+		<title>80s Chart Big Ones!</title>
+		<desc>These are the biggest songs that smashed the charts in the 80s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312886'&amp;EntityType='LinearSchedule'&amp;EntityId='953cad58-13f3-4ed9-a758-f739182b1f15'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230080000 +0000" stop="20261230100000 +0000">
+		<title>Straight Up 80s Hits!</title>
+		<desc>No nonsense, just straight up 80s hits from the most iconic decade in music</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312916'&amp;EntityType='LinearSchedule'&amp;EntityId='5326c020-2bf6-4cc0-9ca1-e58e6a4f8bdb'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230100000 +0000" stop="20261230120000 +0000">
+		<title>80s Pop Essentials!</title>
+		<desc>Step back in time and re-live the essential anthems of the 80s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312827'&amp;EntityType='LinearSchedule'&amp;EntityId='935f0b3f-3721-4639-98b7-5336dbde5726'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230120000 +0000" stop="20261230140000 +0000">
+		<title>I Love 80s Rock 'N' Roll!</title>
+		<desc>This is the ultimate collection of rock anthems, guitar riffs &amp; big hair hits!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312877'&amp;EntityType='LinearSchedule'&amp;EntityId='fa5e1794-4c12-44cc-a275-6d437031bc3f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230140000 +0000" stop="20261230160000 +0000">
+		<title>Crush On You! 80s Hearthrobs!</title>
+		<desc>These are the ones that stole our hearts and gave us sweet dreams in the 80s</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312851'&amp;EntityType='LinearSchedule'&amp;EntityId='1d2bcc52-f074-46df-92e2-029ae7fa7252'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230160000 +0000" stop="20261230170000 +0000">
+		<title>Ultimate 80s Power Ballads!</title>
+		<desc>Crank it up loud! These are the Power ballads that defined the decade.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333753'&amp;EntityType='LinearSchedule'&amp;EntityId='40d98f38-8515-42d1-a9b0-d95b06221d66'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261229150000 +0000" stop="20261229170000 +0000">
+		<title>Don't Stop The 70s Pop!</title>
+		<desc>The pop doesn't stop with our massive 70s playlist!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18293872'&amp;EntityType='LinearSchedule'&amp;EntityId='d50508e1-bf7b-47ac-bb19-c976b7b9764a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261229170000 +0000" stop="20261229190000 +0000">
+		<title>The Golden Years 1970 - 1979!</title>
+		<desc>Nothing but solid gold chart hits from 1970 - 1979!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312732'&amp;EntityType='LinearSchedule'&amp;EntityId='08cb97c9-85ad-48a8-9745-bd2551aacab5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261229190000 +0000" stop="20261229210000 +0000">
+		<title>70s Night Fever!</title>
+		<desc>Non-stop grooves &amp; funky disco hits! Your perfect party playlist!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312766'&amp;EntityType='LinearSchedule'&amp;EntityId='bf2a3275-8708-4c2e-8940-1921a6ee7f8c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261229210000 +0000" stop="20261229230000 +0000">
+		<title>Blockbuster 70s Hits!</title>
+		<desc>The most powerful hits that stormed the charts in the 70s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312739'&amp;EntityType='LinearSchedule'&amp;EntityId='41529ab8-ee00-4234-8cf5-e9547d171a84'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261229230000 +0000" stop="20261230010000 +0000">
+		<title>70s Dance Party!</title>
+		<desc>Get your dancing shoes on and turn the speakers up for our massive 70s dance party!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312701'&amp;EntityType='LinearSchedule'&amp;EntityId='7755db7a-31f3-40b0-8418-ee03c1b5ad07'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230010000 +0000" stop="20261230030000 +0000">
+		<title>Timeless 70s Tunes!</title>
+		<desc>Funky grooves, power anthems &amp; pop hits, these tunes stand the test of time!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312775'&amp;EntityType='LinearSchedule'&amp;EntityId='a72a2db6-e5d6-4a35-8de6-a794fd47d40a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230030000 +0000" stop="20261230050000 +0000">
+		<title>70s Chart Rewind!</title>
+		<desc>All the big hits from 1970 - 1979!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312709'&amp;EntityType='LinearSchedule'&amp;EntityId='cd922fd7-c1fb-497d-9842-7fc9b549a37c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230050000 +0000" stop="20261230060000 +0000">
+		<title>Hot Stuff: 70s Pin-Ups!</title>
+		<desc>From rock rebels to disco queens, these are the 70s pin-ups of dreams!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312786'&amp;EntityType='LinearSchedule'&amp;EntityId='8f36a817-5f94-43ae-8d0c-5586360fda38'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230060000 +0000" stop="20261230080000 +0000">
+		<title>70s Cool Cats!</title>
+		<desc>A playlist packed with the coolest acts that ruled the 70s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312748'&amp;EntityType='LinearSchedule'&amp;EntityId='7fdd029b-0da3-4523-bb61-05992c48515b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230080000 +0000" stop="20261230100000 +0000">
+		<title>Sweetest 70s Feelings!</title>
+		<desc>The tunes that will have you feeling good all day long!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312728'&amp;EntityType='LinearSchedule'&amp;EntityId='d8cb39b6-4915-433b-a588-a8740fd3287e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230100000 +0000" stop="20261230120000 +0000">
+		<title>School Of Rock 1970 - 1979!</title>
+		<desc>It's time to go back to school for one mighty lesson packed with rock 'n' roll riffs!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312792'&amp;EntityType='LinearSchedule'&amp;EntityId='bf16c686-7f3b-49da-b30f-e0489184a722'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230120000 +0000" stop="20261230140000 +0000">
+		<title>Peace, Love &amp; 70s Pop Hits!</title>
+		<desc>All your favourite chart hits, sing-along classics &amp; pop gems to transport you back to the 70s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312758'&amp;EntityType='LinearSchedule'&amp;EntityId='f6a42112-6362-453a-86a8-e080709e0b50'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230140000 +0000" stop="20261230160000 +0000">
+		<title>1970 - 1979: The Anthems!</title>
+		<desc>Nothing but anthems are playing right now, as we bring you the biggest hits of the decade!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312718'&amp;EntityType='LinearSchedule'&amp;EntityId='ac43aa80-8478-4ac1-835e-a21b1817f9e7'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230160000 +0000" stop="20261230170000 +0000">
+		<title>Hot Stuff: 70s Pin-Ups!</title>
+		<desc>From rock rebels to disco queens, these are the 70s pin-ups of dreams!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333659'&amp;EntityType='LinearSchedule'&amp;EntityId='03e1c162-f1cc-4cb6-9e49-685033825b4c'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261229160000 +0000" stop="20261229170000 +0000">
+		<title>Leading Ladies Of Rock!</title>
+		<desc>Powerhouse vocals &amp; unforgettable style, these are the leading ladies of rock!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312963'&amp;EntityType='LinearSchedule'&amp;EntityId='83291dd3-2249-4941-9122-ffc59c9cbec0'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261229170000 +0000" stop="20261229190000 +0000">
+		<title>Highway To Hits!</title>
+		<desc>Turn It up for the biggest rock hits through the decades!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312970'&amp;EntityType='LinearSchedule'&amp;EntityId='16ea5939-8dfc-4ea6-8160-bd8476eb7cff'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261229190000 +0000" stop="20261229210000 +0000">
+		<title>Born To Be Wild! Rock Hits!</title>
+		<desc>Crank it up for these rock 'n' roll power anthems, packed with big choruses &amp; huge attitude!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312927'&amp;EntityType='LinearSchedule'&amp;EntityId='8a8cbc9a-29d7-4bf3-a03f-3d4d08baa7af'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261229210000 +0000" stop="20261229230000 +0000">
+		<title>Party Hard! Rock Anthems!</title>
+		<desc>It's time to party, so crank up our playlist packed with the biggest Rock floorfillers</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312953'&amp;EntityType='LinearSchedule'&amp;EntityId='8796869c-53c9-43cf-81a8-51af2b616ca5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261229230000 +0000" stop="20261230000000 +0000">
+		<title>70s Rock Megastars!</title>
+		<desc>The biggest rock stars to storm the charts &amp; stadiums in the 70s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18313007'&amp;EntityType='LinearSchedule'&amp;EntityId='b913ad7b-2adb-4f61-a074-092d9db0258e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230000000 +0000" stop="20261230020000 +0000">
+		<title>Rocks Greatest Hits!</title>
+		<desc>This is rock 'n' roll at its very best! Turn it up for the biggest hits from 1970 - 2005!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312959'&amp;EntityType='LinearSchedule'&amp;EntityId='3f719cd9-707b-4212-aa65-ad08d4345562'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230020000 +0000" stop="20261230040000 +0000">
+		<title>Eat, Sleep, Rock, Repeat!</title>
+		<desc>Non stop riffs and anthems that will have you rockin' all day long!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312936'&amp;EntityType='LinearSchedule'&amp;EntityId='d9696c01-055a-4917-a052-5a9eb5fc9bc9'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230040000 +0000" stop="20261230060000 +0000">
+		<title>Biggest Rock Bands Ever!</title>
+		<desc>Big songs and big atitude! It's time to celebrate the biggest rock bands in the world, ever!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312944'&amp;EntityType='LinearSchedule'&amp;EntityId='a6dde502-207c-4a2d-a711-37e5d9183439'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230060000 +0000" stop="20261230080000 +0000">
+		<title>Maximum Rock Overdrive!</title>
+		<desc>The playlist is so huge it comes with a warning! Mega rock hits only from the 70s to the 00s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18313024'&amp;EntityType='LinearSchedule'&amp;EntityId='362ad45f-adde-4ca4-a0aa-d05f44723cf4'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230080000 +0000" stop="20261230100000 +0000">
+		<title>Global Rock Megastars!</title>
+		<desc>Icons only! These are the legends that rocked the decades!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312988'&amp;EntityType='LinearSchedule'&amp;EntityId='4ecdf526-a732-4546-9979-d56627cca23d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230100000 +0000" stop="20261230120000 +0000">
+		<title>The Rock Don't Stop!</title>
+		<desc>Pure adrenaline hands in the air Rock Anthems Non-Stop!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312997'&amp;EntityType='LinearSchedule'&amp;EntityId='f3f9d6f5-1701-4408-bfc3-757b91be6060'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230120000 +0000" stop="20261230140000 +0000">
+		<title>Play It Loud! Rock Hits!</title>
+		<desc>A heavy collection of the biggest rock hits of the 80s, 90s &amp; 00s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18313016'&amp;EntityType='LinearSchedule'&amp;EntityId='dafe71c0-4ccc-4059-b504-61f1c0095daa'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230140000 +0000" stop="20261230160000 +0000">
+		<title>Classic Rock Non-Stop!</title>
+		<desc>Back to back Rock hits from through the decades, so expect big guitars and even bigger hair!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18312979'&amp;EntityType='LinearSchedule'&amp;EntityId='fa399732-4854-479d-a087-dd5923c70810'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230160000 +0000" stop="20261230170000 +0000">
+		<title>90s Rock Megastars!</title>
+		<desc>The biggest rock stars to storm the charts &amp; stadiums in the 90s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333874'&amp;EntityType='LinearSchedule'&amp;EntityId='1cb91418-2b3d-4516-b819-54dd04b17371'&amp;Width=1280&amp;Height=720" />
+	</programme>
 	<programme channel="556894" start="20261229160000 +0000" stop="20261229173000 +0000">
 		<title>Dragon Princess - Dragon Princess</title>
 		<desc>When the king of karate and his dragon princess confront the blind master of the bloody blades, sparks fly.</desc>
@@ -3422,81 +3640,6 @@
 		<title>The Fixies</title>
 		<desc>The Fixies follows the comical misadventures of Tom Thomas and his secret friendship with Simka and Nolik, the children of the Fixie family that lives in his apartment. There’s just no end to the troubles Tom Thomas and his Fixie friends get themselves into with all the gadgets and appliances around them!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18321217'&amp;EntityType='LinearSchedule'&amp;EntityId='fa011227-be8d-4230-b436-cdc211f0b7eb'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261229145000 +0000" stop="20261229164000 +0000">
-		<title>Cortina Express</title>
-		<desc>During the Christmas holidays in Cortina, a colorful cast of characters cross paths among the snow-capped Ampezzo mountains. Between love, redemption, and second-chances, their lives collide in a series of hilarious and heartfelt quests for a happy ending</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18278436'&amp;EntityType='LinearSchedule'&amp;EntityId='eaafdcec-3f74-44c9-9d21-c40ef9a604c4'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261229164000 +0000" stop="20261229182500 +0000">
-		<title>Breathing Underwater</title>
-		<desc>When Emma has to leave her picture-perfect life for a women's shelter, covered in bruises and unexpectedly pregnant, her unlikely friendship with a ragtag group of women pushes them all into a fight to take back their power.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308667'&amp;EntityType='LinearSchedule'&amp;EntityId='7e02ea43-a59c-4d26-aa2b-2eefe0781d0d'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261229182500 +0000" stop="20261229203000 +0000">
-		<title>Winners</title>
-		<desc>11-year-old Mona, a Syrian refugee in Berlin, struggles to adapt to her new life. When she joins a competitive girls' football team, she faces the challenge of being an outsider. Soon she realizes the value of teamwork for success.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308765'&amp;EntityType='LinearSchedule'&amp;EntityId='5ee3c589-298b-4889-9503-ac7d9ad966ea'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261229203000 +0000" stop="20261229220000 +0000">
-		<title>Amerika Square</title>
-		<desc>In modern-day Athens, a racist local disrupts the escape plans of a Syrian doctor and an African Singer who both want to smuggle out of Greece. As time runs out, tattoo artist Billy steps in to organize their desperate escape.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308705'&amp;EntityType='LinearSchedule'&amp;EntityId='b845976a-8e5c-4a96-b803-fc2fed102be5'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261229220000 +0000" stop="20261230000500 +0000">
-		<title>Games People Play</title>
-		<desc>An old group of friends gathers to celebrate Mitzi’s surprise birthday party over a nostalgic weekend at an idyllic seaside villa – just like they used to do as teenagers. Mitzi sets off a game that brings old feelings and power dynamics to the surface.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18308688'&amp;EntityType='LinearSchedule'&amp;EntityId='03bc487c-5a4b-4f64-90ad-fc631f7da204'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230000500 +0000" stop="20261230020500 +0000">
-		<title>Like Crazy</title>
-		<desc>Two mental patients, a motor-mouthed fantasist and a tattooed introvert, who met at a community hospital, fled the hospital to embark on a road trip from Tuscany to Rome, in search of love and happiness in the open-air nuthouse - the world of sane people.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308698'&amp;EntityType='LinearSchedule'&amp;EntityId='8bc22274-600b-4f9b-93ef-c1c33f94f69a'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230020500 +0000" stop="20261230034500 +0000">
-		<title>A Son</title>
-		<desc>A family’s holiday in Tunisia ends in disaster, when their 10-year-old son Aziz is shot during a terrorist ambush. At the hospital where Aziz is in desperate need of a transplant, the family discovers a long-buried secret.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308671'&amp;EntityType='LinearSchedule'&amp;EntityId='592de032-c27d-4b00-9e27-801cbf9338d9'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230034500 +0000" stop="20261230053000 +0000">
-		<title>Particles</title>
-		<desc>As winter sets in and P.A. sees the world shifting around him, he starts to observe strange phenomena in the environment. The changes are imperceptible at first, but gradually his whole world seems to be on the brink.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308679'&amp;EntityType='LinearSchedule'&amp;EntityId='80ae17ca-de13-4c44-a09d-83d07c4cfd10'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230053000 +0000" stop="20261230072500 +0000">
-		<title>Timeline</title>
-		<desc>A romantic reunion turns into a life-or-death game of secrets and survival, where the past cannot stay hidden.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308772'&amp;EntityType='LinearSchedule'&amp;EntityId='4edb1fc1-9fb2-4197-962f-7e5c298be9dc'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230072500 +0000" stop="20261230091500 +0000">
-		<title>Oskar &amp; Lilli: Where No One Knows Us</title>
-		<desc>Chechen siblings Oskar and Lilli face deportation from Austria but are separated in foster care after their mother’s suicide attempt. Meeting in secret, the siblings hold onto hope that they will reunite as a family someday.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308714'&amp;EntityType='LinearSchedule'&amp;EntityId='64c9b8fe-72be-4738-9c1e-c6c3392d8d8f'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230091500 +0000" stop="20261230110500 +0000">
-		<title>Cortina Express</title>
-		<desc>During the Christmas holidays in Cortina, a colorful cast of characters cross paths among the snow-capped Ampezzo mountains. Between love, redemption, and second-chances, their lives collide in a series of hilarious and heartfelt quests for a happy ending</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308723'&amp;EntityType='LinearSchedule'&amp;EntityId='4a5985b3-0ec7-415e-be10-7bda4f482975'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230110500 +0000" stop="20261230130000 +0000">
-		<title>Abu Omar</title>
-		<desc>Under a strict military curfew Salah, a grieving father, sets out on the road to cross the Israeli border carrying his dead son Omar in a duffel bag. Miri, a pregnant single woman, decides to help him out at all costs while fending off the terrible heat. </desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308731'&amp;EntityType='LinearSchedule'&amp;EntityId='e55cd1f8-5ac5-453e-87a5-4a9d2c3c3da7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230130000 +0000" stop="20261230145500 +0000">
-		<title>NR24</title>
-		<desc>The most ordinary man became the perfect spy. 22-year-old Gunnar Sønsteby decides to resist Nazi-Germany on the day of the invasion to later lead the "Oslo-gang" in executing countless daring acts of sabotage making him Norway's greatest war hero.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308739'&amp;EntityType='LinearSchedule'&amp;EntityId='286929bc-6602-4c1b-97d7-8e89ecfeb26c'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230145500 +0000" stop="20261230152000 +0000">
-		<title>Pao's Forest</title>
-		<desc>The film tells the story of Páo, a Hmông man who married at 14. At the age of 18, he falls in love for the first time, forcing him to choose between love and family responsibilities. </desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308748'&amp;EntityType='LinearSchedule'&amp;EntityId='21529176-4046-44fc-a6e5-636895d1f7ff'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230152000 +0000" stop="20261230165000 +0000">
-		<title>Why I Kidnapped My Boss</title>
-		<desc>Anna is a single mum with the world’s worst boss. Then Max suffers a head injury and turns from despicable to sweet, gentle and almost kissable. But he also has amnesia. Anna must work to save the company all the time wondering when Mean Max will return. </desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18308757'&amp;EntityType='LinearSchedule'&amp;EntityId='9f5ac233-4cff-4d00-994c-fddb354209b2'&amp;Width=1280&amp;Height=720" />
 	</programme>
 	<programme channel="97098" start="20261230161000 +0000" stop="20261230164000 +0000">
 		<title>Eat Roam Relish - EP 3</title>
@@ -5113,6 +5256,211 @@
 		<desc>A mysterious sea creature impales victims on the island of Sulawesi in Indonesia.</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18363653'&amp;EntityType='LinearSchedule'&amp;EntityId='e86b9373-111d-4b31-a671-5f4690325328'&amp;Width=1280&amp;Height=720" />
 	</programme>
+	<programme channel="773721" start="20261230170000 +0000" stop="20261230190000 +0000">
+		<title>80s Pop Don't Stop!</title>
+		<desc>Non-stop 80s pop is coming your way right now!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333837'&amp;EntityType='LinearSchedule'&amp;EntityId='d80421e1-3478-4056-b6cd-f81a8e9695c8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230190000 +0000" stop="20261230210000 +0000">
+		<title>Electric Dreams: 80s Hits!</title>
+		<desc>A huge mix of all your favourite 80s hits!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333814'&amp;EntityType='LinearSchedule'&amp;EntityId='4e469dbc-7c70-49ab-85d5-a775eaa50b09'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230210000 +0000" stop="20261230230000 +0000">
+		<title>Club Classics: 1980 - 1989!</title>
+		<desc>Get into the groove as we play you the biggest club classis from 1980 - 1989!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333790'&amp;EntityType='LinearSchedule'&amp;EntityId='bb350542-851d-4acf-8c60-c2885b1901a8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261230230000 +0000" stop="20261231010000 +0000">
+		<title>80s Chart Champions!</title>
+		<desc>Nothing but back-to-back hits that stormed the charts across the globe!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333845'&amp;EntityType='LinearSchedule'&amp;EntityId='079cf95d-d0e0-4f9c-8c97-c1c1be97ac47'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261231010000 +0000" stop="20261231030000 +0000">
+		<title>Flashback 80s Floorfillers!</title>
+		<desc>Get ready to party with these huge 80s dance anthems!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333806'&amp;EntityType='LinearSchedule'&amp;EntityId='7a72c51c-df67-40e9-92a4-40141edb3b98'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261231030000 +0000" stop="20261231040000 +0000">
+		<title>Don't Worry, Be Happy! 80s Hits!</title>
+		<desc>All the feelgood 80s tunes that will make you feel happy all day long!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333853'&amp;EntityType='LinearSchedule'&amp;EntityId='b2a360f2-25a1-446b-9a4c-f5af971b70bb'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261231040000 +0000" stop="20261231060000 +0000">
+		<title>80s Rock Rewind!</title>
+		<desc>We are transporting you back to the decade of big hair, big energy &amp; huge riffs!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333761'&amp;EntityType='LinearSchedule'&amp;EntityId='3bad622d-e03b-4485-af69-3d935adabd32'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261231060000 +0000" stop="20261231080000 +0000">
+		<title>80s A-List Hits!</title>
+		<desc>A-List hits only! These are the big ones of the decade!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333823'&amp;EntityType='LinearSchedule'&amp;EntityId='007a2f0c-04d3-45ee-9816-ae0a0c3f9a38'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261231080000 +0000" stop="20261231100000 +0000">
+		<title>80s Workout Anthems!</title>
+		<desc>Legwarmers and headbands at the ready! It's time for non stop 80s hits that will work up a sweat!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333774'&amp;EntityType='LinearSchedule'&amp;EntityId='4529dcc8-d6e7-4bed-9754-66505c2d7c3e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261231100000 +0000" stop="20261231120000 +0000">
+		<title>Biggest 80s Pop Stars Ever!</title>
+		<desc>Icons Only! Check out the hottest tunes from the biggest pop stars of the decade!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333783'&amp;EntityType='LinearSchedule'&amp;EntityId='a333a563-4c51-47f4-ba15-af7fba37d17f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261231120000 +0000" stop="20261231130000 +0000">
+		<title>Soft 80s Essentials!</title>
+		<desc>Relax &amp; unwind to these smooth grooves &amp; feelgood classics!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333862'&amp;EntityType='LinearSchedule'&amp;EntityId='525038e6-2274-4344-96d3-d82a1e3b49f2'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261231130000 +0000" stop="20261231150000 +0000">
+		<title>Hot In The 80s!</title>
+		<desc>All the pop stars &amp; anthems that we loved in the 80s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333768'&amp;EntityType='LinearSchedule'&amp;EntityId='66c16dec-b3e3-44ba-b5c8-5db47969a508'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773721" start="20261231150000 +0000" stop="20261231170000 +0000">
+		<title>What A Feeling! 80s Chart Hits!</title>
+		<desc>The biggest chart hits to transport you right back to the 80s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333830'&amp;EntityType='LinearSchedule'&amp;EntityId='396fec8c-9d3c-4faf-b68a-b125c362de6e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230170000 +0000" stop="20261230190000 +0000">
+		<title>70s Karaoke Favourites!</title>
+		<desc>Turn up the speakers &amp; sing your heart out to our perfect karaoke playlist!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333708'&amp;EntityType='LinearSchedule'&amp;EntityId='6d0f3233-8dda-48b4-b324-72d0f4969d6d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230190000 +0000" stop="20261230210000 +0000">
+		<title>Pop Goes The 70s!</title>
+		<desc>The decades biggest pop hits back-to-back in one groovy playlist!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333731'&amp;EntityType='LinearSchedule'&amp;EntityId='6222ea62-d126-4f80-8c5d-18ee99229562'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230210000 +0000" stop="20261230220000 +0000">
+		<title>70s Rock Classics!</title>
+		<desc>Pure powerhouses are coming your way right now as we bring you rock classics from the 70s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333643'&amp;EntityType='LinearSchedule'&amp;EntityId='37c5e97d-56f5-4748-a123-377ecfa3c312'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261230220000 +0000" stop="20261231000000 +0000">
+		<title>70s Boogie Nights!</title>
+		<desc>Disco magic and funky beats are all you need for a massive 70s Boogie!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333739'&amp;EntityType='LinearSchedule'&amp;EntityId='8e979bbc-e137-4472-91b4-47790ae9463b'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261231000000 +0000" stop="20261231020000 +0000">
+		<title>70s Hall Of Fame!</title>
+		<desc>Rock rebels, disco queens &amp; everything in between. Check out these icons of the 70s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333693'&amp;EntityType='LinearSchedule'&amp;EntityId='8db00004-02b4-4b04-b81e-6044b7a5109f'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261231020000 +0000" stop="20261231040000 +0000">
+		<title>70s Pop Party Anthems!</title>
+		<desc>All the best hits from the 70s that will keep the party moving!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333669'&amp;EntityType='LinearSchedule'&amp;EntityId='22a81f96-a9a5-4001-8d10-e25246d0d2e5'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261231040000 +0000" stop="20261231060000 +0000">
+		<title>70s Retro Rewind</title>
+		<desc>Step back in time &amp; join us on the ultimate 70s pop hit journey!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333685'&amp;EntityType='LinearSchedule'&amp;EntityId='92132241-907c-4953-9914-a163595e718a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261231060000 +0000" stop="20261231080000 +0000">
+		<title>70s Disco Inferno!</title>
+		<desc>All the best disco and dance hits from the 70s that will keep the party moving.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333746'&amp;EntityType='LinearSchedule'&amp;EntityId='f45d4201-e727-49b6-b5ab-319461eb65e3'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261231080000 +0000" stop="20261231100000 +0000">
+		<title>Golden 70s Hits!</title>
+		<desc>Non-stop hits from the golden era of music!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333650'&amp;EntityType='LinearSchedule'&amp;EntityId='18c9e6bf-296e-4140-bbde-f504151f9db1'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261231100000 +0000" stop="20261231120000 +0000">
+		<title>Pop Muzik: 70s Big Ones!</title>
+		<desc>Huge pop hits to transport you back to the 70s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333677'&amp;EntityType='LinearSchedule'&amp;EntityId='463cc834-b8b5-4021-8d6b-41429444e9fe'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261231120000 +0000" stop="20261231140000 +0000">
+		<title>70s Soundtrack!</title>
+		<desc>This is your ultimate soundtrack to the 70s, filled with golden grooves, rock riffs &amp; pop hits!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333701'&amp;EntityType='LinearSchedule'&amp;EntityId='696a0a9b-a118-4d3a-a8ac-7acd8cda5716'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261231140000 +0000" stop="20261231150000 +0000">
+		<title>70s Power Hour!</title>
+		<desc>Packed with huge pop, rock &amp; dance hits, this playlist will take you right back to the 70s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333716'&amp;EntityType='LinearSchedule'&amp;EntityId='e92b7573-53bc-4b13-980b-2517d0fd2f21'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773723" start="20261231150000 +0000" stop="20261231170000 +0000">
+		<title>A-List 70s Hits!</title>
+		<desc>Chart toppers and huge hooks, these are the songs that everyone was talking about.</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333725'&amp;EntityType='LinearSchedule'&amp;EntityId='89c10f4b-0e91-4796-9d7b-0ecc4c450837'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230170000 +0000" stop="20261230190000 +0000">
+		<title>Old Skool Rock Out!</title>
+		<desc>Get ready to mosh, rock &amp; sing your heart out to the biggest rock anthems of all time!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333949'&amp;EntityType='LinearSchedule'&amp;EntityId='3ea790b1-bc70-4959-82dd-90f4a1d06038'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230190000 +0000" stop="20261230210000 +0000">
+		<title>Jump! 80s Rock Hits!</title>
+		<desc>This is your ultimate throwback playlist of 80s rock hits, grab your air guitar &amp; get ready to jump!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333895'&amp;EntityType='LinearSchedule'&amp;EntityId='98c1e0de-139e-4f92-a54d-de444fe01aff'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230210000 +0000" stop="20261230230000 +0000">
+		<title>Supermassive Rock Party!</title>
+		<desc>High energy Rock Anthems that will have your walls and speakers shaking!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333878'&amp;EntityType='LinearSchedule'&amp;EntityId='41e3b8b1-b8f7-451f-b330-75948fb2d39e'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261230230000 +0000" stop="20261231010000 +0000">
+		<title>Awesome Rock Anthems!</title>
+		<desc>Crank it up for the most awesome rock anthems ever!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333940'&amp;EntityType='LinearSchedule'&amp;EntityId='ee7f0b12-8f6f-4491-99df-d7df13f02f37'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231010000 +0000" stop="20261231020000 +0000">
+		<title>80s Monster Rock Hits!</title>
+		<desc>Big riffs &amp; even bigger hair! These are the biggest rock hits of the 80s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333887'&amp;EntityType='LinearSchedule'&amp;EntityId='5da74441-41bb-40cc-9aeb-7c51287fccd8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231020000 +0000" stop="20261231040000 +0000">
+		<title>Heavyweight Hits!</title>
+		<desc>Pure, powerful &amp; impossible not to turn up to the max! These are the biggest rock hits ever!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333902'&amp;EntityType='LinearSchedule'&amp;EntityId='ab5be5fe-c917-46f5-9479-22b416b8f5ed'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231040000 +0000" stop="20261231060000 +0000">
+		<title>Rock Megastars!</title>
+		<desc>A playlist packed with the biggest rock 'n' roll stars to grace the stages across the globe!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333957'&amp;EntityType='LinearSchedule'&amp;EntityId='42823a7d-aaf1-40ef-848b-d5d09b88e046'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231060000 +0000" stop="20261231080000 +0000">
+		<title>Biggest Rock Hits Ever!</title>
+		<desc>The biggest hits that have stood the test of time! Check out the hottest hits through the decades!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333932'&amp;EntityType='LinearSchedule'&amp;EntityId='c262487b-0067-47a8-beb2-0ec4119c1d4d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231080000 +0000" stop="20261231090000 +0000">
+		<title>80s Defining Rock Hits!</title>
+		<desc>Big riffs, big hair &amp; huge hits! These are the very best rock tracks of the 80s!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333965'&amp;EntityType='LinearSchedule'&amp;EntityId='6efd163e-4fd4-48dc-bff3-bef9df5b892a'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231090000 +0000" stop="20261231110000 +0000">
+		<title>Rock All Stars!</title>
+		<desc>The biggest names &amp; the greatest hits in rock 'n' roll through the decades!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333974'&amp;EntityType='LinearSchedule'&amp;EntityId='27e7d479-84fc-40b1-af2a-99a3b0ad2cf8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231110000 +0000" stop="20261231120000 +0000">
+		<title>Movie Hits That Rock!</title>
+		<desc>Grab the popcorn! It's time for huge hits from the most inconic movies ever!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333909'&amp;EntityType='LinearSchedule'&amp;EntityId='60788a2d-846a-478e-8c32-1a2e94541929'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231120000 +0000" stop="20261231140000 +0000">
+		<title>Rock! The Anthems!</title>
+		<desc>Nothing but huge rock anthems from the 80s, 90s &amp; 00s that will have your speakers shaking!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333919'&amp;EntityType='LinearSchedule'&amp;EntityId='09a9d500-4d9f-4f53-b222-fc61d1e37701'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231140000 +0000" stop="20261231160000 +0000">
+		<title>High Voltage Hits!</title>
+		<desc>Big ones only! Crank it up to the max for the biggest hits ever!</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18333926'&amp;EntityType='LinearSchedule'&amp;EntityId='d7addcca-f05b-4d71-a85f-f15a2571695d'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231160000 +0000" stop="20270101060000 +0000">
+		<title>Schedule To Be Announced</title>
+		<desc>Schedule To Be Announced</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18360923'&amp;EntityType='LinearSchedule'&amp;EntityId='4d85c153-6447-49d3-b676-39f8767d2cd8'&amp;Width=1280&amp;Height=720" />
+	</programme>
+	<programme channel="773722" start="20261231160000 +0000" stop="20270101060000 +0000">
+		<title>Schedule To Be Announced</title>
+		<desc>Schedule To Be Announced</desc>
+		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='png'&amp;Quality=85&amp;ImageId='18360926'&amp;EntityType='LinearSchedule'&amp;EntityId='70bf72b4-18f5-440f-8797-47d409ac2e92'&amp;Width=1280&amp;Height=720" />
+	</programme>
 	<programme channel="556894" start="20261230184000 +0000" stop="20261230203500 +0000">
 		<title>Treasure Island - Treasure Island</title>
 		<desc>The mysterious sea captain Billy Bones arrives at the Benbow Inn only to meet an untimely death. Shortly afterwards the innkeeper's son receives the 'black spot' and a faded treasure map. After consulting with his two trusted friends, they set sail for the hidden island.</desc>
@@ -6367,75 +6715,5 @@
 		<title>The Fixies</title>
 		<desc>The Fixies follows the comical misadventures of Tom Thomas and his secret friendship with Simka and Nolik, the children of the Fixie family that lives in his apartment. There’s just no end to the troubles Tom Thomas and his Fixie friends get themselves into with all the gadgets and appliances around them!</desc>
 		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18346316'&amp;EntityType='LinearSchedule'&amp;EntityId='dbec8614-4693-4647-afa3-7933c71d6aeb'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230165000 +0000" stop="20261230184500 +0000">
-		<title>Like Crazy</title>
-		<desc>Two mental patients, a motor-mouthed fantasist and a tattooed introvert, who met at a community hospital, fled the hospital to embark on a road trip from Tuscany to Rome, in search of love and happiness in the open-air nuthouse - the world of sane people.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318896'&amp;EntityType='LinearSchedule'&amp;EntityId='e03352b2-fe61-4ae4-993d-9ca88ee0703a'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230184500 +0000" stop="20261230202500 +0000">
-		<title>Particles</title>
-		<desc>As winter sets in and P.A. sees the world shifting around him, he starts to observe strange phenomena in the environment. The changes are imperceptible at first, but gradually his whole world seems to be on the brink.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318900'&amp;EntityType='LinearSchedule'&amp;EntityId='8c3690b6-b1d9-4363-a582-f9d37eb9728b'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230202500 +0000" stop="20261230221000 +0000">
-		<title>Oskar &amp; Lilli: Where No One Knows Us</title>
-		<desc>Chechen siblings Oskar and Lilli face deportation from Austria but are separated in foster care after their mother’s suicide attempt. Meeting in secret, the siblings hold onto hope that they will reunite as a family someday.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318916'&amp;EntityType='LinearSchedule'&amp;EntityId='03aff49b-a9ab-4f7a-b908-e3923fda7bf7'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261230221000 +0000" stop="20261231000500 +0000">
-		<title>Abu Omar</title>
-		<desc>Under a strict military curfew Salah, a grieving father, sets out on the road to cross the Israeli border carrying his dead son Omar in a duffel bag. Miri, a pregnant single woman, decides to help him out at all costs while fending off the terrible heat. </desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318920'&amp;EntityType='LinearSchedule'&amp;EntityId='b3ce76a5-5ca2-4621-8640-44d83ff19f03'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261231000500 +0000" stop="20261231014000 +0000">
-		<title>Risks And Side Effects</title>
-		<desc>When Pilates trainer Kathrin needs a new kidney, her husband’s hesitation to be her donor results in a crisis in their marriage. Faced with issues of life and death, the fragility of the couple’s relationship is laid bare.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318944'&amp;EntityType='LinearSchedule'&amp;EntityId='8dd7f46c-5241-4262-9368-5e6cee3feb80'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261231014000 +0000" stop="20261231034000 +0000">
-		<title>NR24</title>
-		<desc>The most ordinary man became the perfect spy. 22-year-old Gunnar Sønsteby decides to resist Nazi-Germany on the day of the invasion to later lead the "Oslo-gang" in executing countless daring acts of sabotage making him Norway's greatest war hero.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318908'&amp;EntityType='LinearSchedule'&amp;EntityId='5134f83a-2784-466e-8ea7-47cac152652a'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261231034000 +0000" stop="20261231053000 +0000">
-		<title>Turkish For Beginners</title>
-		<desc>Could things be worse? While on a vacation she never wanted, Lena’s plane crashes on a remote Andaman island. Now she’s stranded with a sexy Turk, his religious sister and a stuttering Greek</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318928'&amp;EntityType='LinearSchedule'&amp;EntityId='daff3b18-7f9e-4462-929f-c31432f0a109'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261231053000 +0000" stop="20261231070000 +0000">
-		<title>Why I Kidnapped My Boss</title>
-		<desc>Anna is a single mum with the world’s worst boss. Then Max suffers a head injury and turns from despicable to sweet, gentle and almost kissable. But he also has amnesia. Anna must work to save the company all the time wondering when Mean Max will return. </desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318932'&amp;EntityType='LinearSchedule'&amp;EntityId='7ae390f9-a1ed-4d4c-b67e-ad3d2c656942'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261231070000 +0000" stop="20261231085500 +0000">
-		<title>Somebody's Xylophone</title>
-		<desc>A routine thank-you note from her young hairstylist sparks a dangerous obsession for housewife Sayoko. As she infiltrates his life, boundaries shatter in Yoichi Higashi’s gripping suspense drama. What happens when loneliness becomes a haunting fixation?</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318948'&amp;EntityType='LinearSchedule'&amp;EntityId='6a86b988-fb3d-432d-8861-06355d111200'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261231085500 +0000" stop="20261231092000 +0000">
-		<title>Pao's Forest</title>
-		<desc>The film tells the story of Páo, a Hmông man who married at 14. At the age of 18, he falls in love for the first time, forcing him to choose between love and family responsibilities. </desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318904'&amp;EntityType='LinearSchedule'&amp;EntityId='4666a32f-6c24-4d96-afe1-45b2f55e9506'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261231092000 +0000" stop="20261231105500 +0000">
-		<title>Murders on the L érins Islands</title>
-		<desc>On Lérins Islands, a film producer is found dead on the set of the film adapted from the legend of the Iron Mask. As two estranged sisters investigate, the suspects begin to mirror the legend itself — each hiding secrets, betrayals and masked identities.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318912'&amp;EntityType='LinearSchedule'&amp;EntityId='f7d76168-fe76-4564-8d48-3a1126301dc5'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261231105500 +0000" stop="20261231130000 +0000">
-		<title>A Tale of Samurai Cooking - A True Love Story</title>
-		<desc>Great cook Haru has married into the legendary “Kitchen Samurai” family. But her husband who is the successor of the Funaki family cannot cook at all. Haru makes a vow to make him a superb samurai chef and starts teaching her new husband how to cook.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318924'&amp;EntityType='LinearSchedule'&amp;EntityId='17ba20aa-a8e9-4d53-b98f-42da0f28c58a'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261231130000 +0000" stop="20261231150000 +0000">
-		<title>The President</title>
-		<desc>After a brutal coup topples his regime, a fallen dictator flees with his young grandson. Disguised as street musicians, they cross a country scarred by his rule, exposed firsthand to the suffering he had ignored.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318936'&amp;EntityType='LinearSchedule'&amp;EntityId='49f59635-4be8-4745-84c8-278e06b13422'&amp;Width=1280&amp;Height=720" />
-	</programme>
-	<programme channel="382872" start="20261231150000 +0000" stop="20261231164500 +0000">
-		<title>I Never Shot Anyone</title>
-		<desc>An aging crime writer moonlights as a hitman to research for his novels—except he’s never actually shot anyone, instead he outsources his contracts. But when real assassins target his alter ego, his harmless lie explodes into hilarious and deadly chaos.</desc>
-		<icon src="https://prod98.togglestatic.com/shain/v1/dataservice/ResizeImage/$value?Format='jpg'&amp;Quality=85&amp;ImageId='18318940'&amp;EntityType='LinearSchedule'&amp;EntityId='b1035b3d-0f72-4c56-8dc1-2bc1d5f27a5a'&amp;Width=1280&amp;Height=720" />
 	</programme>
 </tv>
